@@ -201,7 +201,7 @@ async function trash(enc, reports) {
 
 async function main() {
   const state = load(STATE, {});
-  for (const k of ["zones", "top", "deadly", "trash"]) state[k] ??= {};
+  for (const k of ["zones", "top", "deadly", "trash", "icons"]) state[k] ??= {};
   const out = { updated: Math.floor(Date.now() / 1000), guild: null, raids: {}, errors, budget: null };
   if (!id || !secret) { note("keys", "WCL_CLIENT_ID or WCL_CLIENT_SECRET is empty in the workflow"); return { out, state }; }
   TOKEN = await token();
@@ -237,6 +237,18 @@ async function main() {
       } catch (e) {
         note(`guild logs ${key}`, e);
       }
+    }
+  }
+
+  const want = load("data/spell-ids.json", []).filter((x) => !(x in state.icons));
+  for (let i = 0; i < want.length && canSpend(); i += 40) {
+    const chunk = want.slice(i, i + 40);
+    try {
+      const d = await gql("{gameData{" + chunk.map((x) => `a${x}:ability(id:${x}){icon}`).join(" ") + "}}");
+      for (const x of chunk) state.icons[x] = d.gameData[`a${x}`]?.icon ?? null;
+    } catch (e) {
+      note("icons", e);
+      break;
     }
   }
 
@@ -301,6 +313,7 @@ async function main() {
       })),
     };
   }
+  out.icons = Object.fromEntries(Object.entries(state.icons).filter(([, v]) => v));
   out.budget = budget;
   return { out, state };
 }
