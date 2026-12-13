@@ -14,7 +14,8 @@ function weekStart(now) {
   return t;
 }
 const RESERVE = 60;
-const OUT = "data/wcl.json", STATE = "data/state.json";
+const DIR = process.env.DATA_DIR || "data";
+const OUT = `${DIR}/wcl.json`, STATE = `${DIR}/state.json`;
 const SCHOOLS = { 1: "physical", 2: "holy", 4: "fire", 8: "nature", 16: "frost", 32: "shadow", 64: "arcane" };
 
 const errors = [];
@@ -52,8 +53,24 @@ async function gql(query, variables = {}) {
 const canSpend = (keep = RESERVE) => budget.left > keep;
 const quiet = (e) => String(e?.message).includes("archived");
 
+const ENEMY = new Set(["NPC", "Boss"]);
 function abilityRows(entries) {
-  return (entries ?? []).filter((x) => x.actorName !== "Environment" && (x.actorType ?? "NPC") === "NPC" && x.total > 0);
+  const rows = [];
+  for (const x of entries ?? []) {
+    const srcs = (x.sources ?? []).filter((s) => ENEMY.has(s.type) && s.name !== "Environment");
+    if (!srcs.length) continue;
+    const enemyTotal = srcs.reduce((t, s) => t + (s.total ?? 0), 0);
+    if (!enemyTotal) continue;
+    const frac = x.total ? enemyTotal / x.total : 1;
+    const base = { type: x.type, abilityIcon: x.abilityIcon, guid: x.guid, hitdetails: x.hitdetails, hitCount: Math.round((x.hitCount ?? 0) * frac), tickCount: Math.round((x.tickCount ?? 0) * frac) };
+    if (/^melee$/i.test(x.name)) {
+      for (const s of srcs) {
+        const f = (s.total ?? 0) / (x.total || 1);
+        rows.push({ ...base, name: `Melee (${s.name})`, total: s.total ?? 0, hitCount: Math.round((x.hitCount ?? 0) * f), tickCount: 0, hitdetails: [], sources: [s] });
+      }
+    } else rows.push({ ...base, name: x.name, total: enemyTotal, sources: srcs });
+  }
+  return rows.filter((r) => r.total > 0);
 }
 
 function shareTable(lists) {
@@ -441,6 +458,6 @@ async function main() {
 }
 
 const { out, state } = await main();
-fs.mkdirSync("data", { recursive: true });
+fs.mkdirSync(DIR, { recursive: true });
 fs.writeFileSync(STATE, JSON.stringify(state));
 fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
