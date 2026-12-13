@@ -1,5 +1,5 @@
 {
- "updated": 1797188670,
+ "updated": 1797189747,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -21,12 +21,7 @@
       "wipes": 15,
       "best": 10.99
      },
-     "guild": {
-      "pulls": 6,
-      "kills": 2,
-      "wipes": 4,
-      "best": 6.76
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -39,12 +34,7 @@
       "wipes": 21,
       "best": 3.19
      },
-     "guild": {
-      "pulls": 5,
-      "kills": 2,
-      "wipes": 3,
-      "best": 32.05
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -57,12 +47,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -75,12 +60,7 @@
       "wipes": 17,
       "best": 16.3
      },
-     "guild": {
-      "pulls": 5,
-      "kills": 2,
-      "wipes": 3,
-      "best": 16.31
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -93,12 +73,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -111,12 +86,7 @@
       "wipes": 31,
       "best": 0.01
      },
-     "guild": {
-      "pulls": 11,
-      "kills": 2,
-      "wipes": 9,
-      "best": 3.93
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -129,12 +99,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -147,12 +112,7 @@
       "wipes": 9,
       "best": 17.85
      },
-     "guild": {
-      "pulls": 14,
-      "kills": 2,
-      "wipes": 12,
-      "best": 8.69
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -175,12 +135,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 1,
-      "kills": 1,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -193,12 +148,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 2,
-      "kills": 1,
-      "wipes": 1,
-      "best": 87.22
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -211,12 +161,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 4,
-      "kills": 1,
-      "wipes": 3,
-      "best": 10.71
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -229,12 +174,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -247,12 +187,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -265,12 +200,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -283,12 +213,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -301,12 +226,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 3,
-      "kills": 1,
-      "wipes": 2,
-      "best": 16.27
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -319,12 +239,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 2,
-      "kills": 1,
-      "wipes": 1,
-      "best": 99.99
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -337,12 +252,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 5,
-      "kills": 0,
-      "wipes": 5,
-      "best": 4.67
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -355,12 +265,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -373,12 +278,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -391,12 +291,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -419,12 +314,7 @@
       "wipes": 0,
       "best": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null
-     },
+     "guild": null,
      "top": null,
      "deadly": null,
      "trash": null
@@ -435,6 +325,6 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 49.17999999999995
+  "left": 22.17999999999995
  }
 }
