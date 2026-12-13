@@ -1,5 +1,5 @@
 {
- "updated": 1797187765,
+ "updated": 1797187809,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -22,13 +22,7 @@
       "best": 0.08,
       "fastest": 136
      },
-     "guild": {
-      "pulls": 6,
-      "kills": 2,
-      "wipes": 4,
-      "best": 6.76,
-      "fastest": 188
-     },
+     "guild": null,
      "top": null
     },
     "3484": {
@@ -40,13 +34,7 @@
       "best": 0.65,
       "fastest": 167
      },
-     "guild": {
-      "pulls": 5,
-      "kills": 2,
-      "wipes": 3,
-      "best": 32.05,
-      "fastest": 213
-     },
+     "guild": null,
      "top": null
     },
     "3485": {
@@ -58,13 +46,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     },
     "3486": {
@@ -76,13 +58,7 @@
       "best": 3.61,
       "fastest": 166
      },
-     "guild": {
-      "pulls": 5,
-      "kills": 2,
-      "wipes": 3,
-      "best": 16.31,
-      "fastest": 176
-     },
+     "guild": null,
      "top": null
     },
     "3487": {
@@ -94,13 +70,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     },
     "3489": {
@@ -112,13 +82,7 @@
       "best": 0.01,
       "fastest": 161
      },
-     "guild": {
-      "pulls": 11,
-      "kills": 2,
-      "wipes": 9,
-      "best": 3.93,
-      "fastest": 205
-     },
+     "guild": null,
      "top": null
     },
     "3490": {
@@ -130,13 +94,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     },
     "3491": {
@@ -148,13 +106,7 @@
       "best": 2.3,
       "fastest": 121
      },
-     "guild": {
-      "pulls": 14,
-      "kills": 2,
-      "wipes": 12,
-      "best": 8.69,
-      "fastest": 184
-     },
+     "guild": null,
      "top": null
     }
    }
@@ -176,13 +128,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 1,
-      "kills": 1,
-      "wipes": 0,
-      "best": null,
-      "fastest": 187
-     },
+     "guild": null,
      "top": null
     },
     "3338": {
@@ -194,13 +140,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 2,
-      "kills": 1,
-      "wipes": 1,
-      "best": 87.22,
-      "fastest": 249
-     },
+     "guild": null,
      "top": null
     },
     "3339": {
@@ -212,13 +152,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 4,
-      "kills": 1,
-      "wipes": 3,
-      "best": 10.71,
-      "fastest": 370
-     },
+     "guild": null,
      "top": null
     },
     "3340": {
@@ -230,13 +164,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     },
     "3341": {
@@ -248,13 +176,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     },
     "3342": {
@@ -266,13 +188,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     },
     "3343": {
@@ -284,13 +200,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     },
     "3344": {
@@ -302,13 +212,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 3,
-      "kills": 1,
-      "wipes": 2,
-      "best": 16.27,
-      "fastest": 233
-     },
+     "guild": null,
      "top": null
     },
     "3345": {
@@ -320,13 +224,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 2,
-      "kills": 1,
-      "wipes": 1,
-      "best": 99.99,
-      "fastest": 183
-     },
+     "guild": null,
      "top": null
     },
     "3346": {
@@ -338,13 +236,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 5,
-      "kills": 0,
-      "wipes": 5,
-      "best": 4.67,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     },
     "3347": {
@@ -356,13 +248,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     },
     "3348": {
@@ -374,13 +260,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     },
     "3349": {
@@ -392,13 +272,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     }
    }
@@ -420,13 +294,7 @@
       "best": null,
       "fastest": null
      },
-     "guild": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "best": null,
-      "fastest": null
-     },
+     "guild": null,
      "top": null
     }
    }
@@ -435,6 +303,6 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 148.20000000000005
+  "left": 121.20000000000005
  }
 }
