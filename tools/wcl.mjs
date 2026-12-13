@@ -166,6 +166,19 @@ async function main() {
     }
   }
 
+  const due = Object.values(ctx).flatMap(({ z }) => z.encounters.map((e) => e.id))
+    .filter((e) => !state.top[e] || now - (state.top[e].at ?? 0) > TOP_REFRESH)
+    .sort((a, b) => (state.top[a]?.at ?? 0) - (state.top[b]?.at ?? 0));
+  for (const enc of due) {
+    if (budget.left < budget.limit * 0.3) break;
+    try {
+      const t = await topExecution(enc);
+      state.top[enc] = t ?? { at: now, fights: 0 };
+    } catch (e) {
+      note(`top ${enc}`, e);
+    }
+  }
+
   for (const { z, encIds, st } of Object.values(ctx)) {
     try {
       let newest = st.newest ?? st.until;
@@ -176,35 +189,26 @@ async function main() {
     }
   }
 
-  const due = Object.values(ctx).flatMap(({ z }) => z.encounters.map((e) => e.id))
-    .filter((e) => !state.top[e] || now - (state.top[e].at ?? 0) > TOP_REFRESH)
-    .sort((a, b) => (state.top[a]?.at ?? 0) - (state.top[b]?.at ?? 0));
-  for (const enc of due) {
-    if (budget.left < budget.limit * 0.5) break;
-    try {
-      const t = await topExecution(enc);
-      state.top[enc] = t ?? { at: now, fights: 0 };
-    } catch (e) {
-      note(`top ${enc}`, e);
-    }
-  }
-
-  for (const { z, encIds, st } of Object.values(ctx)) {
-    if (st.backfilled) continue;
-    try {
-      while (canSpend()) {
+  const open = Object.values(ctx).filter((c) => !c.st.backfilled);
+  while (open.length && canSpend()) {
+    for (const c of [...open]) {
+      if (!canSpend()) break;
+      const { z, encIds, st } = c;
+      try {
         const asc = st.dir === "asc";
         const d = await gql(REPORTS(all), { z: z.id, p: 1, s: asc ? st.cursor ?? SINCE : SINCE, e: asc ? st.until : st.cursor ?? st.until });
         const r = d.reportData.reports, data = r.data;
-        if (!data.length) { st.backfilled = true; break; }
-        if (!st.dir && data.length > 1) st.dir = data[0].startTime <= data[data.length - 1].startTime ? "asc" : "desc";
-        data.forEach((rep) => record(st, rep, encIds));
-        const times = data.map((x) => x.startTime);
-        st.cursor = st.dir === "asc" ? Math.max(...times) + 1 : Math.min(...times) - 1;
-        if (!r.has_more_pages) { st.backfilled = true; break; }
+        if (data.length) {
+          if (!st.dir && data.length > 1) st.dir = data[0].startTime <= data[data.length - 1].startTime ? "asc" : "desc";
+          data.forEach((rep) => record(st, rep, encIds));
+          const times = data.map((x) => x.startTime);
+          st.cursor = st.dir === "asc" ? Math.max(...times) + 1 : Math.min(...times) - 1;
+        }
+        if (!data.length || !r.has_more_pages) { st.backfilled = true; open.splice(open.indexOf(c), 1); }
+      } catch (e) {
+        note(`older logs ${z.name}`, e);
+        open.splice(open.indexOf(c), 1);
       }
-    } catch (e) {
-      note(`older logs ${z.name}`, e);
     }
   }
 
