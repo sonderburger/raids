@@ -1,14 +1,9 @@
 {
- "updated": 1797186963,
+ "updated": 1797187174,
  "host": null,
  "guild": null,
  "raids": {},
  "errors": [
-  "WCL_CLIENT_ID or WCL_CLIENT_SECRET is empty in the workflow",
-  "forever.warcraftlogs.com: 400 {\"error\":\"invalid_request\",\"error_description\":\"The request is missing a required parameter, includes an invalid parameter value, includes a parameter more than once, or is otherwise malformed.\",\"hint",
-  "www.warcraftlogs.com: 400 {\"error\":\"invalid_request\",\"error_description\":\"The request is missing a required parameter, includes an invalid parameter value, includes a parameter more than once, or is otherwise malformed.\",\"hint",
-  "classic.warcraftlogs.com: 400 {\"error\":\"invalid_request\",\"error_description\":\"The request is missing a required parameter, includes an invalid parameter value, includes a parameter more than once, or is otherwise malformed.\",\"hint",
-  "fresh.warcraftlogs.com: 400 {\"error\":\"invalid_request\",\"error_description\":\"The request is missing a required parameter, includes an invalid parameter value, includes a parameter more than once, or is otherwise malformed.\",\"hint",
-  "vanilla.warcraftlogs.com: 400 {\"error\":\"invalid_request\",\"error_description\":\"The request is missing a required parameter, includes an invalid parameter value, includes a parameter more than once, or is otherwise malformed.\",\"hint"
+  "keys: WCL_CLIENT_ID or WCL_CLIENT_SECRET is empty in the workflow"
  ]
 }
