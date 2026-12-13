@@ -1,5 +1,5 @@
 {
- "updated": 1797187809,
+ "updated": 1797188670,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -9,33 +9,45 @@
    "zoneID": 3003,
    "zone": "Barrow Deeps",
    "scan": {
-    "reports": 122,
+    "reports": 72,
     "complete": false
    },
    "encounters": {
     "3483": {
      "name": "Well of Sorrow",
      "logged": {
-      "pulls": 65,
-      "kills": 20,
-      "wipes": 45,
-      "best": 0.08,
-      "fastest": 136
+      "pulls": 28,
+      "kills": 13,
+      "wipes": 15,
+      "best": 10.99
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 6,
+      "kills": 2,
+      "wipes": 4,
+      "best": 6.76
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3484": {
      "name": "Amethrax",
      "logged": {
-      "pulls": 74,
-      "kills": 24,
-      "wipes": 50,
-      "best": 0.65,
-      "fastest": 167
+      "pulls": 39,
+      "kills": 18,
+      "wipes": 21,
+      "best": 3.19
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 5,
+      "kills": 2,
+      "wipes": 3,
+      "best": 32.05
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3485": {
      "name": "Ravus and Darlissa",
@@ -43,23 +55,35 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3486": {
      "name": "Elder Tangleclaw",
      "logged": {
-      "pulls": 56,
-      "kills": 16,
-      "wipes": 40,
-      "best": 3.61,
-      "fastest": 166
+      "pulls": 31,
+      "kills": 14,
+      "wipes": 17,
+      "best": 16.3
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 5,
+      "kills": 2,
+      "wipes": 3,
+      "best": 16.31
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3487": {
      "name": "Del'lynar Songwood",
@@ -67,23 +91,35 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3489": {
      "name": "Khalith the Dreadspinner",
      "logged": {
-      "pulls": 82,
-      "kills": 24,
-      "wipes": 58,
-      "best": 0.01,
-      "fastest": 161
+      "pulls": 50,
+      "kills": 19,
+      "wipes": 31,
+      "best": 0.01
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 11,
+      "kills": 2,
+      "wipes": 9,
+      "best": 3.93
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3490": {
      "name": "Sonya Darkhollow",
@@ -91,23 +127,35 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3491": {
      "name": "Chillhowl",
      "logged": {
-      "pulls": 83,
-      "kills": 65,
-      "wipes": 18,
-      "best": 2.3,
-      "fastest": 121
+      "pulls": 52,
+      "kills": 43,
+      "wipes": 9,
+      "best": 17.85
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 14,
+      "kills": 2,
+      "wipes": 12,
+      "best": 8.69
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     }
    }
   },
@@ -125,11 +173,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 1,
+      "kills": 1,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3338": {
      "name": "Old Gloomlurker",
@@ -137,11 +191,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 2,
+      "kills": 1,
+      "wipes": 1,
+      "best": 87.22
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3339": {
      "name": "Time-Lost Battalion",
@@ -149,11 +209,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 4,
+      "kills": 1,
+      "wipes": 3,
+      "best": 10.71
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3340": {
      "name": "Sylvestris Dusksong",
@@ -161,11 +227,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3341": {
      "name": "Anara Chillwind",
@@ -173,11 +245,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3342": {
      "name": "Elder Minderel",
@@ -185,11 +263,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3343": {
      "name": "Tracker Stillwind",
@@ -197,11 +281,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3344": {
      "name": "Ancient of Decay",
@@ -209,11 +299,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 3,
+      "kills": 1,
+      "wipes": 2,
+      "best": 16.27
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3345": {
      "name": "Gharalis the Abyssal",
@@ -221,11 +317,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 2,
+      "kills": 1,
+      "wipes": 1,
+      "best": 99.99
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3346": {
      "name": "Kathris the Haunted",
@@ -233,11 +335,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 5,
+      "kills": 0,
+      "wipes": 5,
+      "best": 4.67
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3347": {
      "name": "Council of Thorns",
@@ -245,11 +353,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3348": {
      "name": "Nythus the Dreambound",
@@ -257,11 +371,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     },
     "3349": {
      "name": "The Wild King",
@@ -269,11 +389,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     }
    }
   },
@@ -291,11 +417,17 @@
       "pulls": 0,
       "kills": 0,
       "wipes": 0,
-      "best": null,
-      "fastest": null
+      "best": null
      },
-     "guild": null,
-     "top": null
+     "guild": {
+      "pulls": 0,
+      "kills": 0,
+      "wipes": 0,
+      "best": null
+     },
+     "top": null,
+     "deadly": null,
+     "trash": null
     }
    }
   }
@@ -303,6 +435,6 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 121.20000000000005
+  "left": 49.17999999999995
  }
 }
