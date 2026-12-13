@@ -138,32 +138,52 @@ async function topKills(enc) {
   };
 }
 
-async function rankedKills(enc) {
+const CAP = 1000;
+async function countSlice(enc, region, server) {
+  const args = (region ? `,serverRegion:"${region}"` : "") + (server ? `,serverSlug:"${server}"` : "");
   const page = async (p) => {
-    const r = parse((await gql(`query($id:Int,$p:Int){worldData{encounter(id:$id){fightRankings(metric:speed,page:$p)}}}`, { id: enc, p })).worldData.encounter?.fightRankings) ?? {};
+    const r = parse((await gql(`query($id:Int,$p:Int){worldData{encounter(id:$id){fightRankings(metric:speed,page:$p${args})}}}`, { id: enc, p })).worldData.encounter?.fightRankings) ?? {};
     return { n: (r.rankings ?? []).length, more: !!r.hasMorePages };
   };
   const first = await page(1);
-  if (!first.more) return { at: Date.now(), count: first.n };
-  let lo = 1, hi = 2, capped = false;
-  while (true) {
-    if (!canSpend()) return null;
-    const r = await page(hi);
-    if (!r.more) { if (r.n) return { at: Date.now(), count: (hi - 1) * 50 + r.n }; break; }
-    lo = hi; hi *= 2;
-    if (hi > 4096) { capped = true; break; }
-  }
-  if (capped) return { at: Date.now(), count: lo * 50, capped: true };
+  if (!first.more) return first.n;
+  let lo = 1, hi = CAP / 50;
+  const end = await page(hi);
+  if (end.n === 50 || end.more) return CAP;
+  if (end.n) return (hi - 1) * 50 + end.n;
   while (hi - lo > 1) {
-    if (!canSpend()) return null;
+    if (!canSpend()) throw new Error("points");
     const mid = (lo + hi) >> 1;
     const r = await page(mid);
     if (r.more) lo = mid;
-    else if (r.n) return { at: Date.now(), count: (mid - 1) * 50 + r.n };
+    else if (r.n) return (mid - 1) * 50 + r.n;
     else hi = mid;
   }
-  const last = await page(lo);
-  return { at: Date.now(), count: (lo - 1) * 50 + last.n };
+  return (lo - 1) * 50 + (await page(lo)).n;
+}
+
+let REGIONS = null;
+async function regions() {
+  if (REGIONS) return REGIONS;
+  const d = await gql("{worldData{regions{slug servers(limit:100){data{slug}}}}}");
+  REGIONS = (d.worldData.regions ?? []).map((r) => ({ slug: r.slug, servers: (r.servers?.data ?? []).map((x) => x.slug) }));
+  return REGIONS;
+}
+
+async function rankedKills(enc) {
+  const all = await countSlice(enc);
+  if (all < CAP) return { at: Date.now(), count: all };
+  let total = 0, capped = false;
+  for (const r of await regions()) {
+    const n = await countSlice(enc, r.slug);
+    if (n < CAP) { total += n; continue; }
+    for (const sv of r.servers) {
+      const m = await countSlice(enc, r.slug, sv);
+      total += m;
+      if (m >= CAP) capped = true;
+    }
+  }
+  return { at: Date.now(), count: Math.max(total, CAP), capped: capped || total < CAP };
 }
 
 async function deadly(enc, refs, size) {
