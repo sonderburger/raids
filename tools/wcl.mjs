@@ -7,6 +7,12 @@ const SIZE = { hyjal: 20, bd: 10, ony: 40 };
 const SINCE = Date.UTC(2026, 11, 9);
 const DAY = 24 * 3600e3;
 const TOP = 10;
+function weekStart(now) {
+  const d = new Date(now);
+  let t = Date.UTC(d.getUTCFullYear(), d.getUTCMonth(), d.getUTCDate(), 15) - ((d.getUTCDay() - 3 + 7) % 7) * 864e5;
+  if (t > now) t -= 7 * 864e5;
+  return t;
+}
 const RESERVE = 60;
 const OUT = "data/wcl.json", STATE = "data/state.json";
 const SCHOOLS = { 1: "physical", 2: "holy", 4: "fire", 8: "nature", 16: "frost", 32: "shadow", 64: "arcane" };
@@ -287,14 +293,15 @@ async function main() {
 
   for (const c of Object.values(ctx)) {
     const sm = (state.sample[c.z.id] ??= {});
+    const wk = weekStart(now);
     for (let page = 1; page <= 2 && canSpend(budget.limit * 0.45); page++) {
       try {
-        const r = (await gql(REPORTS({ args: "", use: "", vars: {} }), { z: c.z.id, p: page, s: now - 7 * DAY, e: now })).reportData.reports;
+        const r = (await gql(REPORTS({ args: "", use: "", vars: {} }), { z: c.z.id, p: page, s: wk, e: now })).reportData.reports;
         for (const rep of r.data) sm[rep.code] = { t: rep.startTime, f: (rep.fights ?? []).filter((f) => c.encIds.has(f.encounterID)).map((f) => [f.encounterID, f.kill ? 1 : 0, f.id, rep.startTime + f.startTime]) };
         if (!r.has_more_pages) break;
       } catch (e) { note(`sample ${c.key}`, e); break; }
     }
-    const keep = Object.entries(sm).filter(([, v]) => now - v.t < 7 * DAY).sort((a, b) => b[1].t - a[1].t).slice(0, 400);
+    const keep = Object.entries(sm).filter(([, v]) => v.t >= wk).sort((a, b) => b[1].t - a[1].t).slice(0, 400);
     state.sample[c.z.id] = Object.fromEntries(keep);
   }
 
@@ -341,7 +348,7 @@ async function main() {
     out.raids[key] = {
       zoneID: c.z.id,
       zone: c.z.name,
-      sample: { reports: sm.length },
+      sample: { reports: sm.length, since: weekStart(now) },
       encounters: Object.fromEntries(c.z.encounters.map((e) => {
         const t = state.top[e.id];
         return [e.id, {
