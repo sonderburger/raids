@@ -1,4 +1,4 @@
-import json, os, time, base64, urllib.request, urllib.parse
+import json, os, time, base64, urllib.request, urllib.parse, urllib.error
 
 GUILD = ("Sonder", "pvp", "us")
 RAIDS = {"hyjal": "Hyjal Summit", "bd": "Barrow Deeps", "ony": "Onyxia"}
@@ -8,8 +8,11 @@ errors = []
 
 def post(url, data, headers):
     req = urllib.request.Request(url, data=data, headers=headers)
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return json.loads(r.read())
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"{e.code} {e.read()[:200].decode(errors='replace')}")
 
 
 def token(host):
@@ -56,6 +59,8 @@ TABLE_Q = """query($c:String,$f:[Int]){reportData{report(code:$c){table(dataType
 
 def main():
     host, tok, zones = find_host()
+    if not os.environ.get("WCL_CLIENT_ID") or not os.environ.get("WCL_CLIENT_SECRET"):
+        errors.insert(0, "WCL_CLIENT_ID or WCL_CLIENT_SECRET is empty in the workflow")
     out = {"updated": int(time.time()), "host": host, "guild": None, "raids": {}, "errors": errors}
     if not host:
         return out
