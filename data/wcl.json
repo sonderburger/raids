@@ -1,5 +1,5 @@
 {
- "updated": 1797192136,
+ "updated": 1797193256,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -12,6 +12,7 @@
     "reports": 40,
     "since": 1796828400000
    },
+   "trash": null,
    "encounters": {
     "3483": {
      "name": "Well of Sorrow",
@@ -19,7 +20,8 @@
      "week": {
       "pulls": 22,
       "kills": 9,
-      "wipes": 13
+      "wipes": 13,
+      "avgKill": null
      },
      "guild": {
       "pulls": 6,
@@ -163,7 +165,8 @@
      "week": {
       "pulls": 54,
       "kills": 15,
-      "wipes": 39
+      "wipes": 39,
+      "avgKill": null
      },
      "guild": {
       "pulls": 5,
@@ -354,7 +357,8 @@
      "week": {
       "pulls": 0,
       "kills": 0,
-      "wipes": 0
+      "wipes": 0,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -372,7 +376,8 @@
      "week": {
       "pulls": 42,
       "kills": 13,
-      "wipes": 29
+      "wipes": 29,
+      "avgKill": null
      },
      "guild": {
       "pulls": 5,
@@ -604,7 +609,8 @@
      "week": {
       "pulls": 0,
       "kills": 0,
-      "wipes": 0
+      "wipes": 0,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -622,7 +628,8 @@
      "week": {
       "pulls": 35,
       "kills": 13,
-      "wipes": 22
+      "wipes": 22,
+      "avgKill": null
      },
      "guild": {
       "pulls": 11,
@@ -788,7 +795,8 @@
      "week": {
       "pulls": 0,
       "kills": 0,
-      "wipes": 0
+      "wipes": 0,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -806,7 +814,8 @@
      "week": {
       "pulls": 33,
       "kills": 26,
-      "wipes": 7
+      "wipes": 7,
+      "avgKill": null
      },
      "guild": {
       "pulls": 14,
@@ -1142,6 +1151,7 @@
     "reports": 26,
     "since": 1796828400000
    },
+   "trash": null,
    "encounters": {
     "3337": {
      "name": "Bandalar, Summit Guardian",
@@ -1149,7 +1159,8 @@
      "week": {
       "pulls": 23,
       "kills": 13,
-      "wipes": 10
+      "wipes": 10,
+      "avgKill": null
      },
      "guild": {
       "pulls": 1,
@@ -1263,7 +1274,8 @@
      "week": {
       "pulls": 17,
       "kills": 6,
-      "wipes": 11
+      "wipes": 11,
+      "avgKill": null
      },
      "guild": {
       "pulls": 2,
@@ -1411,7 +1423,8 @@
      "week": {
       "pulls": 29,
       "kills": 10,
-      "wipes": 19
+      "wipes": 19,
+      "avgKill": null
      },
      "guild": {
       "pulls": 4,
@@ -1609,7 +1622,8 @@
      "week": {
       "pulls": 11,
       "kills": 9,
-      "wipes": 2
+      "wipes": 2,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -1791,7 +1805,8 @@
      "week": {
       "pulls": 6,
       "kills": 2,
-      "wipes": 4
+      "wipes": 4,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -2008,7 +2023,8 @@
      "week": {
       "pulls": 0,
       "kills": 0,
-      "wipes": 0
+      "wipes": 0,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -2225,7 +2241,8 @@
      "week": {
       "pulls": 0,
       "kills": 0,
-      "wipes": 0
+      "wipes": 0,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -2390,7 +2407,8 @@
      "week": {
       "pulls": 46,
       "kills": 10,
-      "wipes": 36
+      "wipes": 36,
+      "avgKill": null
      },
      "guild": {
       "pulls": 3,
@@ -2554,7 +2572,8 @@
      "week": {
       "pulls": 5,
       "kills": 5,
-      "wipes": 0
+      "wipes": 0,
+      "avgKill": null
      },
      "guild": {
       "pulls": 2,
@@ -2633,7 +2652,8 @@
      "week": {
       "pulls": 9,
       "kills": 1,
-      "wipes": 8
+      "wipes": 8,
+      "avgKill": null
      },
      "guild": {
       "pulls": 5,
@@ -2868,7 +2888,8 @@
      "week": {
       "pulls": 0,
       "kills": 0,
-      "wipes": 0
+      "wipes": 0,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -2928,7 +2949,8 @@
      "week": {
       "pulls": 0,
       "kills": 0,
-      "wipes": 0
+      "wipes": 0,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -3012,7 +3034,8 @@
      "week": {
       "pulls": 0,
       "kills": 0,
-      "wipes": 0
+      "wipes": 0,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -3102,6 +3125,7 @@
     "reports": 47,
     "since": 1796828400000
    },
+   "trash": null,
    "encounters": {
     "251084": {
      "name": "Onyxia",
@@ -3109,7 +3133,8 @@
      "week": {
       "pulls": 116,
       "kills": 37,
-      "wipes": 79
+      "wipes": 79,
+      "avgKill": null
      },
      "guild": {
       "pulls": 0,
@@ -3262,7 +3287,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 247.39999999999998
+  "left": 245.39999999999998
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
