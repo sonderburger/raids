@@ -1,5 +1,5 @@
 {
- "updated": 1797195585,
+ "updated": 1797196380,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -2283,25 +2283,53 @@
       "fastest": 111,
       "dmg": [
        {
-        "name": "Power Overwhelming",
+        "name": "Merciless Flood",
         "school": "frost",
-        "icon": "inv_artifact_powerofthedarkside.jpg",
-        "id": 1293537,
-        "pct": 61.8
+        "icon": "shaman_pvp_ripplingwaters.jpg",
+        "id": 1293569,
+        "pct": 47.5,
+        "avg": 1513,
+        "max": 2232,
+        "lo": 1205,
+        "hi": 2232
        },
        {
-        "name": "Melee",
+        "name": "Melee (Well of Sorrow)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 37.5
+        "pct": 22.5,
+        "avg": 623,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Melee (Corrupted Tear)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 18.2,
+        "avg": 616,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Hydraulic Press",
+        "school": "frost",
+        "icon": "shaman_pvp_ripplingwaters.jpg",
+        "id": 1293599,
+        "pct": 11.8,
+        "avg": 2350,
+        "max": 3015,
+        "lo": 844,
+        "hi": 3014
        }
       ],
       "schools": {
-       "frost": 61.8,
-       "physical": 37.5,
-       "fire": 0.3,
-       "shadow": 0.3
+       "frost": 59.3,
+       "physical": 40.7
       },
       "tables": 10
      },
@@ -2754,46 +2782,66 @@
       "fastest": 106,
       "dmg": [
        {
-        "name": "Melee",
+        "name": "Melee (Elder Tangleclaw)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 71.9
+        "pct": 44.6,
+        "avg": 401,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Chain Lightning",
+        "school": "nature",
+        "icon": "spell_nature_chainlightning.jpg",
+        "id": 1302131,
+        "pct": 23.2,
+        "avg": 2112,
+        "max": 2476,
+        "lo": 867,
+        "hi": 2476
        },
        {
         "name": "Flame Nova",
         "school": "fire",
         "icon": "spell_shaman_improvedfirenova.jpg",
         "id": 1298920,
-        "pct": 18.6
+        "pct": 14.5,
+        "avg": 510,
+        "max": 861,
+        "lo": 354,
+        "hi": 861
+       },
+       {
+        "name": "Melee (Raging Rumbler)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 11.2,
+        "avg": 390,
+        "max": null,
+        "lo": null,
+        "hi": null
        },
        {
         "name": "Crushing Waters",
         "school": "frost",
         "icon": "inv_elemental_primal_water.jpg",
         "id": 1301177,
-        "pct": 8.2
-       },
-       {
-        "name": "Goblin Sapper Charge",
-        "school": "fire",
-        "icon": "spell_fire_selfdestruct.jpg",
-        "id": 13241,
-        "pct": 0.6
-       },
-       {
-        "name": "Demonic Rune",
-        "school": "shadow",
-        "icon": "inv_misc_rune_04.jpg",
-        "id": 16666,
-        "pct": 0.6
+        "pct": 6.5,
+        "avg": 672,
+        "max": 687,
+        "lo": 568,
+        "hi": 687
        }
       ],
       "schools": {
-       "physical": 71.9,
-       "fire": 19.2,
-       "frost": 8.2,
-       "shadow": 0.7
+       "physical": 55.8,
+       "nature": 23.2,
+       "fire": 14.5,
+       "frost": 6.5
       },
       "tables": 10
      },
@@ -3068,31 +3116,41 @@
         "school": "nature",
         "icon": "inv_ability_poison_orb.jpg",
         "id": 1292328,
-        "pct": 66.6
+        "pct": 67.6,
+        "avg": 1690,
+        "max": 3316,
+        "lo": 89,
+        "hi": 3316
        },
        {
-        "name": "Melee",
+        "name": "Melee (Broodweaver Arrax)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 22.2
+        "pct": 22.6,
+        "avg": 903,
+        "max": null,
+        "lo": null,
+        "hi": null
        },
        {
         "name": "Dreadful Pierce",
         "school": "physical",
         "icon": "inv_minespider2_blood.jpg",
         "id": 1292327,
-        "pct": 10.3
+        "pct": 9.8,
+        "avg": 3292,
+        "max": 4067,
+        "lo": 1365,
+        "hi": 4067
        }
       ],
       "schools": {
-       "nature": 66.6,
-       "physical": 32.5,
-       "shadow": 0.6,
-       "fire": 0.3,
+       "nature": 67.6,
+       "physical": 32.4,
        "holy": 0
       },
-      "tables": 10
+      "tables": 9
      },
      "deadly": {
       "at": 1797192003170,
@@ -3341,30 +3399,75 @@
       "fastest": 109,
       "dmg": [
        {
-        "name": "Demonic Rune",
-        "school": "shadow",
-        "icon": "inv_misc_rune_04.jpg",
-        "id": 16666,
-        "pct": 65.5
+        "name": "Blizzard",
+        "school": "frost",
+        "icon": "spell_frost_icestorm.jpg",
+        "id": 1311628,
+        "pct": 36.2,
+        "avg": 605,
+        "max": 905,
+        "lo": 453,
+        "hi": 905
        },
        {
-        "name": "Goblin Sapper Charge",
-        "school": "fire",
-        "icon": "spell_fire_selfdestruct.jpg",
-        "id": 13241,
-        "pct": 26.7
+        "name": "Stalagmite Upheaval",
+        "school": "frost",
+        "icon": "spell_frost_iceshard.jpg",
+        "id": 1305105,
+        "pct": 27.2,
+        "avg": 1541,
+        "max": 2322,
+        "lo": 1116,
+        "hi": 1939
        },
        {
-        "name": "Dark Rune",
-        "school": "shadow",
-        "icon": "inv_misc_rune_04.jpg",
-        "id": 27869,
-        "pct": 7.8
+        "name": "Melee (Chillhowl)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 17.5,
+        "avg": 978,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Rime Slam",
+        "school": "frost",
+        "icon": "spell_frost_iceclaw.jpg",
+        "id": 1302623,
+        "pct": 15.2,
+        "avg": 2089,
+        "max": 3209,
+        "lo": 761,
+        "hi": 3209
+       },
+       {
+        "name": "Snowlder Toss",
+        "school": "frost",
+        "icon": "inv_ammo_snowball.jpg",
+        "id": 1302846,
+        "pct": 3.2,
+        "avg": 3535,
+        "max": 3535,
+        "lo": 3535,
+        "hi": 3535
+       },
+       {
+        "name": "Snowdrift",
+        "school": "frost",
+        "icon": "spell_frost_chillingblast.jpg",
+        "id": 1305338,
+        "pct": 0.6,
+        "avg": 1100,
+        "max": 1238,
+        "lo": null,
+        "hi": null
        }
       ],
       "schools": {
-       "shadow": 73.3,
-       "fire": 26.7
+       "frost": 82.5,
+       "physical": 17.5
       },
       "tables": 10
      },
@@ -7166,40 +7269,15 @@
  },
  "errors": [
   "kills 3338: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "kills 3345: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "kills 3344: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "kills 3339: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "kills 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
   "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
   "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
   "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
-  "top 3489: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3486: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3491: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3487: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3484: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3337: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3338: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3345: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3346: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3341: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3342: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3343: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3344: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3347: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3348: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3339: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 3349: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "top 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "trash 3489: [{\"message\":\"You do not have permission to view this report.\",\"locations\":[{\"line\":1,\"column\":77}],\"path\":[\"reportData\",\"report\"]}]"
+  "retable xwBRPY2jtG7FQ6fA: [{\"message\":\"You do not have permission to view this report.\",\"locations\":[{\"line\":1,\"column\":86}],\"path\":[\"reportData\",\"report\"]}]",
+  "top 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":92}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]"
  ],
  "budget": {
   "limit": 1000,
-  "left": 606.06
+  "left": 559.06
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
