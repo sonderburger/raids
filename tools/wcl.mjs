@@ -138,6 +138,34 @@ async function topKills(enc) {
   };
 }
 
+async function rankedKills(enc) {
+  const page = async (p) => {
+    const r = parse((await gql(`query($id:Int,$p:Int){worldData{encounter(id:$id){fightRankings(metric:speed,page:$p)}}}`, { id: enc, p })).worldData.encounter?.fightRankings) ?? {};
+    return { n: (r.rankings ?? []).length, more: !!r.hasMorePages };
+  };
+  const first = await page(1);
+  if (!first.more) return { at: Date.now(), count: first.n };
+  let lo = 1, hi = 2, capped = false;
+  while (true) {
+    if (!canSpend()) return null;
+    const r = await page(hi);
+    if (!r.more) { if (r.n) return { at: Date.now(), count: (hi - 1) * 50 + r.n }; break; }
+    lo = hi; hi *= 2;
+    if (hi > 4096) { capped = true; break; }
+  }
+  if (capped) return { at: Date.now(), count: lo * 50, capped: true };
+  while (hi - lo > 1) {
+    if (!canSpend()) return null;
+    const mid = (lo + hi) >> 1;
+    const r = await page(mid);
+    if (r.more) lo = mid;
+    else if (r.n) return { at: Date.now(), count: (mid - 1) * 50 + r.n };
+    else hi = mid;
+  }
+  const last = await page(lo);
+  return { at: Date.now(), count: (lo - 1) * 50 + last.n };
+}
+
 async function deadly(enc, refs, size) {
   const cut = Math.max(1, Math.ceil(size * 0.2));
   const tally = {};
@@ -201,7 +229,8 @@ async function trash(enc, reports) {
 
 async function main() {
   const state = load(STATE, {});
-  for (const k of ["zones", "top", "deadly", "trash", "icons"]) state[k] ??= {};
+  for (const k of ["top", "deadly", "trash", "icons"]) state[k] ??= {};
+  delete state.zones;
   const out = { updated: Math.floor(Date.now() / 1000), guild: null, raids: {}, errors, budget: null };
   if (!id || !secret) { note("keys", "WCL_CLIENT_ID or WCL_CLIENT_SECRET is empty in the workflow"); return { out, state }; }
   TOKEN = await token();
@@ -222,22 +251,58 @@ async function main() {
   }
 
   const now = Date.now();
-  const all = { args: "", use: "", vars: {} };
+  state.sample ??= {};
+  state.kills ??= {};
+  state.guild ??= {};
   const ctx = {};
-  for (const [key, z] of Object.entries(zones)) {
-    const encIds = new Set(z.encounters.map((e) => e.id));
-    let st = state.zones[z.id];
-    if (!st || st.v !== 3) st = state.zones[z.id] = { v: 3, until: now, page: 1, newEnd: now, backfilled: false, codes: [], pulls: {}, wipes: {} };
-    ctx[key] = { key, z, encIds, st };
-    if (guild && canSpend()) {
-      const gs = { pulls: {} };
+  for (const [key, z] of Object.entries(zones)) ctx[key] = { key, z, encIds: new Set(z.encounters.map((e) => e.id)) };
+  const encs = Object.values(ctx).flatMap((c) => c.z.encounters.map((e) => ({ ...c, enc: e.id })));
+  const stale = (m, e, age) => !m[e] || now - (m[e].at ?? 0) > age;
+  const oldest = (m) => (a, b) => (m[a.enc]?.at ?? 0) - (m[b.enc]?.at ?? 0);
+
+  for (const c of encs.filter((c) => stale(state.kills, c.enc, 6 * 3600e3)).sort(oldest(state.kills))) {
+    if (!canSpend(budget.limit * 0.6)) break;
+    try { state.kills[c.enc] = await rankedKills(c.enc); } catch (e) { note(`kills ${c.enc}`, e); }
+  }
+
+  for (const c of Object.values(ctx)) {
+    const sm = (state.sample[c.z.id] ??= {});
+    for (let page = 1; page <= 2 && canSpend(budget.limit * 0.45); page++) {
       try {
-        await window(gs, z, encIds, SINCE, now, { args: ",$g:Int", use: ",guildID:$g", vars: { g: guild.id } });
-        ctx[key].guild = summarize(gs.pulls, encIds);
-      } catch (e) {
-        note(`guild logs ${key}`, e);
-      }
+        const r = (await gql(REPORTS({ args: "", use: "", vars: {} }), { z: c.z.id, p: page, s: now - 7 * DAY, e: now })).reportData.reports;
+        for (const rep of r.data) sm[rep.code] = { t: rep.startTime, f: (rep.fights ?? []).filter((f) => c.encIds.has(f.encounterID)).map((f) => [f.encounterID, f.kill ? 1 : 0, f.id, rep.startTime + f.startTime]) };
+        if (!r.has_more_pages) break;
+      } catch (e) { note(`sample ${c.key}`, e); break; }
     }
+    const keep = Object.entries(sm).filter(([, v]) => now - v.t < 7 * DAY).sort((a, b) => b[1].t - a[1].t).slice(0, 400);
+    state.sample[c.z.id] = Object.fromEntries(keep);
+  }
+
+  if (guild && (now - (state.guild.at ?? 0) > 6 * 3600e3) && canSpend(budget.limit * 0.4)) {
+    const res = {};
+    try {
+      for (const c of Object.values(ctx)) {
+        const gs = { pulls: {} };
+        await window(gs, c.z, c.encIds, SINCE, now, { args: ",$g:Int", use: ",guildID:$g", vars: { g: guild.id } });
+        Object.assign(res, summarize(gs.pulls, c.encIds));
+      }
+      state.guild = { at: now, enc: res };
+    } catch (e) { note("guild logs", e); }
+  }
+
+  const wipeRefs = (zid, enc) => Object.entries(state.sample[zid] ?? {}).flatMap(([code, v]) => v.f.filter((f) => f[0] === enc && !f[1]).map((f) => [code, f[2], f[3]])).sort((a, b) => b[2] - a[2]);
+
+  for (const c of encs.filter((c) => stale(state.top, c.enc, DAY)).sort(oldest(state.top))) {
+    if (!canSpend(budget.limit * 0.3)) break;
+    try { state.top[c.enc] = (await topKills(c.enc)) ?? { at: now, fights: 0 }; } catch (e) { note(`top ${c.enc}`, e); }
+  }
+  for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.trash, c.enc, 7 * DAY)).sort(oldest(state.trash))) {
+    if (!canSpend(budget.limit * 0.25)) break;
+    try { const t = await trash(c.enc, state.top[c.enc].from); if (t) state.trash[c.enc] = t; } catch (e) { note(`trash ${c.enc}`, e); }
+  }
+  for (const c of encs.filter((c) => wipeRefs(c.z.id, c.enc).length && stale(state.deadly, c.enc, DAY)).sort(oldest(state.deadly))) {
+    if (!canSpend(budget.limit * 0.2)) break;
+    try { const d = await deadly(c.enc, wipeRefs(c.z.id, c.enc), SIZE[c.key]); if (d) state.deadly[c.enc] = d; } catch (e) { note(`deaths ${c.enc}`, e); }
   }
 
   const want = load("data/spell-ids.json", []).filter((x) => !(x in state.icons));
@@ -246,66 +311,24 @@ async function main() {
     try {
       const d = await gql("{gameData{" + chunk.map((x) => `a${x}:ability(id:${x}){icon}`).join(" ") + "}}");
       for (const x of chunk) state.icons[x] = d.gameData[`a${x}`]?.icon ?? null;
-    } catch (e) {
-      note("icons", e);
-      break;
-    }
-  }
-
-  const encs = Object.values(ctx).flatMap((c) => c.z.encounters.map((e) => ({ ...c, enc: e.id })));
-  const stale = (m, e, age) => !m[e] || now - (m[e].at ?? 0) > age;
-  const oldest = (m) => (a, b) => (m[a.enc]?.at ?? 0) - (m[b.enc]?.at ?? 0);
-
-  for (const c of encs.filter((c) => stale(state.top, c.enc, DAY)).sort(oldest(state.top))) {
-    if (!canSpend(budget.limit * 0.35)) break;
-    try { state.top[c.enc] = (await topKills(c.enc)) ?? { at: now, fights: 0 }; } catch (e) { note(`top ${c.enc}`, e); }
-  }
-  for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.trash, c.enc, 7 * DAY)).sort(oldest(state.trash))) {
-    if (!canSpend(budget.limit * 0.3)) break;
-    try { const t = await trash(c.enc, state.top[c.enc].from); if (t) state.trash[c.enc] = t; } catch (e) { note(`trash ${c.enc}`, e); }
-  }
-  for (const c of encs.filter((c) => (c.st.wipes[c.enc] ?? []).length && stale(state.deadly, c.enc, DAY)).sort(oldest(state.deadly))) {
-    if (!canSpend(budget.limit * 0.25)) break;
-    try { const d = await deadly(c.enc, c.st.wipes[c.enc], SIZE[c.key]); if (d) state.deadly[c.enc] = d; } catch (e) { note(`deaths ${c.enc}`, e); }
-  }
-
-  for (const c of Object.values(ctx)) {
-    try {
-      const to = Date.now();
-      if (await window(c.st, c.z, c.encIds, c.st.newEnd - 6 * 3600e3, to, all)) c.st.newEnd = to;
-    } catch (e) {
-      note(`new logs ${c.z.name}`, e);
-    }
-  }
-
-  const open = Object.values(ctx).filter((c) => !c.st.backfilled);
-  while (open.length && canSpend()) {
-    for (const c of [...open]) {
-      if (!canSpend()) break;
-      try {
-        const r = (await gql(REPORTS(all), { z: c.z.id, p: c.st.page, s: SINCE, e: c.st.until })).reportData.reports;
-        r.data.forEach((rep) => record(c.st, rep, c.encIds));
-        c.st.page++;
-        if (!r.has_more_pages || !r.data.length) { c.st.backfilled = true; open.splice(open.indexOf(c), 1); }
-      } catch (e) {
-        note(`older logs ${c.z.name}`, e);
-        open.splice(open.indexOf(c), 1);
-      }
-    }
+    } catch (e) { note("icons", e); break; }
   }
 
   for (const [key, c] of Object.entries(ctx)) {
-    const logged = summarize(c.st.pulls, c.encIds);
+    const sm = Object.values(state.sample[c.z.id] ?? {});
+    const week = Object.fromEntries([...c.encIds].map((e) => [e, { pulls: 0, kills: 0, wipes: 0 }]));
+    for (const rep of sm) for (const [enc, kill] of rep.f) { const w = week[enc]; w.pulls++; kill ? w.kills++ : w.wipes++; }
     out.raids[key] = {
       zoneID: c.z.id,
       zone: c.z.name,
-      scan: { reports: c.st.codes.length, complete: c.st.backfilled },
+      sample: { reports: sm.length },
       encounters: Object.fromEntries(c.z.encounters.map((e) => {
         const t = state.top[e.id];
         return [e.id, {
           name: e.name,
-          logged: logged[e.id],
-          guild: c.guild?.[e.id] ?? null,
+          kills: state.kills[e.id] ?? null,
+          week: week[e.id],
+          guild: state.guild.enc?.[e.id] ?? null,
           top: t?.fights ? { fights: t.fights, comp: t.comp, fastest: t.fastest, dmg: t.dmg, schools: t.schools, tables: t.tables } : null,
           deadly: state.deadly[e.id]?.spells?.length ? state.deadly[e.id] : null,
           trash: state.trash[e.id]?.packs ? state.trash[e.id] : null,
