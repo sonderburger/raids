@@ -35,25 +35,30 @@ async function gql(query, variables = {}) {
 }
 const parse = (v) => (typeof v === "string" ? JSON.parse(v) : v);
 
+const probe = {};
 async function findZones() {
+  let best = null;
   for (const host of HOSTS) {
     try {
       HOST = host;
-      TOKEN = await token(host);
-      const d = await gql("{worldData{expansions{id name zones{id name encounters{id name}}}}}");
+      const tok = await token(host);
+      TOKEN = tok;
+      const d = await gql("{worldData{zones{id name expansion{name} encounters{id name}}}}");
       const zones = {};
-      for (const ex of d.worldData.expansions)
-        for (const z of ex.zones ?? [])
-          for (const [key, name] of Object.entries(RAIDS))
-            if (!zones[key] && z.name.toLowerCase().includes(name.toLowerCase())) zones[key] = z;
-      if (Object.keys(zones).length) return zones;
-      note(host, "no matching zones");
+      for (const z of d.worldData.zones ?? [])
+        for (const [key, name] of Object.entries(RAIDS))
+          if (z.name.toLowerCase().includes(name.toLowerCase()) && (!zones[key] || z.id > zones[key].id)) zones[key] = z;
+      probe[host] = Object.values(zones).map((z) => `${z.id} ${z.name} (${z.expansion?.name})`);
+      const score = Object.keys(zones).length + (zones.hyjal ? 10 : 0) + (zones.bd ? 10 : 0);
+      if (!best || score > best.score) best = { host, tok, zones, score };
     } catch (e) {
       note(host, e);
     }
   }
-  HOST = null;
-  return {};
+  if (!best) { HOST = null; return {}; }
+  HOST = best.host;
+  TOKEN = best.tok;
+  return best.zones;
 }
 
 async function budgetLeft() {
@@ -94,7 +99,7 @@ async function scan(zoneID, encounters, filter, maxPages) {
   for (let page = 1; page <= maxPages; page++) {
     if ((await budgetLeft()) < 400) { note(`scan ${zoneID}`, "stopped early, API points low"); break; }
     const d = await gql(
-      `query($z:Int,$p:Int,$s:Float${filter.args}){reportData{reports(zoneID:$z,page:$p,limit:100,startTime:$s${filter.use}){has_more_pages data{code startTime ${FIGHTS}}}}}`,
+      `query($z:Int,$p:Int,$s:Float${filter.args}){reportData{reports(zoneID:$z,page:$p,limit:25,startTime:$s${filter.use}){has_more_pages data{code startTime ${FIGHTS}}}}}`,
       { z: zoneID, p: page, s: SINCE, ...filter.vars });
     const r = d.reportData.reports;
     reports += r.data.length;
@@ -150,7 +155,7 @@ async function topExecution(enc) {
 }
 
 async function main() {
-  const out = { updated: Math.floor(Date.now() / 1000), host: null, guild: null, raids: {}, errors };
+  const out = { updated: Math.floor(Date.now() / 1000), host: null, guild: null, raids: {}, errors, probe };
   if (!id || !secret) return out;
   const zones = await findZones();
   out.host = HOST;
@@ -168,14 +173,14 @@ async function main() {
     out.raids[key] = raid;
     for (const e of z.encounters) raid.encounters[e.id] = { name: e.name, logged: null, guild: null, top: null };
     try {
-      const all = await scan(z.id, z.encounters, { args: "", use: "", vars: {} }, 40);
+      const all = await scan(z.id, z.encounters, { args: "", use: "", vars: {} }, 120);
       for (const [eid, v] of Object.entries(all)) raid.encounters[eid].logged = v;
     } catch (e) {
       note(`all logs ${key}`, e);
     }
     if (guild)
       try {
-        const g = await scan(z.id, z.encounters, { args: ",$g:Int", use: ",guildID:$g", vars: { g: guild.id } }, 10);
+        const g = await scan(z.id, z.encounters, { args: ",$g:Int", use: ",guildID:$g", vars: { g: guild.id } }, 20);
         for (const [eid, v] of Object.entries(g)) raid.encounters[eid].guild = v;
       } catch (e) {
         note(`guild logs ${key}`, e);
