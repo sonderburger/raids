@@ -308,6 +308,4 @@ async function main() {
 const { out, state } = await main();
 fs.mkdirSync("data", { recursive: true });
 fs.writeFileSync(STATE, JSON.stringify(state));
-const prev = load(OUT, {});
-const body = ({ updated, budget, ...rest }) => JSON.stringify(rest);
-if (body(prev) !== body(out)) fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
+fs.writeFileSync(OUT, JSON.stringify(out, null, 1));
