@@ -139,6 +139,22 @@ async function window(st, z, encIds, from, to, extra) {
   }
 }
 
+async function retable(prev) {
+  const tables = [], from = [];
+  for (const [code, fight] of prev.from) {
+    if (!canSpend()) break;
+    try {
+      const t = parse((await gql("query($c:String,$f:[Int]){reportData{report(code:$c){table(dataType:DamageTaken,viewBy:Ability,fightIDs:$f)}}}", { c: code, f: [fight] })).reportData.report.table);
+      tables.push((t.data ?? t).entries ?? []);
+      from.push([code, fight]);
+    } catch (e) {
+      if (!quiet(e)) note(`retable ${code}`, e);
+    }
+  }
+  if (!tables.length) return null;
+  return { ...prev, at: Date.now(), ...shareTable(tables), tables: tables.length, from };
+}
+
 async function topKills(enc) {
   const rank = async (metric) => parse((await gql(`query($id:Int){worldData{encounter(id:$id){fightRankings(metric:${metric})}}}`, { id: enc })).worldData.encounter?.fightRankings) ?? {};
   const ex = await rank("execution"), sp = await rank("speed");
@@ -373,7 +389,7 @@ async function main() {
 
   for (const c of encs.filter((c) => stale(state.kills, c.enc, 6 * 3600e3)).sort(oldest(state.kills))) {
     if (!canSpend(budget.limit * 0.6)) break;
-    try { state.kills[c.enc] = await rankedKills(c.enc); } catch (e) { note(`kills ${c.enc}`, e); }
+    try { const k = await rankedKills(c.enc); if (k) state.kills[c.enc] = k; } catch (e) { note(`kills ${c.enc}`, e); if (String(e.message).includes("database points")) break; }
   }
 
   for (const c of Object.values(ctx)) {
@@ -406,7 +422,11 @@ async function main() {
 
   for (const c of encs.filter((c) => stale(state.top, c.enc, DAY)).sort(oldest(state.top))) {
     if (!canSpend(budget.limit * 0.3)) break;
-    try { state.top[c.enc] = (await topKills(c.enc)) ?? { at: now, fights: 0 }; } catch (e) { note(`top ${c.enc}`, e); }
+    const prev = state.top[c.enc];
+    try {
+      if (prev?.from?.length && prev.comp) { const r = await retable(prev); if (r) state.top[c.enc] = r; }
+      else state.top[c.enc] = (await topKills(c.enc)) ?? { at: now, fights: 0 };
+    } catch (e) { note(`top ${c.enc}`, e); if (String(e.message).includes("database points")) break; }
   }
   state.raidTrash ??= {};
   for (const c of Object.values(ctx)) {
