@@ -65,18 +65,22 @@ function shareTable(lists) {
     if (!total) continue;
     n++;
     for (const x of rows) {
-      acc[x.name] ??= { name: x.name, school: SCHOOLS[x.type] ?? "chaos", icon: x.abilityIcon ?? null, id: x.guid ?? null, sum: 0 };
-      acc[x.name].sum += (x.total / total) * 100;
+      acc[x.name] ??= { name: x.name, school: SCHOOLS[x.type] ?? "chaos", icon: x.abilityIcon ?? null, id: x.guid ?? null, sum: 0, dmg: 0, hits: 0, max: 0 };
+      const a = acc[x.name];
+      a.sum += (x.total / total) * 100;
+      a.dmg += x.total;
+      a.hits += (x.hitCount ?? 0) + (x.tickCount ?? 0);
+      for (const h of x.hitdetails ?? []) a.max = Math.max(a.max, h.max ?? 0);
     }
   }
-  const rows = Object.values(acc).map((x) => ({ name: x.name, school: x.school, icon: x.icon, id: x.id, pct: round(x.sum / (n || 1)) })).sort((a, b) => b.pct - a.pct);
+  const rows = Object.values(acc).map((x) => ({ name: x.name, school: x.school, icon: x.icon, id: x.id, pct: round(x.sum / (n || 1)), avg: x.hits ? Math.round(x.dmg / x.hits) : null, max: x.max || null })).sort((a, b) => b.pct - a.pct);
   const schools = {};
   for (const r of rows) schools[r.school] = round((schools[r.school] ?? 0) + r.pct);
   return { dmg: rows.filter((r) => r.pct >= 0.5).slice(0, 14), schools };
 }
 
 const REPORTS = (extra) =>
-  `query($z:Int,$p:Int,$s:Float,$e:Float${extra.args}){reportData{reports(zoneID:$z,page:$p,limit:25,startTime:$s,endTime:$e${extra.use}){has_more_pages data{code startTime fights(killType:Encounters){id encounterID kill fightPercentage startTime}}}}}`;
+  `query($z:Int,$p:Int,$s:Float,$e:Float${extra.args}){reportData{reports(zoneID:$z,page:$p,limit:25,startTime:$s,endTime:$e${extra.use}){has_more_pages data{code startTime fights(killType:Encounters){id encounterID kill fightPercentage startTime endTime}}}}}`;
 
 function record(st, rep, encIds) {
   if (st.codes) { if (st.codes.includes(rep.code)) return; st.codes.push(rep.code); }
@@ -253,6 +257,65 @@ async function trash(enc, reports) {
   return { at: Date.now(), packs: 0, mobs: [], dmg: [] };
 }
 
+async function raidTrash(c, candidates) {
+  let best = null;
+  for (const code of candidates.slice(0, 4)) {
+    if (!canSpend(200)) break;
+    try {
+      const rep = (await gql(`query($c:String){reportData{report(code:$c){fights{id encounterID kill startTime endTime name enemyNPCs{gameID instanceCount}} masterData{actors(type:"NPC"){gameID name}}}}}`, { c: code })).reportData.report;
+      const kills = new Set(rep.fights.filter((f) => f.encounterID && f.kill).map((f) => f.encounterID));
+      if (!best || kills.size > best.kills) best = { code, rep, kills: kills.size };
+    } catch (e) { if (!quiet(e)) note(`raid trash ${c.key}`, e); }
+  }
+  if (!best) return null;
+  const fights = [...best.rep.fights].sort((a, b) => a.startTime - b.startTime);
+  const names = Object.fromEntries(best.rep.masterData.actors.map((a) => [a.gameID, a.name]));
+  const bossNames = new Set(fights.filter((f) => f.encounterID).map((f) => f.name));
+  const mobs = {};
+  const packs = [];
+  fights.forEach((f, i) => {
+    if (f.encounterID || f.endTime <= f.startTime || bossNames.has(f.name)) return;
+    const next = fights.slice(i + 1).find((x) => x.encounterID && c.encIds.has(x.encounterID));
+    packs.push(f.id);
+    for (const n of f.enemyNPCs ?? []) {
+      const nm = names[n.gameID] ?? String(n.gameID);
+      const m = (mobs[nm] ??= { count: 0, enc: next?.encounterID ?? null, abilities: {} });
+      m.count += n.instanceCount ?? 1;
+      if (!m.enc && next) m.enc = next.encounterID;
+    }
+  });
+  if (!packs.length) return null;
+  const tbl = async (q) => parse((await gql(q, { c: best.code, f: packs })).reportData.report.table);
+  if (canSpend(100)) {
+    try {
+      const t = await tbl("query($c:String,$f:[Int]){reportData{report(code:$c){table(dataType:DamageTaken,viewBy:Ability,fightIDs:$f)}}}");
+      for (const x of abilityRows((t.data ?? t).entries)) {
+        const hits = (x.hitCount ?? 0) + (x.tickCount ?? 0);
+        const max = Math.max(0, ...(x.hitdetails ?? []).map((h) => h.max ?? 0));
+        for (const src of x.sources ?? []) {
+          const m = mobs[src.name];
+          if (!m) continue;
+          m.abilities[x.name] = { name: x.name, id: x.guid ?? null, icon: x.abilityIcon ?? null, school: SCHOOLS[x.type] ?? "chaos", avg: hits ? Math.round(x.total / hits) : null, max: max || null };
+        }
+      }
+    } catch (e) { note(`trash dmg ${c.key}`, e); }
+  }
+  if (canSpend(100)) {
+    try {
+      const t = await tbl("query($c:String,$f:[Int]){reportData{report(code:$c){table(dataType:Casts,hostilityType:Enemies,viewBy:Source,fightIDs:$f)}}}");
+      for (const src of (t.data ?? t).entries ?? []) {
+        const m = mobs[src.name];
+        if (!m) continue;
+        for (const a of src.abilities ?? src.entries ?? []) {
+          if (!a.name || m.abilities[a.name] || /^(melee|attack|auto shot|shoot)$/i.test(a.name)) continue;
+          m.abilities[a.name] = { name: a.name, id: a.guid ?? null, icon: a.abilityIcon ?? null, school: SCHOOLS[a.type] ?? "chaos", avg: null, max: null, cast: true };
+        }
+      }
+    } catch (e) { note(`trash casts ${c.key}`, e); }
+  }
+  return { at: Date.now(), from: best.code, mobs: Object.fromEntries(Object.entries(mobs).map(([k, v]) => [k, { ...v, abilities: Object.values(v.abilities) }])) };
+}
+
 async function main() {
   const state = load(STATE, {});
   for (const k of ["top", "deadly", "trash", "icons"]) state[k] ??= {};
@@ -297,7 +360,7 @@ async function main() {
     for (let page = 1; page <= 2 && canSpend(budget.limit * 0.45); page++) {
       try {
         const r = (await gql(REPORTS({ args: "", use: "", vars: {} }), { z: c.z.id, p: page, s: wk, e: now })).reportData.reports;
-        for (const rep of r.data) sm[rep.code] = { t: rep.startTime, f: (rep.fights ?? []).filter((f) => c.encIds.has(f.encounterID)).map((f) => [f.encounterID, f.kill ? 1 : 0, f.id, rep.startTime + f.startTime]) };
+        for (const rep of r.data) sm[rep.code] = { t: rep.startTime, f: (rep.fights ?? []).filter((f) => c.encIds.has(f.encounterID)).map((f) => [f.encounterID, f.kill ? 1 : 0, f.id, rep.startTime + f.startTime, Math.round((f.endTime - f.startTime) / 1000)]) };
         if (!r.has_more_pages) break;
       } catch (e) { note(`sample ${c.key}`, e); break; }
     }
@@ -323,6 +386,13 @@ async function main() {
     if (!canSpend(budget.limit * 0.3)) break;
     try { state.top[c.enc] = (await topKills(c.enc)) ?? { at: now, fights: 0 }; } catch (e) { note(`top ${c.enc}`, e); }
   }
+  state.raidTrash ??= {};
+  for (const c of Object.values(ctx)) {
+    if (!canSpend(budget.limit * 0.25) || !stale(state.raidTrash, c.key, 7 * DAY)) continue;
+    const cand = [...new Set(c.z.encounters.slice().reverse().flatMap((e) => (state.top[e.id]?.from ?? []).slice(0, 2).map((f) => f[0])))];
+    if (!cand.length) continue;
+    try { const t = await raidTrash(c, cand); if (t) state.raidTrash[c.key] = t; } catch (e) { note(`raid trash ${c.key}`, e); }
+  }
   for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.trash, c.enc, 7 * DAY)).sort(oldest(state.trash))) {
     if (!canSpend(budget.limit * 0.25)) break;
     try { const t = await trash(c.enc, state.top[c.enc].from); if (t) state.trash[c.enc] = t; } catch (e) { note(`trash ${c.enc}`, e); }
@@ -343,12 +413,14 @@ async function main() {
 
   for (const [key, c] of Object.entries(ctx)) {
     const sm = Object.values(state.sample[c.z.id] ?? {});
-    const week = Object.fromEntries([...c.encIds].map((e) => [e, { pulls: 0, kills: 0, wipes: 0 }]));
-    for (const rep of sm) for (const [enc, kill] of rep.f) { const w = week[enc]; w.pulls++; kill ? w.kills++ : w.wipes++; }
+    const week = Object.fromEntries([...c.encIds].map((e) => [e, { pulls: 0, kills: 0, wipes: 0, killTime: 0 }]));
+    for (const rep of sm) for (const [enc, kill, , , dur] of rep.f) { const w = week[enc]; w.pulls++; if (kill) { w.kills++; w.killTime += dur || 0 } else w.wipes++; }
+    for (const w of Object.values(week)) { w.avgKill = w.kills && w.killTime ? Math.round(w.killTime / w.kills) : null; delete w.killTime }
     out.raids[key] = {
       zoneID: c.z.id,
       zone: c.z.name,
       sample: { reports: sm.length, since: weekStart(now) },
+      trash: state.raidTrash[key] ?? null,
       encounters: Object.fromEntries(c.z.encounters.map((e) => {
         const t = state.top[e.id];
         return [e.id, {
