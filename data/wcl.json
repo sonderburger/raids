@@ -1,5 +1,5 @@
 {
- "updated": 1797192071,
+ "updated": 1797192136,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -9,7 +9,8 @@
    "zoneID": 3003,
    "zone": "Barrow Deeps",
    "sample": {
-    "reports": 40
+    "reports": 40,
+    "since": 1796828400000
    },
    "encounters": {
     "3483": {
@@ -1138,7 +1139,8 @@
    "zoneID": 3002,
    "zone": "Hyjal Summit",
    "sample": {
-    "reports": 26
+    "reports": 26,
+    "since": 1796828400000
    },
    "encounters": {
     "3337": {
@@ -3097,7 +3099,8 @@
    "zoneID": 3001,
    "zone": "Onyxia",
    "sample": {
-    "reports": 47
+    "reports": 47,
+    "since": 1796828400000
    },
    "encounters": {
     "251084": {
@@ -3259,7 +3262,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 249.39999999999998
+  "left": 247.39999999999998
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
