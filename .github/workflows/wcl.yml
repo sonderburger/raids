@@ -1,11 +1,11 @@
 name: wcl
 on:
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     paths:
-      - tools/wcl.py
+      - tools/wcl.mjs
       - .github/workflows/wcl.yml
 permissions:
   contents: write
@@ -17,10 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 tools/wcl.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node tools/wcl.mjs
         env:
-          WCL_CLIENT_ID: ${{ secrets.WCL_CLIENT_ID }}
-          WCL_CLIENT_SECRET: ${{ secrets.WCL_CLIENT_SECRET }}
+          WCL_CLIENT_ID: ${{ secrets.WCL_CLIENT_ID || vars.WCL_CLIENT_ID }}
+          WCL_CLIENT_SECRET: ${{ secrets.WCL_CLIENT_SECRET || vars.WCL_CLIENT_SECRET }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
