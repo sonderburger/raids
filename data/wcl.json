@@ -1,0 +1,13 @@
+{
+ "updated": 1797186692,
+ "host": null,
+ "guild": null,
+ "raids": {},
+ "errors": [
+  "forever.warcraftlogs.com: HTTP Error 400: Bad Request",
+  "www.warcraftlogs.com: HTTP Error 400: Bad Request",
+  "classic.warcraftlogs.com: HTTP Error 400: Bad Request",
+  "fresh.warcraftlogs.com: HTTP Error 400: Bad Request",
+  "vanilla.warcraftlogs.com: HTTP Error 400: Bad Request"
+ ]
+}
