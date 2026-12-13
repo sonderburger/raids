@@ -82,15 +82,18 @@ function shareTable(lists) {
     if (!total) continue;
     n++;
     for (const x of rows) {
-      acc[x.name] ??= { name: x.name, school: SCHOOLS[x.type] ?? "chaos", icon: x.abilityIcon ?? null, id: x.guid ?? null, sum: 0, dmg: 0, hits: 0, max: 0 };
+      acc[x.name] ??= { name: x.name, school: SCHOOLS[x.type] ?? "chaos", icon: x.abilityIcon ?? null, id: x.guid ?? null, sum: 0, dmg: 0, hits: 0, max: 0, lo: 0, hi: 0 };
       const a = acc[x.name];
       a.sum += (x.total / total) * 100;
       a.dmg += x.total;
       a.hits += (x.hitCount ?? 0) + (x.tickCount ?? 0);
-      for (const h of x.hitdetails ?? []) a.max = Math.max(a.max, h.max ?? 0);
+      for (const h of x.hitdetails ?? []) {
+        a.max = Math.max(a.max, h.max ?? 0);
+        if (h.type === "Hit" || h.type === "Tick") { if (h.min && (!a.lo || h.min < a.lo)) a.lo = h.min; if (h.max > a.hi) a.hi = h.max; }
+      }
     }
   }
-  const rows = Object.values(acc).map((x) => ({ name: x.name, school: x.school, icon: x.icon, id: x.id, pct: round(x.sum / (n || 1)), avg: x.hits ? Math.round(x.dmg / x.hits) : null, max: x.max || null })).sort((a, b) => b.pct - a.pct);
+  const rows = Object.values(acc).map((x) => ({ name: x.name, school: x.school, icon: x.icon, id: x.id, pct: round(x.sum / (n || 1)), avg: x.hits ? Math.round(x.dmg / x.hits) : null, max: x.max || null, lo: x.lo || null, hi: x.hi || null })).sort((a, b) => b.pct - a.pct);
   const schools = {};
   for (const r of rows) schools[r.school] = round((schools[r.school] ?? 0) + r.pct);
   return { dmg: rows.filter((r) => r.pct >= 0.5).slice(0, 14), schools };
@@ -309,10 +312,12 @@ async function raidTrash(c, candidates) {
       for (const x of abilityRows((t.data ?? t).entries)) {
         const hits = (x.hitCount ?? 0) + (x.tickCount ?? 0);
         const max = Math.max(0, ...(x.hitdetails ?? []).map((h) => h.max ?? 0));
+        const plain = (x.hitdetails ?? []).filter((h) => h.type === "Hit" || h.type === "Tick");
+        const lo = plain.length ? Math.min(...plain.map((h) => h.min || Infinity)) : null, hi = plain.length ? Math.max(...plain.map((h) => h.max || 0)) : null;
         for (const src of x.sources ?? []) {
           const m = mobs[src.name];
           if (!m) continue;
-          m.abilities[x.name] = { name: x.name, id: x.guid ?? null, icon: x.abilityIcon ?? null, school: SCHOOLS[x.type] ?? "chaos", avg: hits ? Math.round(x.total / hits) : null, max: max || null };
+          m.abilities[x.name] = { name: x.name, id: x.guid ?? null, icon: x.abilityIcon ?? null, school: SCHOOLS[x.type] ?? "chaos", avg: hits ? Math.round(x.total / hits) : null, max: max || null, lo: Number.isFinite(lo) ? lo : null, hi: hi || null };
         }
       }
     } catch (e) { note(`trash dmg ${c.key}`, e); }
