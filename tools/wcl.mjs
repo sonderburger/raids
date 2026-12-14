@@ -412,7 +412,7 @@ async function logTimeline(enc, refs, dmgRows) {
       const missing = (dmgRows ?? []).filter((x) => x.id > 0 && !x.name.startsWith("Melee") && !have.has(x.name) && x.pct >= 0.5).slice(0, 4);
       const ANCHOR = { 251084: 18392 };
       const firstCast = async (cc, ff, fs, aid) => {
-        const e = (await gql("query($c:String,$f:[Int],$x:String){reportData{report(code:$c){events(fightIDs:$f,filterExpression:$x,limit:1){data}}}}", { c: cc, f: [ff], x: `ability.id = ${aid} and type = "cast"` })).reportData.report.events;
+        const e = (await gql("query($c:String,$f:[Int],$x:String){reportData{report(code:$c){events(dataType:Casts,hostilityType:Enemies,fightIDs:$f,filterExpression:$x,limit:1){data}}}}", { c: cc, f: [ff], x: `ability.id = ${aid}` })).reportData.report.events;
         const ev = (parse(e.data) ?? [])[0];
         return ev ? (ev.timestamp - fs) / 1000 : null;
       };
@@ -424,7 +424,7 @@ async function logTimeline(enc, refs, dmgRows) {
           try {
             const fr = cc === code && ff === fight ? f : (await gql("query($c:String,$f:[Int]){reportData{report(code:$c){fights(fightIDs:$f){startTime endTime}}}}", { c: cc, f: [ff] })).reportData.report.fights?.[0];
             if (!fr) continue;
-            const e = (await gql("query($c:String,$f:[Int],$s:Float,$e:Float,$x:String){reportData{report(code:$c){events(fightIDs:$f,startTime:$s,endTime:$e,filterExpression:$x,limit:3000){data}}}}", { c: cc, f: [ff], s: fr.startTime, e: fr.endTime, x: `ability.id = ${m.id} and type = "damage"` })).reportData.report.events;
+            const e = (await gql("query($c:String,$f:[Int],$s:Float,$e:Float,$x:String){reportData{report(code:$c){events(dataType:DamageDone,hostilityType:Enemies,fightIDs:$f,startTime:$s,endTime:$e,filterExpression:$x,limit:3000){data}}}}", { c: cc, f: [ff], s: fr.startTime, e: fr.endTime, x: `ability.id = ${m.id}` })).reportData.report.events;
             const hits = (parse(e.data) ?? []).map((ev) => (ev.timestamp - fr.startTime) / 1000).sort((x, y) => x - y);
             note(`dbg ${enc} ${m.name} ${m.id} ${cc}:${ff} hits=${hits.length} raw=${String(e.data).slice(0, 80)}`);
             if (!hits.length) continue;
