@@ -1,5 +1,5 @@
 {
- "updated": 1797276848,
+ "updated": 1797276923,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -8335,7 +8335,7 @@
       ]
      },
      "logtl": {
-      "at": 1797276851495,
+      "at": 1797276926719,
       "from": [
        "4gTk3vL2PYdwCqBr",
        6
@@ -8508,6 +8508,18 @@
         ]
        },
        {
+        "name": "Breath",
+        "id": 1297588,
+        "icon": "spell_fire_fire.jpg",
+        "school": "fire",
+        "src": null,
+        "times": [
+         186
+        ],
+        "hitTimed": true,
+        "other": true
+       },
+       {
         "name": "Bellowing Roar",
         "id": 22686,
         "icon": "spell_shadow_charm.jpg",
@@ -8547,11 +8559,11 @@
   "dbg 251084 Breath 1297588 qHR2gmrDMTpfCFWv:9 hits=0 raw=: undefined",
   "dbg 251084 Breath 1297588 1kCHp6hgvrwWA2LD:1 hits=0 raw=: undefined",
   "dbg 251084 Breath 1297588 VTm1byfCkj9acBRg:7 hits=0 raw=: undefined",
-  "dbg 251084 Breath 1297588 94QcZwMnAaLGq38p:6 hits=0 raw=: undefined"
+  "dbg 251084 Breath 1297588 GtaJB6KxbW7qvDQT:1 hits=18 raw=[object Object],[object Object],[object Object],[object Object],[object Object],: undefined"
  ],
  "budget": {
   "limit": 1000,
-  "left": 364
+  "left": 349
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
