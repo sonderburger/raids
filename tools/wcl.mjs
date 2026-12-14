@@ -410,16 +410,35 @@ async function logTimeline(enc, refs, dmgRows) {
       }).filter((c) => c.times.length && c.times.length <= 120).sort((a, b) => a.times[0] - b.times[0]);
       const have = new Set(rows.map((x) => x.name));
       const missing = (dmgRows ?? []).filter((x) => x.id > 0 && !x.name.startsWith("Melee") && !have.has(x.name) && x.pct >= 0.5).slice(0, 4);
+      const ANCHOR = { 251084: 18392 };
+      const firstCast = async (cc, ff, fs, aid) => {
+        const e = (await gql("query($c:String,$f:[Int],$a:Float){reportData{report(code:$c){events(dataType:Casts,hostilityType:Enemies,abilityID:$a,fightIDs:$f,limit:1){data}}}}", { c: cc, f: [ff], a: aid })).reportData.report.events;
+        const ev = (parse(e.data) ?? [])[0];
+        return ev ? (ev.timestamp - fs) / 1000 : null;
+      };
+      const base = ANCHOR[enc] ? rows.find((x) => x.id === ANCHOR[enc])?.times?.[0] ?? null : 0;
       for (const m of missing) {
-        if (!canSpend(100)) break;
-        try {
-          const e = (await gql("query($c:String,$f:[Int],$a:Float){reportData{report(code:$c){events(dataType:DamageTaken,abilityID:$a,fightIDs:$f,limit:2000){data}}}}", { c: code, f: [fight], a: m.id })).reportData.report.events;
-          const hits = (parse(e.data) ?? []).map((ev) => (ev.timestamp - f.startTime) / 1000).sort((a, b) => a - b);
-          const times = [];
-          let last = -99;
-          for (const t of hits) { if (t - last > 6) times.push(Math.round(t)); last = t; }
-          if (times.length) rows.push({ name: m.name, id: m.id, icon: m.icon, school: m.school, src: null, times, hitTimed: true });
-        } catch (err) { if (!quiet(err)) note(`timeline hits ${enc}`, err); }
+        for (const [cc, ff] of refs.slice(0, 5)) {
+          if (!canSpend(100)) break;
+          try {
+            const fr = cc === code && ff === fight ? f : (await gql("query($c:String,$f:[Int]){reportData{report(code:$c){fights(fightIDs:$f){startTime endTime}}}}", { c: cc, f: [ff] })).reportData.report.fights?.[0];
+            if (!fr) continue;
+            const e = (await gql("query($c:String,$f:[Int],$a:Float){reportData{report(code:$c){events(dataType:DamageTaken,abilityID:$a,fightIDs:$f,limit:2000){data}}}}", { c: cc, f: [ff], a: m.id })).reportData.report.events;
+            const hits = (parse(e.data) ?? []).map((ev) => (ev.timestamp - fr.startTime) / 1000).sort((x, y) => x - y);
+            if (!hits.length) continue;
+            let shift = 0;
+            if (ANCHOR[enc] && base != null && !(cc === code && ff === fight)) {
+              const a0 = await firstCast(cc, ff, fr.startTime, ANCHOR[enc]);
+              if (a0 == null) continue;
+              shift = base - a0;
+            }
+            const times = [];
+            let last = -99;
+            for (const t of hits) { if (t - last > 6) times.push(Math.round(t + shift)); last = t; }
+            rows.push({ name: m.name, id: m.id, icon: m.icon, school: m.school, src: null, times: times.filter((t) => t >= 0), hitTimed: true, other: !(cc === code && ff === fight) });
+            break;
+          } catch (err) { if (!quiet(err)) note(`timeline hits ${enc}`, err); }
+        }
       }
       rows.sort((a, b) => a.times[0] - b.times[0]);
       const names = Object.fromEntries((r.phases ?? []).filter((p) => p.encounterID === enc).flatMap((p) => p.phases.map((x) => [x.id, x.name])));
