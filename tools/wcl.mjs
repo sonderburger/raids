@@ -256,17 +256,26 @@ async function deadly(enc, refs, size) {
   return { at: Date.now(), wipes: used, cut, spells: Object.values(tally).sort((a, b) => b.deaths - a.deaths).slice(0, 5) };
 }
 
-async function trash(enc, reports) {
+function inRaid(fights, encIds) {
+  const raid = fights.filter((f) => encIds.has(f.encounterID));
+  if (!raid.length) return () => false;
+  const zones = new Set(raid.map((f) => f.gameZone?.id).filter(Boolean));
+  const from = Math.min(...raid.map((f) => f.startTime)) - 45 * 60e3, to = Math.max(...raid.map((f) => f.endTime));
+  return (f) => f.startTime >= from && f.endTime <= to && (!zones.size || !f.gameZone || zones.has(f.gameZone.id));
+}
+
+async function trash(enc, reports, encIds) {
   for (const [code, fightID] of reports.slice(0, 4)) {
     if (!canSpend(150)) return null;
     try {
-      const rep = (await gql(`query($c:String){reportData{report(code:$c){fights{id encounterID startTime endTime name enemyNPCs{gameID instanceCount}} masterData{actors(type:"NPC"){gameID name}}}}}`, { c: code })).reportData.report;
+      const rep = (await gql(`query($c:String){reportData{report(code:$c){fights{id encounterID startTime endTime name gameZone{id} enemyNPCs{gameID instanceCount}} masterData{actors(type:"NPC"){gameID name}}}}}`, { c: code })).reportData.report;
       const fights = [...rep.fights].sort((a, b) => a.startTime - b.startTime);
       const boss = fights.find((f) => f.id === fightID);
       if (!boss) continue;
-      const prev = fights.filter((f) => f.encounterID && f.encounterID !== enc && f.endTime <= boss.startTime).pop();
+      const prev = fights.filter((f) => encIds.has(f.encounterID) && f.encounterID !== enc && f.endTime <= boss.startTime).pop();
       const start = prev ? prev.endTime : 0;
-      const packs = fights.filter((f) => !f.encounterID && f.startTime >= start && f.endTime <= boss.startTime && f.endTime > f.startTime && f.name !== boss.name && !(prev && f.name === prev.name));
+      const ok = inRaid(fights, encIds);
+      const packs = fights.filter((f) => !f.encounterID && ok(f) && f.startTime >= start && f.endTime <= boss.startTime && f.endTime > f.startTime && f.name !== boss.name && !(prev && f.name === prev.name));
       if (!packs.length) continue;
       const names = Object.fromEntries(rep.masterData.actors.map((a) => [a.gameID, a.name]));
       const mobs = {};
@@ -298,7 +307,7 @@ async function raidTrash(c, candidates) {
   for (const code of candidates.slice(0, 4)) {
     if (!canSpend(200)) break;
     try {
-      const rep = (await gql(`query($c:String){reportData{report(code:$c){fights{id encounterID kill startTime endTime name enemyNPCs{gameID instanceCount}} masterData{actors(type:"NPC"){gameID name}}}}}`, { c: code })).reportData.report;
+      const rep = (await gql(`query($c:String){reportData{report(code:$c){fights{id encounterID kill startTime endTime name gameZone{id} enemyNPCs{gameID instanceCount}} masterData{actors(type:"NPC"){gameID name}}}}}`, { c: code })).reportData.report;
       const kills = new Set(rep.fights.filter((f) => f.encounterID && f.kill).map((f) => f.encounterID));
       if (!best || kills.size > best.kills) best = { code, rep, kills: kills.size };
     } catch (e) { if (!quiet(e)) note(`raid trash ${c.key}`, e); }
@@ -309,9 +318,11 @@ async function raidTrash(c, candidates) {
   const bossNames = new Set(fights.filter((f) => f.encounterID).map((f) => f.name));
   const mobs = {};
   const packs = [];
+  const ok = inRaid(fights, c.encIds);
   fights.forEach((f, i) => {
-    if (f.encounterID || f.endTime <= f.startTime || bossNames.has(f.name)) return;
+    if (f.encounterID || f.endTime <= f.startTime || bossNames.has(f.name) || !ok(f)) return;
     const next = fights.slice(i + 1).find((x) => x.encounterID && c.encIds.has(x.encounterID));
+    if (!next) return;
     packs.push(f.id);
     for (const n of f.enemyNPCs ?? []) {
       const nm = names[n.gameID] ?? String(n.gameID);
@@ -437,7 +448,7 @@ async function main() {
   }
   for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.trash, c.enc, 7 * DAY)).sort(oldest(state.trash))) {
     if (!canSpend(budget.limit * 0.25)) break;
-    try { const t = await trash(c.enc, state.top[c.enc].from); if (t) state.trash[c.enc] = t; } catch (e) { note(`trash ${c.enc}`, e); }
+    try { const t = await trash(c.enc, state.top[c.enc].from, c.encIds); if (t) state.trash[c.enc] = t; } catch (e) { note(`trash ${c.enc}`, e); }
   }
   for (const c of encs.filter((c) => wipeRefs(c.z.id, c.enc).length && stale(state.deadly, c.enc, DAY)).sort(oldest(state.deadly))) {
     if (!canSpend(budget.limit * 0.2)) break;
