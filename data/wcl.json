@@ -1,5 +1,5 @@
 {
- "updated": 1797215774,
+ "updated": 1797222323,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -2255,8 +2255,8 @@
     "3483": {
      "name": "Well of Sorrow",
      "kills": {
-      "at": 1797195607965,
-      "count": 2254,
+      "at": 1797222357931,
+      "count": 2659,
       "capped": false
      },
      "week": {
@@ -2492,8 +2492,8 @@
     "3484": {
      "name": "Amethrax",
      "kills": {
-      "at": 1797195613053,
-      "count": 2812,
+      "at": 1797222367146,
+      "count": 3222,
       "capped": false
      },
      "week": {
@@ -2766,8 +2766,8 @@
     "3486": {
      "name": "Elder Tangleclaw",
      "kills": {
-      "at": 1797195596718,
-      "count": 2643,
+      "at": 1797222342400,
+      "count": 3039,
       "capped": false
      },
      "week": {
@@ -3096,8 +3096,8 @@
     "3489": {
      "name": "Khalith the Dreadspinner",
      "kills": {
-      "at": 1797195591460,
-      "count": 2615,
+      "at": 1797222333443,
+      "count": 3012,
       "capped": false
      },
      "week": {
@@ -3383,8 +3383,8 @@
     "3491": {
      "name": "Chillhowl",
      "kills": {
-      "at": 1797195602605,
-      "count": 3309,
+      "at": 1797222350038,
+      "count": 3627,
       "capped": false
      },
      "week": {
@@ -4181,8 +4181,8 @@
     "3337": {
      "name": "Bandalar, Summit Guardian",
      "kills": {
-      "at": 1797195618447,
-      "count": 2962,
+      "at": 1797222376238,
+      "count": 3215,
       "capped": false
      },
      "week": {
@@ -8288,10 +8288,15 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "kills 3338: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 774.41
+  "left": 736.45
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
