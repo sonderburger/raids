@@ -1,5 +1,5 @@
 {
- "updated": 1797263440,
+ "updated": 1797263548,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1796828400000
    },
    "trash": {
-    "at": 1797263470251,
+    "at": 1797263557219,
     "from": "brJaDqxRnfN627WP",
     "mobs": {
      "Hoarfrost Revenant": {
@@ -100,21 +100,6 @@
         "max": null,
         "lo": null,
         "hi": null
-       }
-      ]
-     },
-     "Fungal Abomination": {
-      "count": 42,
-      "enc": 3491,
-      "abilities": [
-       {
-        "name": "Curative Spores",
-        "id": 1295371,
-        "icon": null,
-        "school": "physical",
-        "avg": null,
-        "max": null,
-        "cast": true
        }
       ]
      },
@@ -235,21 +220,6 @@
        }
       ]
      },
-     "Fungal Brute": {
-      "count": 13,
-      "enc": 3483,
-      "abilities": [
-       {
-        "name": "Curative Spores",
-        "id": 1295371,
-        "icon": null,
-        "school": "physical",
-        "avg": null,
-        "max": null,
-        "cast": true
-       }
-      ]
-     },
      "Doomed Naturalist": {
       "count": 9,
       "enc": 3483,
@@ -295,11 +265,6 @@
      "Phantom Druid": {
       "count": 1,
       "enc": 3489,
-      "abilities": []
-     },
-     "Broodweaver Arrax": {
-      "count": 1,
-      "enc": 3484,
       "abilities": []
      },
      "Deathvenom Crawler": {
@@ -352,11 +317,6 @@
         "cast": true
        }
       ]
-     },
-     "Spider": {
-      "count": 1,
-      "enc": 3484,
-      "abilities": []
      },
      "Blackmaw Warrior": {
       "count": 6,
@@ -622,11 +582,6 @@
        }
       ]
      },
-     "Rat": {
-      "count": 1,
-      "enc": 3486,
-      "abilities": []
-     },
      "Blackmaw Ursa": {
       "count": 2,
       "enc": 3486,
@@ -694,10 +649,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 362,
+      "pulls": 360,
       "kills": 110,
-      "wipes": 252,
-      "avgKill": 189
+      "wipes": 250,
+      "avgKill": 188
      },
      "guild": {
       "pulls": 6,
@@ -799,20 +754,12 @@
       ]
      },
      "trash": {
-      "at": 1797263476792,
+      "at": 1797263561892,
       "packs": 6,
       "mobs": [
        {
         "name": "Deathvenom Spiderling",
         "count": 20
-       },
-       {
-        "name": "Fungal Abomination",
-        "count": 14
-       },
-       {
-        "name": "Fungal Brute",
-        "count": 11
        },
        {
         "name": "Fel Pollutant",
@@ -931,10 +878,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 673,
-      "kills": 182,
-      "wipes": 491,
-      "avgKill": 223
+      "pulls": 681,
+      "kills": 186,
+      "wipes": 495,
+      "avgKill": 224
      },
      "guild": {
       "pulls": 5,
@@ -1025,7 +972,7 @@
       ]
      },
      "trash": {
-      "at": 1797263477715,
+      "at": 1797263562360,
       "packs": 8,
       "mobs": [
        {
@@ -1033,16 +980,8 @@
         "count": 34
        },
        {
-        "name": "Spider",
-        "count": 4
-       },
-       {
         "name": "Crystal Revenant",
         "count": 4
-       },
-       {
-        "name": "Fungal Abomination",
-        "count": 3
        },
        {
         "name": "Deepscar Wendigo",
@@ -1205,9 +1144,9 @@
       "capped": false
      },
      "week": {
-      "pulls": 607,
-      "kills": 152,
-      "wipes": 455,
+      "pulls": 626,
+      "kills": 156,
+      "wipes": 470,
       "avgKill": 236
      },
      "guild": {
@@ -1323,7 +1262,7 @@
       ]
      },
      "trash": {
-      "at": 1797263474901,
+      "at": 1797263560488,
       "packs": 13,
       "mobs": [
        {
@@ -1357,10 +1296,6 @@
        {
         "name": "Fire Nova Totem",
         "count": 3
-       },
-       {
-        "name": "Spider",
-        "count": 2
        },
        {
         "name": "Crystal Revenant",
@@ -1535,9 +1470,9 @@
       "capped": false
      },
      "week": {
-      "pulls": 678,
-      "kills": 151,
-      "wipes": 527,
+      "pulls": 677,
+      "kills": 153,
+      "wipes": 524,
       "avgKill": 231
      },
      "guild": {
@@ -1630,13 +1565,9 @@
       ]
      },
      "trash": {
-      "at": 1797263474199,
+      "at": 1797263560031,
       "packs": 13,
       "mobs": [
-       {
-        "name": "Fungal Abomination",
-        "count": 31
-       },
        {
         "name": "Deathvenom Spiderling",
         "count": 30
@@ -1644,10 +1575,6 @@
        {
         "name": "Deepfrost Spiderling",
         "count": 15
-       },
-       {
-        "name": "Fungal Brute",
-        "count": 10
        },
        {
         "name": "Deathvenom Crawler",
@@ -1822,9 +1749,9 @@
       "capped": false
      },
      "week": {
-      "pulls": 428,
+      "pulls": 424,
       "kills": 256,
-      "wipes": 172,
+      "wipes": 168,
       "avgKill": 177
      },
      "guild": {
@@ -1955,7 +1882,7 @@
       ]
      },
      "trash": {
-      "at": 1797263475793,
+      "at": 1797263561197,
       "packs": 26,
       "mobs": [
        {
@@ -1965,10 +1892,6 @@
        {
         "name": "Deathvenom Spiderling",
         "count": 20
-       },
-       {
-        "name": "Fungal Abomination",
-        "count": 18
        },
        {
         "name": "Deepfrost Spiderling",
@@ -1992,14 +1915,6 @@
        },
        {
         "name": "Blackmaw Warrior",
-        "count": 5
-       },
-       {
-        "name": "Spider",
-        "count": 5
-       },
-       {
-        "name": "Fungal Brute",
         "count": 5
        },
        {
@@ -2068,10 +1983,6 @@
        },
        {
         "name": "Fire Nova Totem",
-        "count": 1
-       },
-       {
-        "name": "Rat",
         "count": 1
        },
        {
@@ -2211,7 +2122,7 @@
     "since": 1796828400000
    },
    "trash": {
-    "at": 1797263471956,
+    "at": 1797263558644,
     "from": "b384XfMBcy6tv2KL",
     "mobs": {
      "Steelbark Ancient": {
@@ -2237,40 +2148,6 @@
         "max": null,
         "lo": null,
         "hi": null
-       }
-      ]
-     },
-     "Druid of the Claw": {
-      "count": 12,
-      "enc": 3344,
-      "abilities": [
-       {
-        "name": "Melee (Druid of the Claw)",
-        "id": 1,
-        "icon": "inv_axe_02.jpg",
-        "school": "physical",
-        "avg": 767,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Roar",
-        "id": 1289610,
-        "icon": null,
-        "school": "physical",
-        "avg": null,
-        "max": null,
-        "cast": true
-       },
-       {
-        "name": "Bear Form",
-        "id": 1289546,
-        "icon": null,
-        "school": "physical",
-        "avg": null,
-        "max": null,
-        "cast": true
        }
       ]
      },
@@ -2308,11 +2185,6 @@
         "cast": true
        }
       ]
-     },
-     "Beetle": {
-      "count": 1,
-      "enc": 3344,
-      "abilities": []
      },
      "Crypt Fiend": {
       "count": 4,
@@ -2491,52 +2363,6 @@
         "hi": null
        }
       ]
-     },
-     "Dryad": {
-      "count": 1,
-      "enc": 3340,
-      "abilities": [
-       {
-        "name": "Wrath",
-        "id": 1331071,
-        "icon": "spell_nature_lightning.jpg",
-        "school": "nature",
-        "avg": 1237,
-        "max": 1237,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Faerie Fire",
-        "id": 1289452,
-        "icon": null,
-        "school": "nature",
-        "avg": null,
-        "max": null,
-        "cast": true
-       }
-      ]
-     },
-     "Lady Starsong": {
-      "count": 1,
-      "enc": 3348,
-      "abilities": [
-       {
-        "name": "Arcane Wrath",
-        "id": 1280471,
-        "icon": "spell_arcane_arcane03.jpg",
-        "school": "arcane",
-        "avg": 1241,
-        "max": 1241,
-        "lo": 1241,
-        "hi": 1241
-       }
-      ]
-     },
-     "Treant": {
-      "count": 26,
-      "enc": 3348,
-      "abilities": []
      }
     }
    },
@@ -2549,10 +2375,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 393,
-      "kills": 219,
-      "wipes": 174,
-      "avgKill": 198
+      "pulls": 379,
+      "kills": 217,
+      "wipes": 162,
+      "avgKill": 201
      },
      "guild": {
       "pulls": 1,
@@ -2669,10 +2495,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 397,
+      "pulls": 384,
       "kills": 138,
-      "wipes": 259,
-      "avgKill": 245
+      "wipes": 246,
+      "avgKill": 251
      },
      "guild": {
       "pulls": 2,
@@ -2785,7 +2611,7 @@
       ]
      },
      "trash": {
-      "at": 1797263479840,
+      "at": 1797263564000,
       "packs": 3,
       "mobs": [
        {
@@ -2803,22 +2629,6 @@
        {
         "name": "Spectral Mauler",
         "count": 2
-       },
-       {
-        "name": "Lady Starsong",
-        "count": 1
-       },
-       {
-        "name": "Elder Sendariel",
-        "count": 1
-       },
-       {
-        "name": "Mave Whisperwind",
-        "count": 1
-       },
-       {
-        "name": "Baelin Ashleaf",
-        "count": 1
        }
       ],
       "dmg": [
@@ -2888,10 +2698,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 765,
-      "kills": 110,
-      "wipes": 655,
-      "avgKill": 388
+      "pulls": 759,
+      "kills": 106,
+      "wipes": 653,
+      "avgKill": 392
      },
      "guild": {
       "pulls": 4,
@@ -3113,7 +2923,7 @@
       ]
      },
      "trash": {
-      "at": 1797263488249,
+      "at": 1797263569723,
       "packs": 2,
       "mobs": [
        {
@@ -3241,10 +3051,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 345,
-      "kills": 74,
-      "wipes": 271,
-      "avgKill": 298
+      "pulls": 335,
+      "kills": 71,
+      "wipes": 264,
+      "avgKill": 301
      },
      "guild": {
       "pulls": 0,
@@ -3395,36 +3205,12 @@
       ]
      },
      "trash": {
-      "at": 1797263485556,
+      "at": 1797263567364,
       "packs": 7,
       "mobs": [
        {
-        "name": "Blackthorne Sentinel",
-        "count": 13
-       },
-       {
-        "name": "Blackthorne Ranger",
-        "count": 12
-       },
-       {
-        "name": "Druid of the Claw",
-        "count": 3
-       },
-       {
         "name": "Howling Matriarch",
         "count": 3
-       },
-       {
-        "name": "Druid of the Talon",
-        "count": 1
-       },
-       {
-        "name": "Lady Starsong",
-        "count": 1
-       },
-       {
-        "name": "Elder Sendariel",
-        "count": 1
        }
       ],
       "dmg": [
@@ -3526,10 +3312,10 @@
       "count": 924
      },
      "week": {
-      "pulls": 262,
-      "kills": 38,
-      "wipes": 224,
-      "avgKill": 164
+      "pulls": 243,
+      "kills": 36,
+      "wipes": 207,
+      "avgKill": 163
      },
      "guild": {
       "pulls": 0,
@@ -3730,7 +3516,7 @@
       ]
      },
      "trash": {
-      "at": 1797263482247,
+      "at": 1797263565429,
       "packs": 7,
       "mobs": [
        {
@@ -3742,32 +3528,12 @@
         "count": 4
        },
        {
-        "name": "Blackthorne Sentinel",
-        "count": 3
-       },
-       {
-        "name": "Blackthorne Ranger",
-        "count": 3
-       },
-       {
-        "name": "Blackthorne Huntress",
-        "count": 3
-       },
-       {
         "name": "Priestess of the Moon",
         "count": 3
        },
        {
         "name": "Ancient Protector",
         "count": 2
-       },
-       {
-        "name": "Rabbit",
-        "count": 2
-       },
-       {
-        "name": "Druid of the Talon",
-        "count": 1
        },
        {
         "name": "Lady Starsong",
@@ -3903,10 +3669,10 @@
       "count": 572
      },
      "week": {
-      "pulls": 156,
-      "kills": 22,
-      "wipes": 134,
-      "avgKill": 438
+      "pulls": 142,
+      "kills": 21,
+      "wipes": 121,
+      "avgKill": 439
      },
      "guild": {
       "pulls": 0,
@@ -4104,20 +3870,12 @@
       ]
      },
      "trash": {
-      "at": 1797263483257,
+      "at": 1797263565900,
       "packs": 4,
       "mobs": [
        {
         "name": "Frostsaber",
         "count": 10
-       },
-       {
-        "name": "Blackthorne Huntress",
-        "count": 4
-       },
-       {
-        "name": "Blackthorne Ranger",
-        "count": 4
        },
        {
         "name": "Stone Giant",
@@ -4130,10 +3888,6 @@
        {
         "name": "Elder Frostsaber",
         "count": 2
-       },
-       {
-        "name": "Rabbit",
-        "count": 1
        },
        {
         "name": "Priestess of the Moon",
@@ -4415,7 +4169,7 @@
       ]
      },
      "trash": {
-      "at": 1797263483905,
+      "at": 1797263566356,
       "packs": 3,
       "mobs": [
        {
@@ -4565,10 +4319,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 1197,
-      "kills": 177,
-      "wipes": 1020,
-      "avgKill": 237
+      "pulls": 1178,
+      "kills": 173,
+      "wipes": 1005,
+      "avgKill": 239
      },
      "guild": {
       "pulls": 3,
@@ -4681,7 +4435,7 @@
       ]
      },
      "trash": {
-      "at": 1797263484705,
+      "at": 1797263566866,
       "packs": 5,
       "mobs": [
        {
@@ -4695,14 +4449,6 @@
        {
         "name": "Steelbark Ancient",
         "count": 4
-       },
-       {
-        "name": "Kathris",
-        "count": 1
-       },
-       {
-        "name": "Beetle",
-        "count": 1
        }
       ],
       "dmg": [
@@ -4772,10 +4518,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 289,
-      "kills": 97,
-      "wipes": 192,
-      "avgKill": 205
+      "pulls": 295,
+      "kills": 96,
+      "wipes": 199,
+      "avgKill": 208
      },
      "guild": {
       "pulls": 2,
@@ -4894,7 +4640,7 @@
       ]
      },
      "trash": {
-      "at": 1797263480407,
+      "at": 1797263564483,
       "packs": 2,
       "mobs": [
        {
@@ -4924,10 +4670,10 @@
       "count": 863
      },
      "week": {
-      "pulls": 555,
+      "pulls": 554,
       "kills": 43,
-      "wipes": 512,
-      "avgKill": 252
+      "wipes": 511,
+      "avgKill": 262
      },
      "guild": {
       "pulls": 5,
@@ -5068,16 +4814,12 @@
       ]
      },
      "trash": {
-      "at": 1797263481278,
+      "at": 1797263564950,
       "packs": 6,
       "mobs": [
        {
         "name": "Blackthorne Sentinel",
         "count": 6
-       },
-       {
-        "name": "Druid of the Claw",
-        "count": 5
        },
        {
         "name": "Blackthorne Ranger",
@@ -5096,16 +4838,8 @@
         "count": 2
        },
        {
-        "name": "Dryad",
-        "count": 2
-       },
-       {
         "name": "Blackthorne Huntress",
         "count": 2
-       },
-       {
-        "name": "Spider",
-        "count": 1
        },
        {
         "name": "Elder Nightsaber",
@@ -5113,10 +4847,6 @@
        },
        {
         "name": "Ancient Protector",
-        "count": 1
-       },
-       {
-        "name": "Beetle",
         "count": 1
        }
       ],
@@ -5594,14 +5324,9 @@
       ]
      },
      "trash": {
-      "at": 1797263487777,
+      "at": 1797263569237,
       "packs": 1,
-      "mobs": [
-       {
-        "name": "Treant",
-        "count": 44
-       }
-      ],
+      "mobs": [],
       "dmg": [
        {
         "name": "Melee (Treant)",
@@ -5779,7 +5504,7 @@
     "since": 1796828400000
    },
    "trash": {
-    "at": 1797263473553,
+    "at": 1797263559575,
     "from": "4gTk3vL2PYdwCqBr",
     "mobs": {
      "Onyxian Warder": {
@@ -6047,7 +5772,7 @@
       ]
      },
      "trash": {
-      "at": 1797263489880,
+      "at": 1797263571115,
       "packs": 3,
       "mobs": [
        {
@@ -6098,7 +5823,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 667.31
+  "left": 403.30999999999995
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
