@@ -372,7 +372,7 @@ async function raidTrash(c, candidates) {
   return { at: Date.now(), from: best.code, mobs: Object.fromEntries(Object.entries(mobs).map(([k, v]) => [k, { ...v, abilities: Object.values(v.abilities) }])) };
 }
 
-async function logTimeline(enc, refs) {
+async function logTimeline(enc, refs, dmgRows) {
   for (const [code, fight] of refs.slice(0, 3)) {
     if (!canSpend(150)) return null;
     try {
@@ -408,6 +408,20 @@ async function logTimeline(enc, refs) {
         const uniq = [...new Set(times.map((t) => Math.round(t)))].sort((a, b) => a - b);
         return { name: c.name, id: c.id, icon: c.icon, school: c.school, src: c.src, times: uniq };
       }).filter((c) => c.times.length && c.times.length <= 120).sort((a, b) => a.times[0] - b.times[0]);
+      const have = new Set(rows.map((x) => x.name));
+      const missing = (dmgRows ?? []).filter((x) => x.id > 0 && !x.name.startsWith("Melee") && !have.has(x.name) && x.pct >= 0.5).slice(0, 4);
+      for (const m of missing) {
+        if (!canSpend(100)) break;
+        try {
+          const e = (await gql("query($c:String,$f:[Int],$a:Float){reportData{report(code:$c){events(dataType:DamageTaken,abilityID:$a,fightIDs:$f,limit:2000){data}}}}", { c: code, f: [fight], a: m.id })).reportData.report.events;
+          const hits = (parse(e.data) ?? []).map((ev) => (ev.timestamp - f.startTime) / 1000).sort((a, b) => a - b);
+          const times = [];
+          let last = -99;
+          for (const t of hits) { if (t - last > 6) times.push(Math.round(t)); last = t; }
+          if (times.length) rows.push({ name: m.name, id: m.id, icon: m.icon, school: m.school, src: null, times, hitTimed: true });
+        } catch (err) { if (!quiet(err)) note(`timeline hits ${enc}`, err); }
+      }
+      rows.sort((a, b) => a.times[0] - b.times[0]);
       const names = Object.fromEntries((r.phases ?? []).filter((p) => p.encounterID === enc).flatMap((p) => p.phases.map((x) => [x.id, x.name])));
       const phases = (f.phaseTransitions ?? []).map((p) => ({ id: p.id, name: names[p.id] ?? `Phase ${p.id}`, t: Math.round((p.startTime - f.startTime) / 1000) }));
       if (!rows.length) continue;
@@ -496,7 +510,7 @@ async function main() {
   state.logtl ??= {};
   for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.logtl, c.enc, 3 * DAY)).sort(oldest(state.logtl))) {
     if (!canSpend(budget.limit * 0.3)) break;
-    try { const t = await logTimeline(c.enc, state.top[c.enc].from); state.logtl[c.enc] = t ?? { at: now }; } catch (e) { note(`timeline ${c.enc}`, e); }
+    try { const t = await logTimeline(c.enc, state.top[c.enc].from, state.top[c.enc].dmg); state.logtl[c.enc] = t ?? { at: now }; } catch (e) { note(`timeline ${c.enc}`, e); }
   }
   state.raidTrash ??= {};
   for (const c of Object.values(ctx)) {
