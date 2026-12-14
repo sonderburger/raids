@@ -372,7 +372,7 @@ async function raidTrash(c, candidates) {
   return { at: Date.now(), from: best.code, mobs: Object.fromEntries(Object.entries(mobs).map(([k, v]) => [k, { ...v, abilities: Object.values(v.abilities) }])) };
 }
 
-async function logTimeline(enc, refs, dmgRows) {
+async function logTimeline(enc, refs, dmgRows, extra = []) {
   for (const [code, fight] of refs.slice(0, 3)) {
     if (!canSpend(150)) return null;
     try {
@@ -419,12 +419,12 @@ async function logTimeline(enc, refs, dmgRows) {
       const base = ANCHOR[enc] ? rows.find((x) => x.id === ANCHOR[enc])?.times?.[0] ?? null : 0;
       note(`dbg ${enc} missing=${missing.map((x) => x.name).join(',')} base=${base}`);
       for (const m of missing) {
-        for (const [cc, ff] of refs.slice(0, 5)) {
+        for (const [cc, ff] of [...refs.slice(0, 4), ...extra.slice(0, 8)]) {
           if (!canSpend(100)) break;
           try {
             const fr = cc === code && ff === fight ? f : (await gql("query($c:String,$f:[Int]){reportData{report(code:$c){fights(fightIDs:$f){startTime endTime}}}}", { c: cc, f: [ff] })).reportData.report.fights?.[0];
             if (!fr) continue;
-            const e = (await gql("query($c:String,$f:[Int],$s:Float,$e:Float,$x:String){reportData{report(code:$c){events(dataType:DamageDone,hostilityType:Enemies,fightIDs:$f,startTime:$s,endTime:$e,filterExpression:$x,limit:3000){data}}}}", { c: cc, f: [ff], s: fr.startTime, e: fr.endTime, x: `ability.id = ${m.id}` })).reportData.report.events;
+            const e = (await gql("query($c:String,$f:[Int],$s:Float,$e:Float,$x:String){reportData{report(code:$c){events(dataType:DamageDone,hostilityType:Enemies,fightIDs:$f,startTime:$s,endTime:$e,filterExpression:$x,limit:3000){data}}}}", { c: cc, f: [ff], s: fr.startTime, e: fr.endTime, x: `ability.id in (${m.id}, ${m.id === 1297588 ? 1297517 : m.id})` })).reportData.report.events;
             const hits = (parse(e.data) ?? []).map((ev) => (ev.timestamp - fr.startTime) / 1000).sort((x, y) => x - y);
             note(`dbg ${enc} ${m.name} ${m.id} ${cc}:${ff} hits=${hits.length} raw=${String(e.data).slice(0, 80)}`);
             if (!hits.length) continue;
@@ -531,7 +531,8 @@ async function main() {
   state.logtl ??= {};
   for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.logtl, c.enc, 3 * DAY)).sort(oldest(state.logtl))) {
     if (!canSpend(budget.limit * 0.3)) break;
-    try { const t = await logTimeline(c.enc, state.top[c.enc].from, state.top[c.enc].dmg); state.logtl[c.enc] = t ?? { at: now }; } catch (e) { note(`timeline ${c.enc}`, e); }
+    const kills = Object.entries(state.sample[c.z.id] ?? {}).flatMap(([code, v]) => v.f.filter((f) => f[0] === c.enc && f[1]).map((f) => [code, f[2]]));
+    try { const t = await logTimeline(c.enc, state.top[c.enc].from, state.top[c.enc].dmg, kills); state.logtl[c.enc] = t ?? { at: now }; } catch (e) { note(`timeline ${c.enc}`, e); }
   }
   state.raidTrash ??= {};
   for (const c of Object.values(ctx)) {
