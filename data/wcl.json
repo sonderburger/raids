@@ -1,5 +1,5 @@
 {
- "updated": 1797270093,
+ "updated": 1797271960,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -644,8 +644,8 @@
     "3483": {
      "name": "Well of Sorrow",
      "kills": {
-      "at": 1797249520170,
-      "count": 2783,
+      "at": 1797272002971,
+      "count": 2824,
       "capped": false
      },
      "week": {
@@ -868,13 +868,101 @@
         "hi": 998
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272028376,
+      "from": [
+       "j13MJQGB8aFzxyZ2",
+       60
+      ],
+      "len": 134,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Power Overwhelming",
+        "id": 1311134,
+        "icon": "inv_artifact_powerofthedarkside.jpg",
+        "school": "nature",
+        "src": "Well of Sorrow",
+        "times": [
+         14,
+         44,
+         75,
+         105
+        ]
+       },
+       {
+        "name": "Hydraulic Press",
+        "id": 1293599,
+        "icon": "shaman_pvp_ripplingwaters.jpg",
+        "school": "frost",
+        "src": "Well of Sorrow",
+        "times": [
+         18,
+         38,
+         56,
+         78,
+         98,
+         117
+        ]
+       },
+       {
+        "name": "Curative Spores",
+        "id": 1295371,
+        "icon": "creature_sporemushroom.jpg",
+        "school": "physical",
+        "src": "Fungal Abomination",
+        "times": [
+         24
+        ]
+       },
+       {
+        "name": "Merciless Flood",
+        "id": 1293569,
+        "icon": "shaman_pvp_ripplingwaters.jpg",
+        "school": "frost",
+        "src": "Well of Sorrow",
+        "times": [
+         28,
+         51,
+         77,
+         108
+        ]
+       },
+       {
+        "name": "Summon Tears",
+        "id": 1293400,
+        "icon": "inv_maldraxxusslime_green.jpg",
+        "school": "physical",
+        "src": "Well of Sorrow",
+        "times": [
+         30,
+         71,
+         111
+        ]
+       },
+       {
+        "name": "Fel Drenched",
+        "id": 1311670,
+        "icon": "spell_fel_elementaldevastation.jpg",
+        "school": "physical",
+        "src": "Corrupted Tear",
+        "times": [
+         52,
+         60,
+         76,
+         86,
+         90
+        ]
+       }
+      ]
      }
     },
     "3484": {
      "name": "Amethrax",
      "kills": {
-      "at": 1797249527259,
-      "count": 3317,
+      "at": 1797272013618,
+      "count": 3358,
       "capped": false
      },
      "week": {
@@ -1112,6 +1200,74 @@
         "hi": 1529
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272029187,
+      "from": [
+       "fbxrdZ7AFPL4hMTn",
+       17
+      ],
+      "len": 186,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Geode Pulse",
+        "id": 1305867,
+        "icon": "inv_datacrystal07.jpg",
+        "school": "arcane",
+        "src": "Amethrax",
+        "times": [
+         8,
+         20,
+         72,
+         84,
+         133,
+         145
+        ]
+       },
+       {
+        "name": "Amethyst Attunement",
+        "id": 1304518,
+        "icon": "inv_jewelcrafting_nightseye_02.jpg",
+        "school": "physical",
+        "src": "Amethrax",
+        "times": [
+         33,
+         94,
+         155
+        ]
+       },
+       {
+        "name": "Crystal Breaker",
+        "id": 1322304,
+        "icon": "inv_weapon_hand_08.jpg",
+        "school": "physical",
+        "src": "Amethrax",
+        "times": [
+         41,
+         51,
+         60,
+         102,
+         111,
+         121,
+         162,
+         172,
+         182
+        ]
+       },
+       {
+        "name": "Amethyst Expulsion",
+        "id": 1305127,
+        "icon": "inv_ore_eternium.jpg",
+        "school": "physical",
+        "src": "Amethrax",
+        "times": [
+         63,
+         124,
+         185
+        ]
+       }
+      ]
      }
     },
     "3485": {
@@ -1134,13 +1290,14 @@
      },
      "top": null,
      "deadly": null,
-     "trash": null
+     "trash": null,
+     "logtl": null
     },
     "3486": {
      "name": "Elder Tangleclaw",
      "kills": {
-      "at": 1797249508171,
-      "count": 3153,
+      "at": 1797271983868,
+      "count": 3194,
       "capped": false
      },
      "week": {
@@ -1438,6 +1595,84 @@
         "hi": 851
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272027273,
+      "from": [
+       "TYcZfqCG9Wndz8Xm",
+       50
+      ],
+      "len": 174,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Chain Lightning",
+        "id": 1302131,
+        "icon": "spell_nature_chainlightning.jpg",
+        "school": "nature",
+        "src": "Elder Tangleclaw",
+        "times": [
+         8,
+         24,
+         38,
+         52,
+         65,
+         80,
+         95,
+         107,
+         120,
+         133,
+         147,
+         160,
+         174
+        ]
+       },
+       {
+        "name": "Summon Totem",
+        "id": 1298801,
+        "icon": "trade_engineering.jpg",
+        "school": "physical",
+        "src": "Elder Tangleclaw",
+        "times": [
+         14,
+         60,
+         112
+        ]
+       },
+       {
+        "name": "Furious Assault",
+        "id": 1298962,
+        "icon": "ability_skyreach_four_wind.jpg",
+        "school": "nature",
+        "src": "Wind Totem",
+        "times": [
+         15,
+         61,
+         117
+        ]
+       },
+       {
+        "name": "Call of the Earth",
+        "id": 1299020,
+        "icon": "spell_nature_earthelemental_totem.jpg",
+        "school": "physical",
+        "src": "Earth Totem",
+        "times": [
+         17,
+         116
+        ]
+       },
+       {
+        "name": "Totemic Resurgence",
+        "id": 1302496,
+        "icon": "ability_shaman_totemrelocation.jpg",
+        "school": "physical",
+        "src": "Elder Tangleclaw",
+        "times": [
+         116
+        ]
+       }
+      ]
      }
     },
     "3487": {
@@ -1460,13 +1695,14 @@
      },
      "top": null,
      "deadly": null,
-     "trash": null
+     "trash": null,
+     "logtl": null
     },
     "3489": {
      "name": "Khalith the Dreadspinner",
      "kills": {
-      "at": 1797249500925,
-      "count": 3116,
+      "at": 1797271972973,
+      "count": 3153,
       "capped": false
      },
      "week": {
@@ -1717,6 +1953,97 @@
         "hi": 1257
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272026565,
+      "from": [
+       "QdxJGLaZMqNm7tB3",
+       25
+      ],
+      "len": 150,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Fixate",
+        "id": 1308207,
+        "icon": "ability_fixated_state_red.jpg",
+        "school": "physical",
+        "src": "Khalith the Dreadspinner",
+        "times": [
+         1,
+         22,
+         43,
+         64,
+         85,
+         106,
+         127,
+         133
+        ]
+       },
+       {
+        "name": "Curative Spores",
+        "id": 1295371,
+        "icon": "creature_sporemushroom.jpg",
+        "school": "physical",
+        "src": "Fungal Abomination",
+        "times": [
+         7,
+         19,
+         21,
+         42,
+         51,
+         61,
+         80,
+         97,
+         107,
+         108,
+         111,
+         112
+        ]
+       },
+       {
+        "name": "Dreadful Pierce",
+        "id": 1292327,
+        "icon": "inv_minespider2_blood.jpg",
+        "school": "physical",
+        "src": "Broodweaver Arrax",
+        "times": [
+         13,
+         30,
+         46,
+         60,
+         76,
+         90,
+         107,
+         123,
+         138
+        ]
+       },
+       {
+        "name": "Ruinous Blight",
+        "id": 1292328,
+        "icon": "inv_ability_poison_orb.jpg",
+        "school": "nature",
+        "src": "Broodweaver Arrax",
+        "times": [
+         20,
+         46,
+         71,
+         97,
+         124
+        ]
+       },
+       {
+        "name": "Coiled Gallows",
+        "id": 1308194,
+        "icon": "inv_misc_web_01.jpg",
+        "school": "physical",
+        "src": "Khalith the Dreadspinner",
+        "times": [
+         131
+        ]
+       }
+      ]
      }
     },
     "3490": {
@@ -1739,13 +2066,14 @@
      },
      "top": null,
      "deadly": null,
-     "trash": null
+     "trash": null,
+     "logtl": null
     },
     "3491": {
      "name": "Chillhowl",
      "kills": {
-      "at": 1797249513422,
-      "count": 3708,
+      "at": 1797271992666,
+      "count": 3752,
       "capped": false
      },
      "week": {
@@ -2110,6 +2438,105 @@
         "hi": 1165
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272027714,
+      "from": [
+       "H4YdfcAtvR7VF1Da",
+       1
+      ],
+      "len": 109,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Rime Slam",
+        "id": 1302623,
+        "icon": "spell_frost_iceclaw.jpg",
+        "school": "frost",
+        "src": "Chillhowl",
+        "times": [
+         9,
+         19,
+         29,
+         51,
+         60,
+         70,
+         80,
+         103
+        ]
+       },
+       {
+        "name": "Stalagmite Upheaval",
+        "id": 1302987,
+        "icon": "spell_frost_iceshard.jpg",
+        "school": "frost",
+        "src": "Chillhowl",
+        "times": [
+         12,
+         22,
+         33,
+         51,
+         60,
+         71,
+         82,
+         101
+        ]
+       },
+       {
+        "name": "Snowlder Toss",
+        "id": 1302770,
+        "icon": "inv_ammo_snowball.jpg",
+        "school": "frost",
+        "src": "Chillhowl",
+        "times": [
+         16,
+         17,
+         56,
+         57,
+         80,
+         81,
+         107,
+         108
+        ]
+       },
+       {
+        "name": "Frigid Squall",
+        "id": 1302882,
+        "icon": "spell_shadow_soulleech_2.jpg",
+        "school": "physical",
+        "src": "Chillhowl",
+        "times": [
+         37,
+         88
+        ]
+       },
+       {
+        "name": "Furious Smash",
+        "id": 1304936,
+        "icon": "ability_deathknight_pillaroffrost.jpg",
+        "school": "frost",
+        "src": "Chillhowl",
+        "times": [
+         48,
+         99
+        ]
+       },
+       {
+        "name": "Snowdrift",
+        "id": 1305338,
+        "icon": "spell_frost_chillingblast.jpg",
+        "school": "frost",
+        "src": "Chillhowl",
+        "times": [
+         49,
+         50,
+         100,
+         101,
+         102,
+         103
+        ]
+       }
+      ]
      }
     }
    }
@@ -2370,8 +2797,8 @@
     "3337": {
      "name": "Bandalar, Summit Guardian",
      "kills": {
-      "at": 1797249534667,
-      "count": 3247,
+      "at": 1797272025288,
+      "count": 3314,
       "capped": false
      },
      "week": {
@@ -2485,7 +2912,110 @@
        }
       ]
      },
-     "trash": null
+     "trash": null,
+     "logtl": {
+      "at": 1797272029799,
+      "from": [
+       "4yvVC9zrKPGBwaNk",
+       1
+      ],
+      "len": 128,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Wild Slash",
+        "id": 1250494,
+        "icon": "inv_sword_1h_nature_d_01.jpg",
+        "school": "nature",
+        "src": "Bandalar, Summit Guardian",
+        "times": [
+         15,
+         34,
+         55,
+         72,
+         93,
+         114
+        ]
+       },
+       {
+        "name": "Savage Guidance",
+        "id": 1289139,
+        "icon": "spell_holy_blessingofagility.jpg",
+        "school": "nature",
+        "src": "Elder Sendariel",
+        "times": [
+         21,
+         25,
+         49,
+         56,
+         58,
+         84,
+         88,
+         112,
+         119,
+         121
+        ]
+       },
+       {
+        "name": "Force of Nature",
+        "id": 1250316,
+        "icon": "spell_nature_naturesblessing.jpg",
+        "school": "physical",
+        "src": "Bandalar, Summit Guardian",
+        "times": [
+         21,
+         22,
+         23,
+         25,
+         27,
+         28,
+         29,
+         30,
+         81,
+         83,
+         84,
+         85,
+         86,
+         87,
+         89,
+         90
+        ]
+       },
+       {
+        "name": "Entangling Roots",
+        "id": 1250381,
+        "icon": "spell_nature_stranglevines.jpg",
+        "school": "physical",
+        "src": "Bandalar, Summit Guardian",
+        "times": [
+         49,
+         110
+        ]
+       },
+       {
+        "name": "Heaven's Wrath",
+        "id": 1250387,
+        "icon": "ability_vehicle_electrocharge.jpg",
+        "school": "physical",
+        "src": "Bandalar, Summit Guardian",
+        "times": [
+         52,
+         112
+        ]
+       },
+       {
+        "name": "Lunar Guidance",
+        "id": 1289135,
+        "icon": "talentspec_druid_balance.jpg",
+        "school": "nature",
+        "src": "Baelin Ashleaf",
+        "times": [
+         59,
+         122
+        ]
+       }
+      ]
+     }
     },
     "3338": {
      "name": "Old Gloomlurker",
@@ -2686,6 +3216,68 @@
         "max": null,
         "lo": null,
         "hi": null
+       }
+      ]
+     },
+     "logtl": {
+      "at": 1797272030307,
+      "from": [
+       "GxCpwQB94D8jnatZ",
+       19
+      ],
+      "len": 134,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Gruesome Wail",
+        "id": 1271848,
+        "icon": "spell_shadow_deathscream.jpg",
+        "school": "physical",
+        "src": "Old Gloomlurker",
+        "times": [
+         18,
+         38,
+         56,
+         73,
+         109,
+         125
+        ]
+       },
+       {
+        "name": "Beseech the Mists",
+        "id": 1315307,
+        "icon": "ability_vanish.jpg",
+        "school": "physical",
+        "src": "Old Gloomlurker",
+        "times": [
+         33,
+         77,
+         121
+        ]
+       },
+       {
+        "name": "Writhing Agony",
+        "id": 1271868,
+        "icon": "spell_warlock_soulburn.jpg",
+        "school": "physical",
+        "src": "Mist-Forgotten Horror",
+        "times": [
+         33,
+         77,
+         121
+        ]
+       },
+       {
+        "name": "Mournful Blow",
+        "id": 1306438,
+        "icon": "ability_kick.jpg",
+        "school": "physical",
+        "src": "Old Gloomlurker",
+        "times": [
+         35,
+         70,
+         106
+        ]
        }
       ]
      }
@@ -3041,6 +3633,220 @@
         "hi": null
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272036196,
+      "from": [
+       "b384XfMBcy6tv2KL",
+       19
+      ],
+      "len": 234,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Chaos Brand",
+        "id": 1290793,
+        "icon": "ability_demonhunter_fierybrand.jpg",
+        "school": "fire",
+        "src": "Vaelorian",
+        "times": [
+         10,
+         154,
+         170
+        ]
+       },
+       {
+        "name": "Fel Fire",
+        "id": 1313148,
+        "icon": "spell_fire_felfire.jpg",
+        "school": "fire",
+        "src": "Vaelorian",
+        "times": [
+         11,
+         13,
+         14,
+         15,
+         17,
+         19,
+         22,
+         53,
+         155,
+         156,
+         158,
+         159,
+         161,
+         162,
+         163,
+         171,
+         172,
+         173,
+         174,
+         175,
+         176,
+         177,
+         179
+        ]
+       },
+       {
+        "name": "Glaive",
+        "id": 1289449,
+        "icon": "ability_upgrademoonglaive.jpg",
+        "school": "physical",
+        "src": "Huntress",
+        "times": [
+         21,
+         32,
+         202,
+         209
+        ]
+       },
+       {
+        "name": "Time-Lost Arrow",
+        "id": 1294122,
+        "icon": "ability_searingarrow.jpg",
+        "school": "physical",
+        "src": "Archer",
+        "times": [
+         24,
+         27,
+         28,
+         34,
+         146,
+         148,
+         208,
+         209,
+         210,
+         212
+        ]
+       },
+       {
+        "name": "Curse of the Mountain",
+        "id": 1313152,
+        "icon": "spell_nature_stranglevines.jpg",
+        "school": "shadow",
+        "src": "Basaltus",
+        "times": [
+         40,
+         61,
+         81,
+         92,
+         188
+        ]
+       },
+       {
+        "name": "Metamorphosis",
+        "id": 1291019,
+        "icon": "spell_shadow_shadowform.jpg",
+        "school": "physical",
+        "src": "Vaelorian",
+        "times": [
+         47
+        ]
+       },
+       {
+        "name": "Boulder Toss",
+        "id": 1291084,
+        "icon": "inv_stone_14.jpg",
+        "school": "physical",
+        "src": "Basaltus",
+        "times": [
+         50,
+         52,
+         69,
+         72,
+         85,
+         88,
+         102,
+         104,
+         195,
+         198
+        ]
+       },
+       {
+        "name": "Avalanche Wave",
+        "id": 1291107,
+        "icon": "spell_shaman_earthquake.jpg",
+        "school": "physical",
+        "src": "Basaltus",
+        "times": [
+         67,
+         98
+        ]
+       },
+       {
+        "name": "Bear Form",
+        "id": 1294092,
+        "icon": "ability_racial_bearform.jpg",
+        "school": "physical",
+        "src": "Druid of the Claw",
+        "times": [
+         91
+        ]
+       },
+       {
+        "name": "Phasic Rend",
+        "id": 1291146,
+        "icon": "inv_jewelcrafting_90_reagent_purple.jpg",
+        "school": "arcane",
+        "src": "Astraea",
+        "times": [
+         96,
+         102,
+         110,
+         138,
+         149,
+         155,
+         206,
+         212,
+         218,
+         225
+        ]
+       },
+       {
+        "name": "Arcane Bloom",
+        "id": 1313321,
+        "icon": "spell_mage_arcaneorb.jpg",
+        "school": "physical",
+        "src": "Astraea",
+        "times": [
+         103,
+         114,
+         151,
+         211
+        ]
+       },
+       {
+        "name": "Prismatic Aegis",
+        "id": 1291148,
+        "icon": "spell_arcane_arcaneresilience.jpg",
+        "school": "arcane",
+        "src": "Astraea",
+        "times": [
+         120
+        ]
+       },
+       {
+        "name": "Poison Spear",
+        "id": 1294189,
+        "icon": "ability_throw.jpg",
+        "school": "nature",
+        "src": "Dryad",
+        "times": [
+         146,
+         160
+        ]
+       },
+       {
+        "name": "Fel Kindling",
+        "id": 1290729,
+        "icon": "spell_fire_felimmolation.jpg",
+        "school": "fire",
+        "src": "Vaelorian",
+        "times": [
+         158
+        ]
+       }
+      ]
      }
     },
     "3340": {
@@ -3301,6 +4107,161 @@
         "max": 1492,
         "lo": null,
         "hi": null
+       }
+      ]
+     },
+     "logtl": {
+      "at": 1797272034490,
+      "from": [
+       "qckp28KxvbjN3FRr",
+       66
+      ],
+      "len": 224,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Elune's Grace",
+        "id": 1272804,
+        "icon": "spell_holy_elunesgrace.jpg",
+        "school": "physical",
+        "src": "Stormwraith",
+        "times": [
+         0,
+         46
+        ]
+       },
+       {
+        "name": "Ricochet",
+        "id": 1272758,
+        "icon": "inv_ability_darkrangerhunter_blackarrow.jpg",
+        "school": "physical",
+        "src": "Sylvestris Dusksong",
+        "times": [
+         14,
+         24,
+         34,
+         42,
+         110,
+         119,
+         130,
+         141,
+         154,
+         164,
+         173,
+         186,
+         195,
+         204,
+         217
+        ]
+       },
+       {
+        "name": "Charged Shot",
+        "id": 1272771,
+        "icon": "ability_hunter_zenarchery.jpg",
+        "school": "physical",
+        "src": "Sylvestris Dusksong",
+        "times": [
+         19,
+         38,
+         114,
+         135,
+         152,
+         170,
+         191,
+         210
+        ]
+       },
+       {
+        "name": "Rain of Arrows",
+        "id": 1272606,
+        "icon": "inv_ammo_arrow_01.jpg",
+        "school": "physical",
+        "src": "Sylvestris Dusksong",
+        "times": [
+         26,
+         49,
+         51,
+         148,
+         173,
+         197
+        ]
+       },
+       {
+        "name": "Rupture",
+        "id": 1272982,
+        "icon": "ability_druid_ravage.jpg",
+        "school": "physical",
+        "src": "Stormwraith",
+        "times": [
+         57,
+         68,
+         80,
+         90,
+         100,
+         113,
+         125,
+         136,
+         148,
+         159,
+         169,
+         181,
+         190,
+         201,
+         211,
+         221
+        ]
+       },
+       {
+        "name": "Storm Leap",
+        "id": 1272959,
+        "icon": "ability_thunderking_thunderstruck.jpg",
+        "school": "physical",
+        "src": "Stormwraith",
+        "times": [
+         58,
+         59,
+         74,
+         92,
+         107,
+         108,
+         124,
+         139,
+         140,
+         155,
+         172,
+         187,
+         188,
+         202,
+         204,
+         218,
+         219
+        ]
+       },
+       {
+        "name": "Ruination",
+        "id": 1272973,
+        "icon": "ability_creature_cursed_03.jpg",
+        "school": "shadow",
+        "src": "Stormwraith",
+        "times": [
+         61,
+         86,
+         109,
+         133,
+         156,
+         179,
+         205
+        ]
+       },
+       {
+        "name": "Lightning Aura",
+        "id": 1307007,
+        "icon": "spell_nature_lightning.jpg",
+        "school": "physical",
+        "src": "Stormwraith",
+        "times": [
+         98
+        ]
        }
       ]
      }
@@ -3660,6 +4621,154 @@
         "hi": null
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272032090,
+      "from": [
+       "KyvkTMb2rCWF3gdL",
+       21
+      ],
+      "len": 123,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Lunar Fire",
+        "id": 1270650,
+        "icon": "spell_nature_starfall.jpg",
+        "school": "arcane",
+        "src": "Anara Chillwind",
+        "times": [
+         10,
+         44
+        ]
+       },
+       {
+        "name": "Lunar Mark",
+        "id": 1271351,
+        "icon": "spell_nature_moonglow.jpg",
+        "school": "arcane",
+        "src": "Anara Chillwind",
+        "times": [
+         15,
+         38
+        ]
+       },
+       {
+        "name": "Collapsing Star",
+        "id": 1271357,
+        "icon": "spell_nature_moonglow.jpg",
+        "school": "arcane",
+        "src": "Anara Chillwind",
+        "times": [
+         17,
+         18,
+         20,
+         21,
+         23,
+         39,
+         40,
+         41,
+         42,
+         45,
+         65,
+         66,
+         67,
+         78,
+         80,
+         81,
+         82,
+         83,
+         84,
+         85,
+         95,
+         115,
+         117,
+         118,
+         119,
+         121
+        ]
+       },
+       {
+        "name": "Starfall",
+        "id": 1286114,
+        "icon": "ability_druid_starfall.jpg",
+        "school": "arcane",
+        "src": "Anara Chillwind",
+        "times": [
+         22,
+         41,
+         59
+        ]
+       },
+       {
+        "name": "Astral Bulwark",
+        "id": 1271632,
+        "icon": "spell_arcane_arcaneresilience.jpg",
+        "school": "arcane",
+        "src": "Anara Chillwind",
+        "times": [
+         62
+        ]
+       },
+       {
+        "name": "Lunar Cascade",
+        "id": 1288388,
+        "icon": "spell_arcane_starfire.jpg",
+        "school": "arcane",
+        "src": "Anara Chillwind",
+        "times": [
+         65
+        ]
+       },
+       {
+        "name": "Umbral Mark",
+        "id": 1271352,
+        "icon": "artifactability_balancedruid_newmoon.jpg",
+        "school": "shadow",
+        "src": "Anara Chillwind",
+        "times": [
+         83,
+         114
+        ]
+       },
+       {
+        "name": "Umbral Collapse",
+        "id": 1271567,
+        "icon": "inv_artifact_powerofthedarkside.jpg",
+        "school": "shadow",
+        "src": "Umbral Void",
+        "times": [
+         85,
+         86,
+         87,
+         89,
+         90,
+         94,
+         95,
+         98,
+         102,
+         104,
+         107,
+         108,
+         117,
+         118,
+         119,
+         120,
+         121,
+         123
+        ]
+       },
+       {
+        "name": "Umbral Fire",
+        "id": 1270651,
+        "icon": "spell_nature_starfall.jpg",
+        "school": "shadow",
+        "src": "Anara Chillwind",
+        "times": [
+         92
+        ]
+       }
+      ]
      }
     },
     "3342": {
@@ -4010,6 +5119,198 @@
         "hi": null
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272032688,
+      "from": [
+       "khybJGWC69LtK8D3",
+       10
+      ],
+      "len": 294,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Strength of the Moon",
+        "id": 1307848,
+        "icon": "inv_staff_01.jpg",
+        "school": "nature",
+        "src": "Blackthorne Sentinel",
+        "times": [
+         0,
+         1,
+         20,
+         24,
+         26,
+         32,
+         45,
+         46,
+         54,
+         64,
+         66,
+         69,
+         84
+        ]
+       },
+       {
+        "name": "Glaive",
+        "id": 1288471,
+        "icon": "ability_upgrademoonglaive.jpg",
+        "school": "physical",
+        "src": "Huntress Aelandra",
+        "times": [
+         7,
+         8,
+         9,
+         10,
+         11,
+         12,
+         13,
+         15,
+         17,
+         18,
+         19,
+         21,
+         22,
+         23,
+         25,
+         26,
+         27,
+         29,
+         30,
+         33,
+         34,
+         37,
+         39,
+         41,
+         44,
+         46,
+         49,
+         52,
+         54,
+         55,
+         56,
+         59,
+         61,
+         69,
+         72,
+         74,
+         77,
+         79,
+         80,
+         81,
+         83,
+         85,
+         88
+        ]
+       },
+       {
+        "name": "Lucent Beam",
+        "id": 1288490,
+        "icon": "ability_druid_cresentburn.jpg",
+        "school": "arcane",
+        "src": "Huntress Aelandra",
+        "times": [
+         17,
+         49,
+         69
+        ]
+       },
+       {
+        "name": "Lunar Rage",
+        "id": 1306794,
+        "icon": "inv_ability_eluneschosendruid_boundlessmoonlight.jpg",
+        "school": "arcane",
+        "src": "Huntress Sylandris",
+        "times": [
+         32,
+         52
+        ]
+       },
+       {
+        "name": "Debilitate",
+        "id": 1307882,
+        "icon": "spell_shadow_lifedrain02.jpg",
+        "school": "nature",
+        "src": "Druid of the Talon",
+        "times": [
+         36,
+         37,
+         67,
+         68,
+         97,
+         98,
+         127,
+         128
+        ]
+       },
+       {
+        "name": "Crystallize",
+        "id": 1315286,
+        "icon": "spell_frost_ice-shards.jpg",
+        "school": "frost",
+        "src": "Blackthorne Sentinel",
+        "times": [
+         152,
+         193,
+         238,
+         283
+        ]
+       },
+       {
+        "name": "Moonfire",
+        "id": 1331079,
+        "icon": "spell_nature_starfall.jpg",
+        "school": "arcane",
+        "src": "Elder Minderel",
+        "times": [
+         162,
+         189,
+         212,
+         237,
+         260,
+         283
+        ]
+       },
+       {
+        "name": "Cyclone",
+        "id": 1289916,
+        "icon": "ability_druid_cyclone.jpg",
+        "school": "nature",
+        "src": "Elder Minderel",
+        "times": [
+         164,
+         187,
+         211,
+         234,
+         258,
+         281
+        ]
+       },
+       {
+        "name": "Faerie Fire",
+        "id": 1288561,
+        "icon": "spell_nature_faeriefire.jpg",
+        "school": "nature",
+        "src": "Elder Minderel",
+        "times": [
+         166,
+         204,
+         235,
+         266
+        ]
+       },
+       {
+        "name": "Prismatic Affliction",
+        "id": 1286043,
+        "icon": "spell_nature_wispsplodegreen.jpg",
+        "school": "nature",
+        "src": "Elder Minderel",
+        "times": [
+         208,
+         256
+        ]
+       }
+      ]
      }
     },
     "3343": {
@@ -4309,6 +5610,224 @@
         "hi": 543
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272033264,
+      "from": [
+       "JD9YPjAzd7g24kcH",
+       5
+      ],
+      "len": 229,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Biting Chill",
+        "id": 1289375,
+        "icon": "spell_frost_arcticwinds.jpg",
+        "school": "frost",
+        "src": "Tracker Stillwind",
+        "times": [
+         0,
+         1,
+         2,
+         3,
+         7,
+         187,
+         188,
+         193,
+         199,
+         206,
+         208
+        ]
+       },
+       {
+        "name": "Serrated Barb",
+        "id": 1287976,
+        "icon": "ability_hunter_barbedshot.jpg",
+        "school": "physical",
+        "src": "Tracker Stillwind",
+        "times": [
+         9,
+         40,
+         73,
+         109,
+         155,
+         175,
+         201
+        ]
+       },
+       {
+        "name": "Multi-Shot",
+        "id": 1293958,
+        "icon": "inv_111_hunter_ability_doubleknock.jpg",
+        "school": "nature",
+        "src": "Tracker Stillwind",
+        "times": [
+         11,
+         12,
+         32,
+         33,
+         104,
+         124,
+         125,
+         195,
+         215,
+         216
+        ]
+       },
+       {
+        "name": "Frosted Armaments",
+        "id": 1294274,
+        "icon": "spell_shaman_unleashweapon_frost.jpg",
+        "school": "frost",
+        "src": "Tracker Stillwind",
+        "times": [
+         46,
+         138,
+         229
+        ]
+       },
+       {
+        "name": "Freezing Arrow",
+        "id": 1288850,
+        "icon": "spell_hunter_exoticmunitions_frozen.jpg",
+        "school": "frost",
+        "src": "Tracker Stillwind",
+        "times": [
+         56,
+         73,
+         91,
+         147,
+         164,
+         183
+        ]
+       },
+       {
+        "name": "Howling Wind",
+        "id": 1285990,
+        "icon": "spell_nature_cyclone.jpg",
+        "school": "physical",
+        "src": "Tracker Stillwind",
+        "times": [
+         60,
+         88,
+         152,
+         181
+        ]
+       },
+       {
+        "name": "[DNT] Gusting Wind",
+        "id": 1335354,
+        "icon": "trade_engineering.jpg",
+        "school": "physical",
+        "src": "Wind",
+        "times": [
+         60,
+         89,
+         152
+        ]
+       },
+       {
+        "name": "Pierce Armor",
+        "id": 1288908,
+        "icon": "ability_warrior_riposte.jpg",
+        "school": "physical",
+        "src": "Tracker Stillwind",
+        "times": [
+         62,
+         84,
+         154,
+         175
+        ]
+       },
+       {
+        "name": "Freezing Trap",
+        "id": 1294444,
+        "icon": "spell_frost_frostnova.jpg",
+        "school": "frost",
+        "src": "Freezing Trap",
+        "times": [
+         62,
+         63,
+         64,
+         65,
+         66,
+         67,
+         87,
+         89,
+         91,
+         92,
+         93,
+         94,
+         95,
+         96,
+         98,
+         99,
+         105,
+         109,
+         122,
+         136,
+         149,
+         151,
+         152,
+         153,
+         154,
+         155,
+         156,
+         157,
+         160,
+         161,
+         162,
+         164,
+         166,
+         167,
+         168,
+         169,
+         170,
+         171,
+         172,
+         173,
+         177,
+         178,
+         180,
+         181,
+         182,
+         183,
+         184,
+         185,
+         186,
+         187,
+         188,
+         189,
+         190,
+         191,
+         193,
+         216,
+         217
+        ]
+       },
+       {
+        "name": "Fiery Armaments",
+        "id": 1294270,
+        "icon": "spell_shaman_unleashweapon_flame.jpg",
+        "school": "fire",
+        "src": "Tracker Stillwind",
+        "times": [
+         92,
+         183
+        ]
+       },
+       {
+        "name": "Enrage",
+        "id": 1288972,
+        "icon": "spell_shadow_unholyfrenzy.jpg",
+        "school": "physical",
+        "src": "Tracker Stillwind",
+        "times": [
+         201
+        ]
+       }
+      ]
      }
     },
     "3344": {
@@ -4508,6 +6027,108 @@
         "hi": null
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272033933,
+      "from": [
+       "tR43grGLWVhqMYTZ",
+       45
+      ],
+      "len": 162,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Putrid Strike",
+        "id": 1258277,
+        "icon": "ability_smash.jpg",
+        "school": "physical",
+        "src": "Ancient of Decay",
+        "times": [
+         8,
+         23,
+         36,
+         50,
+         63,
+         86,
+         97,
+         110,
+         136,
+         150
+        ]
+       },
+       {
+        "name": "Mycosis",
+        "id": 1258747,
+        "icon": "inv_mushroom_09.jpg",
+        "school": "physical",
+        "src": "Ancient of Decay",
+        "times": [
+         10,
+         23,
+         37,
+         50,
+         60,
+         74,
+         87,
+         99,
+         110,
+         122,
+         136,
+         147,
+         159
+        ]
+       },
+       {
+        "name": "Rotting Breath",
+        "id": 1258572,
+        "icon": "spell_deathknight_necroticplague.jpg",
+        "school": "nature",
+        "src": "Ancient of Decay",
+        "times": [
+         16,
+         37,
+         54,
+         73,
+         91,
+         108,
+         135,
+         155
+        ]
+       },
+       {
+        "name": "Spore Explosion",
+        "id": 1315458,
+        "icon": "inv_helm_armor_fungarian_d_01_red.jpg",
+        "school": "nature",
+        "src": "Fungus",
+        "times": [
+         34,
+         35,
+         36,
+         37,
+         38,
+         39,
+         40,
+         41,
+         84,
+         85,
+         86,
+         87,
+         88,
+         89,
+         90,
+         91,
+         133,
+         134,
+         135,
+         136,
+         137,
+         138,
+         139,
+         140
+        ]
+       }
+      ]
      }
     },
     "3345": {
@@ -4659,6 +6280,74 @@
         "max": null,
         "lo": null,
         "hi": null
+       }
+      ]
+     },
+     "logtl": {
+      "at": 1797272030951,
+      "from": [
+       "mGcAzfN4DRJZTwbx",
+       42
+      ],
+      "len": 95,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Rotting Spit",
+        "id": 1263726,
+        "icon": "spell_shadow_demonicempathy.jpg",
+        "school": "physical",
+        "src": "Gharalis the Abyssal",
+        "times": [
+         11,
+         29,
+         45,
+         46
+        ]
+       },
+       {
+        "name": "Boiling Scream",
+        "id": 1263086,
+        "icon": "ability_ironmaidens_corruptedblood.jpg",
+        "school": "physical",
+        "src": "Gharalis the Abyssal",
+        "times": [
+         14,
+         34
+        ]
+       },
+       {
+        "name": "Reeking Miasma",
+        "id": 1298627,
+        "icon": "ability_creature_poison_01.jpg",
+        "school": "nature",
+        "src": "Gharalis the Abyssal",
+        "times": [
+         14,
+         31,
+         49
+        ]
+       },
+       {
+        "name": "Vicious Bite",
+        "id": 1263129,
+        "icon": "ability_racial_cannibalize.jpg",
+        "school": "physical",
+        "src": "Gharalis the Abyssal",
+        "times": [
+         20,
+         42
+        ]
+       },
+       {
+        "name": "Piercing Wail",
+        "id": 1287735,
+        "icon": "spell_shadow_psychicscream.jpg",
+        "school": "physical",
+        "src": "Kathris",
+        "times": [
+         84
+        ]
        }
       ]
      }
@@ -4962,6 +6651,118 @@
         "hi": 1884
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272031455,
+      "from": [
+       "jCnXpDbV3LMGqhx6",
+       51
+      ],
+      "len": 155,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Shrouding Bolt",
+        "id": 1269404,
+        "icon": "spell_shadow_shadowbolt.jpg",
+        "school": "shadow",
+        "src": "Kathris",
+        "times": [
+         7
+        ]
+       },
+       {
+        "name": "Shriek",
+        "id": 1269546,
+        "icon": "spell_shadow_deathsembrace.jpg",
+        "school": "shadow",
+        "src": "Kathris",
+        "times": [
+         7,
+         16,
+         28,
+         68,
+         117
+        ]
+       },
+       {
+        "name": "Tortured Mind",
+        "id": 1289435,
+        "icon": "spell_shadow_possession.jpg",
+        "school": "shadow",
+        "src": "Kathris",
+        "times": [
+         18
+        ]
+       },
+       {
+        "name": "Haunt",
+        "id": 1269872,
+        "icon": "ability_warlock_haunt.jpg",
+        "school": "shadow",
+        "src": "Kathris",
+        "times": [
+         22,
+         76,
+         125
+        ]
+       },
+       {
+        "name": "Soul Tether",
+        "id": 1270498,
+        "icon": "inv_shadowflame_orb.jpg",
+        "school": "shadow",
+        "src": "Kathris",
+        "times": [
+         38,
+         87,
+         137
+        ]
+       },
+       {
+        "name": "Birth",
+        "id": 26586,
+        "icon": "temp.jpg",
+        "school": "physical",
+        "src": "Fragmented Soul",
+        "times": [
+         43,
+         92,
+         143
+        ]
+       },
+       {
+        "name": "Soul Vigor",
+        "id": 1270187,
+        "icon": "inv_shadowflame_nova.jpg",
+        "school": "physical",
+        "src": "Kathris",
+        "times": [
+         45,
+         94,
+         144,
+         145
+        ]
+       },
+       {
+        "name": "Shadow Vent",
+        "id": 1289433,
+        "icon": "ability_rogue_envelopingshadows.jpg",
+        "school": "shadow",
+        "src": "Kathris",
+        "times": [
+         46,
+         47,
+         95,
+         96,
+         97,
+         98,
+         142,
+         146,
+         148
+        ]
+       }
+      ]
      }
     },
     "3347": {
@@ -5193,7 +6994,434 @@
        }
       ]
      },
-     "trash": null
+     "trash": null,
+     "logtl": {
+      "at": 1797272035076,
+      "from": [
+       "487qk9CyGmcWdzaB",
+       28
+      ],
+      "len": 259,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Savage Guidance",
+        "id": 1289139,
+        "icon": "spell_holy_blessingofagility.jpg",
+        "school": "nature",
+        "src": "Elder Sendariel",
+        "times": [
+         2,
+         23,
+         43,
+         56,
+         105,
+         184,
+         192,
+         198,
+         210,
+         220
+        ]
+       },
+       {
+        "name": "Lunar Guidance",
+        "id": 1289135,
+        "icon": "talentspec_druid_balance.jpg",
+        "school": "nature",
+        "src": "Baelin Ashleaf",
+        "times": [
+         2,
+         170,
+         171,
+         216
+        ]
+       },
+       {
+        "name": "Arcane Wrath",
+        "id": 1280471,
+        "icon": "spell_arcane_arcane03.jpg",
+        "school": "arcane",
+        "src": "Lady Starsong",
+        "times": [
+         4,
+         5,
+         8
+        ]
+       },
+       {
+        "name": "Sunfire",
+        "id": 1280669,
+        "icon": "inv_ability_holyfire_missile.jpg",
+        "school": "fire",
+        "src": "Mave Whisperwind",
+        "times": [
+         5,
+         11,
+         17,
+         23,
+         29,
+         37,
+         45,
+         53,
+         59,
+         66,
+         73,
+         80,
+         86,
+         94,
+         101,
+         108,
+         116,
+         122,
+         129,
+         135,
+         141,
+         148,
+         154,
+         162,
+         169,
+         176,
+         184,
+         190,
+         197,
+         203,
+         210,
+         216,
+         224,
+         231,
+         237,
+         243,
+         252,
+         258
+        ]
+       },
+       {
+        "name": "Dire Cat Form",
+        "id": 1289136,
+        "icon": "ability_druid_catform.jpg",
+        "school": "physical",
+        "src": "Baelin Ashleaf",
+        "times": [
+         6,
+         76,
+         147,
+         217
+        ]
+       },
+       {
+        "name": "Moonfire",
+        "id": 1280468,
+        "icon": "spell_nature_starfall.jpg",
+        "school": "arcane",
+        "src": "Lady Starsong",
+        "times": [
+         6,
+         25,
+         56,
+         73,
+         91,
+         116,
+         141,
+         156,
+         172,
+         214,
+         231,
+         249
+        ]
+       },
+       {
+        "name": "Arcane Weakness",
+        "id": 1335345,
+        "icon": "spell_nature_wispheal.jpg",
+        "school": "arcane",
+        "src": "Lady Starsong",
+        "times": [
+         7,
+         26,
+         32,
+         33,
+         35,
+         36,
+         62,
+         69,
+         70,
+         73,
+         82,
+         83,
+         87,
+         93,
+         94,
+         100,
+         101,
+         102,
+         107,
+         108,
+         112,
+         117,
+         118,
+         122,
+         123,
+         127,
+         138,
+         143,
+         147,
+         149,
+         152,
+         153,
+         157,
+         158,
+         162,
+         163,
+         164,
+         166,
+         168,
+         169,
+         175,
+         176,
+         181,
+         195,
+         196,
+         203,
+         215,
+         222,
+         227,
+         232,
+         233,
+         238,
+         240,
+         244,
+         250,
+         258
+        ]
+       },
+       {
+        "name": "Rake",
+        "id": 1289140,
+        "icon": "ability_druid_disembowel.jpg",
+        "school": "physical",
+        "src": "Baelin Ashleaf",
+        "times": [
+         11,
+         27,
+         81,
+         97,
+         152,
+         167,
+         222,
+         238
+        ]
+       },
+       {
+        "name": "Barkskin",
+        "id": 1289128,
+        "icon": "spell_nature_stoneclawtotem.jpg",
+        "school": "nature",
+        "src": "Elder Sendariel",
+        "times": [
+         11,
+         34,
+         55,
+         75,
+         96,
+         116,
+         137,
+         159,
+         180,
+         203,
+         223,
+         244
+        ]
+       },
+       {
+        "name": "Rejuvenation",
+        "id": 1280564,
+        "icon": "spell_nature_rejuvenation.jpg",
+        "school": "nature",
+        "src": "Mave Whisperwind",
+        "times": [
+         12,
+         28,
+         50,
+         70,
+         91,
+         112,
+         132,
+         153,
+         174,
+         194,
+         215,
+         235,
+         256
+        ]
+       },
+       {
+        "name": "Ferocious Bite",
+        "id": 1289142,
+        "icon": "ability_druid_ferociousbite.jpg",
+        "school": "physical",
+        "src": "Baelin Ashleaf",
+        "times": [
+         12,
+         22,
+         32,
+         82,
+         92,
+         102,
+         153,
+         163,
+         172,
+         223,
+         233,
+         243
+        ]
+       },
+       {
+        "name": "Force of Nature",
+        "id": 1281765,
+        "icon": "ability_druid_forceofnature.jpg",
+        "school": "physical",
+        "src": "Elder Sendariel",
+        "times": [
+         16,
+         47,
+         74,
+         102,
+         130,
+         158,
+         189,
+         216,
+         251
+        ]
+       },
+       {
+        "name": "Rip",
+        "id": 1289141,
+        "icon": "ability_ghoulfrenzy.jpg",
+        "school": "physical",
+        "src": "Baelin Ashleaf",
+        "times": [
+         17,
+         87,
+         158,
+         228
+        ]
+       },
+       {
+        "name": "Starsurge",
+        "id": 1280472,
+        "icon": "spell_arcane_invocation.jpg",
+        "school": "arcane",
+        "src": "Lady Starsong",
+        "times": [
+         17,
+         25,
+         30,
+         35,
+         39,
+         44,
+         51,
+         56,
+         62,
+         67,
+         75,
+         80,
+         86,
+         92,
+         101,
+         106,
+         112,
+         117,
+         121,
+         126,
+         131,
+         136,
+         142,
+         147,
+         152,
+         157,
+         161,
+         166,
+         174,
+         180,
+         187,
+         194,
+         202,
+         207,
+         215,
+         221,
+         226,
+         232,
+         238,
+         243,
+         251,
+         256
+        ]
+       },
+       {
+        "name": "Tranquility",
+        "id": 1280634,
+        "icon": "spell_nature_tranquility.jpg",
+        "school": "nature",
+        "src": "Mave Whisperwind",
+        "times": [
+         21,
+         41,
+         63,
+         84,
+         104,
+         125,
+         146,
+         166,
+         187,
+         208,
+         228,
+         249
+        ]
+       },
+       {
+        "name": "Tiger's Fury",
+        "id": 1289238,
+        "icon": "ability_mount_jungletiger.jpg",
+        "school": "physical",
+        "src": "Baelin Ashleaf",
+        "times": [
+         22,
+         92,
+         163,
+         233
+        ]
+       },
+       {
+        "name": "Hurricane",
+        "id": 1289129,
+        "icon": "spell_nature_cyclone.jpg",
+        "school": "nature",
+        "src": "Elder Sendariel",
+        "times": [
+         33,
+         67,
+         101,
+         135,
+         169,
+         202,
+         236
+        ]
+       },
+       {
+        "name": "Dire Bear Form",
+        "id": 1289137,
+        "icon": "ability_racial_bearform.jpg",
+        "school": "physical",
+        "src": "Baelin Ashleaf",
+        "times": [
+         36,
+         106,
+         177,
+         247
+        ]
+       }
+      ]
+     }
     },
     "3348": {
      "name": "Nythus the Dreambound",
@@ -5338,6 +7566,102 @@
         "max": null,
         "lo": null,
         "hi": null
+       }
+      ]
+     },
+     "logtl": {
+      "at": 1797272035601,
+      "from": [
+       "QRCYBXWP7cNthwG6",
+       18
+      ],
+      "len": 228,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Rootbound Agony",
+        "id": 1270257,
+        "icon": "inv_misc_root_02.jpg",
+        "school": "physical",
+        "src": "Nythus the Dreambound",
+        "times": [
+         0
+        ]
+       },
+       {
+        "name": "Emerald Lightning",
+        "id": 1296416,
+        "icon": "ability_deathwing_grasping_tendrilsgreen.jpg",
+        "school": "nature",
+        "src": "Nythus the Dreambound",
+        "times": [
+         12,
+         26,
+         42,
+         64,
+         77,
+         103,
+         122,
+         142,
+         161,
+         178,
+         191,
+         206,
+         223
+        ]
+       },
+       {
+        "name": "Breath of Decay",
+        "id": 1315237,
+        "icon": "spell_deathknight_necroticplague.jpg",
+        "school": "nature",
+        "src": "Nythus the Dreambound",
+        "times": [
+         16,
+         33,
+         50,
+         70,
+         100,
+         120,
+         139,
+         158,
+         175,
+         195,
+         213
+        ]
+       },
+       {
+        "name": "Crushing Embrace",
+        "id": 1334278,
+        "icon": "spell_frost_stun.jpg",
+        "school": "physical",
+        "src": "Crushing Bramble",
+        "times": [
+         33,
+         84,
+         135,
+         186
+        ]
+       },
+       {
+        "name": "Unstable Dream",
+        "id": 1270643,
+        "icon": "spell_fire_burnoutgreen.jpg",
+        "school": "physical",
+        "src": "Nythus the Dreambound",
+        "times": [
+         57
+        ]
+       },
+       {
+        "name": "Dreamless Waking",
+        "id": 1270648,
+        "icon": "inv_legion_faction_dreamweavers.jpg",
+        "school": "physical",
+        "src": "Nythus the Dreambound",
+        "times": [
+         87
+        ]
        }
       ]
      }
@@ -5492,7 +7816,201 @@
        }
       ]
      },
-     "trash": null
+     "trash": null,
+     "logtl": {
+      "at": 1797272036771,
+      "from": [
+       "NMntKfXWzQbT9mgZ",
+       46
+      ],
+      "len": 367,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Cosmic Wrath",
+        "id": 1270178,
+        "icon": "spell_nature_lightning.jpg",
+        "school": "nature",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         2,
+         4,
+         7,
+         9,
+         12,
+         15,
+         18,
+         20,
+         57,
+         93,
+         95,
+         98,
+         100,
+         138,
+         174,
+         177,
+         179,
+         182
+        ]
+       },
+       {
+        "name": "Spider Form",
+        "id": 1268815,
+        "icon": "inv_minespider2_wetlands.jpg",
+        "school": "physical",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         24,
+         186
+        ]
+       },
+       {
+        "name": "Malignancy",
+        "id": 1269624,
+        "icon": "ability_creature_poison_06.jpg",
+        "school": "nature",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         34,
+         46,
+         198,
+         210,
+         239,
+         260,
+         279,
+         302,
+         323,
+         343,
+         364
+        ]
+       },
+       {
+        "name": "Dreamfall",
+        "id": 1269045,
+        "icon": "spell_druid_sunfall.jpg",
+        "school": "physical",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         57
+        ]
+       },
+       {
+        "name": "Dread Raven Form",
+        "id": 1268774,
+        "icon": "spell_nature_ravenform.jpg",
+        "school": "physical",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         60,
+         141
+        ]
+       },
+       {
+        "name": "Dire Laceration",
+        "id": 1269603,
+        "icon": "ability_ironmaidens_corruptedblood.jpg",
+        "school": "physical",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         72,
+         157,
+         240,
+         256,
+         274,
+         291,
+         309,
+         329,
+         347,
+         365
+        ]
+       },
+       {
+        "name": "Dreadful Screech",
+        "id": 1269585,
+        "icon": "spell_nzinsanity_fearofdeath.jpg",
+        "school": "physical",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         76,
+         158,
+         239
+        ]
+       },
+       {
+        "name": "Thunder Lizard Form",
+        "id": 1268826,
+        "icon": "inv_minespider2_wetlands.jpg",
+        "school": "physical",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         105
+        ]
+       },
+       {
+        "name": "Chain Lightning",
+        "id": 1269904,
+        "icon": "spell_nature_chainlightning.jpg",
+        "school": "nature",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         116,
+         123,
+         132,
+         254,
+         266,
+         278,
+         291,
+         303,
+         317,
+         330,
+         341,
+         353,
+         366
+        ]
+       },
+       {
+        "name": "Savage Slam",
+        "id": 1269868,
+        "icon": "ability_warrior_charge.jpg",
+        "school": "physical",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         121,
+         131
+        ]
+       },
+       {
+        "name": "Convoke the Spirits",
+        "id": 1269047,
+        "icon": "spell_nature_wispsplode.jpg",
+        "school": "physical",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         138
+        ]
+       },
+       {
+        "name": "Wild Form",
+        "id": 1269150,
+        "icon": "achievement_dungeon_unboundabomination.jpg",
+        "school": "physical",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         238
+        ]
+       },
+       {
+        "name": "Assimilation",
+        "id": 1269048,
+        "icon": "spell_fire_moltenbloodgreen.jpg",
+        "school": "physical",
+        "src": "Valdrus Blackthorne",
+        "times": [
+         239
+        ]
+       }
+      ]
+     }
     }
    }
   },
@@ -5815,15 +8333,222 @@
         "hi": 1547
        }
       ]
+     },
+     "logtl": {
+      "at": 1797272037415,
+      "from": [
+       "4gTk3vL2PYdwCqBr",
+       6
+      ],
+      "len": 429,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Cleave",
+        "id": 19983,
+        "icon": "ability_warrior_cleave.jpg",
+        "school": "physical",
+        "src": "Onyxia",
+        "times": [
+         6,
+         16,
+         24,
+         32,
+         42,
+         51,
+         60,
+         68,
+         78,
+         88,
+         96,
+         103,
+         111,
+         315,
+         358,
+         369,
+         403,
+         423
+        ]
+       },
+       {
+        "name": "Tail Sweep",
+        "id": 15847,
+        "icon": "inv_misc_monsterscales_05.jpg",
+        "school": "physical",
+        "src": "Onyxia",
+        "times": [
+         16,
+         33,
+         51,
+         70,
+         90,
+         107,
+         334,
+         352,
+         376,
+         407,
+         424
+        ]
+       },
+       {
+        "name": "Wing Buffet",
+        "id": 18500,
+        "icon": "inv_misc_monsterscales_14.jpg",
+        "school": "physical",
+        "src": "Onyxia",
+        "times": [
+         20,
+         39,
+         70,
+         97
+        ]
+       },
+       {
+        "name": "Flame Breath",
+        "id": 18435,
+        "icon": "spell_fire_fire.jpg",
+        "school": "fire",
+        "src": "Onyxia",
+        "times": [
+         23,
+         45,
+         66,
+         86,
+         105,
+         323,
+         343,
+         352,
+         366,
+         383,
+         406
+        ]
+       },
+       {
+        "name": "Fireball",
+        "id": 18392,
+        "icon": "spell_fire_flamebolt.jpg",
+        "school": "fire",
+        "src": "Onyxia",
+        "times": [
+         146,
+         149,
+         152,
+         155,
+         158,
+         161,
+         164,
+         167,
+         170,
+         173,
+         176,
+         179,
+         182,
+         185,
+         188,
+         191,
+         194,
+         205,
+         208,
+         211,
+         214,
+         217,
+         226,
+         229,
+         232,
+         235,
+         238,
+         241,
+         244,
+         247,
+         257,
+         260,
+         263,
+         266,
+         274,
+         277,
+         280,
+         283,
+         286,
+         289,
+         292,
+         295,
+         298,
+         301
+        ]
+       },
+       {
+        "name": "Ignite Weapon",
+        "id": 1298437,
+        "icon": "spell_fire_flameblades.jpg",
+        "school": "fire",
+        "src": "Onyxian Lair Guard",
+        "times": [
+         154,
+         163,
+         180,
+         187,
+         204,
+         210,
+         227,
+         233,
+         250
+        ]
+       },
+       {
+        "name": "Blast Nova",
+        "id": 1298428,
+        "icon": "spell_fire_selfdestruct.jpg",
+        "school": "fire",
+        "src": "Onyxian Lair Guard",
+        "times": [
+         176,
+         177,
+         217,
+         223
+        ]
+       },
+       {
+        "name": "Bellowing Roar",
+        "id": 22686,
+        "icon": "spell_shadow_charm.jpg",
+        "school": "physical",
+        "src": "Onyxia",
+        "times": [
+         308,
+         331,
+         349,
+         363,
+         389,
+         410
+        ]
+       },
+       {
+        "name": "Knock Away",
+        "id": 19633,
+        "icon": "inv_gauntlets_05.jpg",
+        "school": "physical",
+        "src": "Onyxia",
+        "times": [
+         333,
+         353,
+         385,
+         419
+        ]
+       }
+      ]
      }
     }
    }
   }
  },
- "errors": [],
+ "errors": [
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 867
+  "left": 528.51
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
