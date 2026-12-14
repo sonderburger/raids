@@ -372,6 +372,53 @@ async function raidTrash(c, candidates) {
   return { at: Date.now(), from: best.code, mobs: Object.fromEntries(Object.entries(mobs).map(([k, v]) => [k, { ...v, abilities: Object.values(v.abilities) }])) };
 }
 
+async function logTimeline(enc, refs) {
+  for (const [code, fight] of refs.slice(0, 3)) {
+    if (!canSpend(150)) return null;
+    try {
+      const r = (await gql(`query($c:String,$f:[Int]){reportData{report(code:$c){
+        fights(fightIDs:$f){id startTime endTime phaseTransitions{id startTime}}
+        phases{encounterID phases{id name}}
+        masterData{abilities{gameID name icon type} actors(type:"NPC"){id name}}}}}`, { c: code, f: [fight] })).reportData.report;
+      const f = r.fights?.[0];
+      if (!f) continue;
+      const events = [];
+      let start = f.startTime;
+      for (let i = 0; i < 6 && start != null && canSpend(100); i++) {
+        const e = (await gql("query($c:String,$f:[Int],$s:Float,$e:Float){reportData{report(code:$c){events(dataType:Casts,hostilityType:Enemies,fightIDs:$f,startTime:$s,endTime:$e,limit:5000){data nextPageTimestamp}}}}",
+          { c: code, f: [fight], s: start, e: f.endTime })).reportData.report.events;
+        events.push(...(parse(e.data) ?? []));
+        start = e.nextPageTimestamp ?? null;
+      }
+      const ab = Object.fromEntries((r.masterData.abilities ?? []).map((a) => [a.gameID, a]));
+      const actors = Object.fromEntries((r.masterData.actors ?? []).map((a) => [a.id, a.name]));
+      const casts = {};
+      for (const ev of events) {
+        if (ev.type !== "cast" && ev.type !== "begincast") continue;
+        const a = ab[ev.abilityGameID];
+        if (!a || /^(melee|attack|auto shot|shoot)$/i.test(a.name)) continue;
+        const key = a.name;
+        const row = (casts[key] ??= { name: a.name, id: a.gameID, icon: a.icon, school: SCHOOLS[a.type] ?? "chaos", src: actors[ev.sourceID] ?? null, begin: {}, cast: [] });
+        const t = Math.round((ev.timestamp - f.startTime) / 100) / 10;
+        if (ev.type === "begincast") row.begin[ev.sourceID + ":" + Math.round(t)] = t;
+        else row.cast.push(t);
+      }
+      const rows = Object.values(casts).map((c) => {
+        const times = c.cast.length ? c.cast : Object.values(c.begin);
+        const uniq = [...new Set(times.map((t) => Math.round(t)))].sort((a, b) => a - b);
+        return { name: c.name, id: c.id, icon: c.icon, school: c.school, src: c.src, times: uniq };
+      }).filter((c) => c.times.length && c.times.length <= 120).sort((a, b) => a.times[0] - b.times[0]);
+      const names = Object.fromEntries((r.phases ?? []).filter((p) => p.encounterID === enc).flatMap((p) => p.phases.map((x) => [x.id, x.name])));
+      const phases = (f.phaseTransitions ?? []).map((p) => ({ id: p.id, name: names[p.id] ?? `Phase ${p.id}`, t: Math.round((p.startTime - f.startTime) / 1000) }));
+      if (!rows.length) continue;
+      return { at: Date.now(), from: [code, fight], len: Math.round((f.endTime - f.startTime) / 1000), phases, rows: rows.slice(0, 18) };
+    } catch (e) {
+      if (!quiet(e)) note(`timeline ${enc}`, e);
+    }
+  }
+  return null;
+}
+
 async function main() {
   const state = load(STATE, {});
   for (const k of ["top", "deadly", "trash", "icons"]) state[k] ??= {};
@@ -446,6 +493,11 @@ async function main() {
       else state.top[c.enc] = (await topKills(c.enc)) ?? { at: now, fights: 0 };
     } catch (e) { note(`top ${c.enc}`, e); if (String(e.message).includes("database points")) break; }
   }
+  state.logtl ??= {};
+  for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.logtl, c.enc, 3 * DAY)).sort(oldest(state.logtl))) {
+    if (!canSpend(budget.limit * 0.3)) break;
+    try { const t = await logTimeline(c.enc, state.top[c.enc].from); state.logtl[c.enc] = t ?? { at: now }; } catch (e) { note(`timeline ${c.enc}`, e); }
+  }
   state.raidTrash ??= {};
   for (const c of Object.values(ctx)) {
     if (!canSpend(budget.limit * 0.25) || !stale(state.raidTrash, c.key, 7 * DAY)) continue;
@@ -491,6 +543,7 @@ async function main() {
           top: t?.fights ? { fights: t.fights, comp: t.comp, fastest: t.fastest, dmg: t.dmg, schools: t.schools, tables: t.tables } : null,
           deadly: state.deadly[e.id]?.spells?.length ? state.deadly[e.id] : null,
           trash: state.trash[e.id]?.packs ? state.trash[e.id] : null,
+          logtl: state.logtl[e.id]?.rows ? state.logtl[e.id] : null,
         }];
       })),
     };
