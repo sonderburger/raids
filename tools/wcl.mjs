@@ -417,6 +417,7 @@ async function logTimeline(enc, refs, dmgRows) {
         return ev ? (ev.timestamp - fs) / 1000 : null;
       };
       const base = ANCHOR[enc] ? rows.find((x) => x.id === ANCHOR[enc])?.times?.[0] ?? null : 0;
+      note(`dbg ${enc} missing=${missing.map((x) => x.name).join(',')} base=${base}`);
       for (const m of missing) {
         for (const [cc, ff] of refs.slice(0, 5)) {
           if (!canSpend(100)) break;
@@ -425,6 +426,7 @@ async function logTimeline(enc, refs, dmgRows) {
             if (!fr) continue;
             const e = (await gql("query($c:String,$f:[Int],$a:Float){reportData{report(code:$c){events(dataType:DamageTaken,abilityID:$a,fightIDs:$f,limit:2000){data}}}}", { c: cc, f: [ff], a: m.id })).reportData.report.events;
             const hits = (parse(e.data) ?? []).map((ev) => (ev.timestamp - fr.startTime) / 1000).sort((x, y) => x - y);
+            note(`dbg ${enc} ${m.name} ${m.id} ${cc}:${ff} hits=${hits.length} raw=${String(e.data).slice(0, 80)}`);
             if (!hits.length) continue;
             let shift = 0;
             if (ANCHOR[enc] && base != null && !(cc === code && ff === fight)) {
