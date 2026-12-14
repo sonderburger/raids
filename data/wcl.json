@@ -1,5 +1,5 @@
 {
- "updated": 1797263548,
+ "updated": 1797263839,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -5823,7 +5823,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 403.30999999999995
+  "left": 401.30999999999995
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
