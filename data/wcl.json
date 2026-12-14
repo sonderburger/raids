@@ -1,5 +1,5 @@
 {
- "updated": 1797276923,
+ "updated": 1797276980,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -8553,17 +8553,10 @@
    }
   }
  },
- "errors": [
-  "dbg 251084 missing=Breath base=146: undefined",
-  "dbg 251084 Breath 1297588 4gTk3vL2PYdwCqBr:6 hits=0 raw=: undefined",
-  "dbg 251084 Breath 1297588 qHR2gmrDMTpfCFWv:9 hits=0 raw=: undefined",
-  "dbg 251084 Breath 1297588 1kCHp6hgvrwWA2LD:1 hits=0 raw=: undefined",
-  "dbg 251084 Breath 1297588 VTm1byfCkj9acBRg:7 hits=0 raw=: undefined",
-  "dbg 251084 Breath 1297588 GtaJB6KxbW7qvDQT:1 hits=18 raw=[object Object],[object Object],[object Object],[object Object],[object Object],: undefined"
- ],
+ "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 349
+  "left": 347
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
