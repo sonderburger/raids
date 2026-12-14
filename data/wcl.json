@@ -1,5 +1,5 @@
 {
- "updated": 1797286135,
+ "updated": 1797292089,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -649,10 +649,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 247,
-      "kills": 91,
-      "wipes": 156,
-      "avgKill": 199
+      "pulls": 280,
+      "kills": 106,
+      "wipes": 174,
+      "avgKill": 200
      },
      "guild": {
       "pulls": 6,
@@ -972,10 +972,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 517,
-      "kills": 170,
-      "wipes": 347,
-      "avgKill": 234
+      "pulls": 556,
+      "kills": 183,
+      "wipes": 373,
+      "avgKill": 237
      },
      "guild": {
       "pulls": 5,
@@ -1295,10 +1295,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 368,
-      "kills": 125,
-      "wipes": 243,
-      "avgKill": 249
+      "pulls": 422,
+      "kills": 138,
+      "wipes": 284,
+      "avgKill": 251
      },
      "guild": {
       "pulls": 5,
@@ -1700,10 +1700,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 430,
-      "kills": 120,
-      "wipes": 310,
-      "avgKill": 238
+      "pulls": 462,
+      "kills": 130,
+      "wipes": 332,
+      "avgKill": 239
      },
      "guild": {
       "pulls": 11,
@@ -2071,10 +2071,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 398,
-      "kills": 256,
-      "wipes": 142,
-      "avgKill": 188
+      "pulls": 392,
+      "kills": 252,
+      "wipes": 140,
+      "avgKill": 189
      },
      "guild": {
       "pulls": 14,
@@ -2796,10 +2796,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 314,
-      "kills": 218,
-      "wipes": 96,
-      "avgKill": 193
+      "pulls": 321,
+      "kills": 214,
+      "wipes": 107,
+      "avgKill": 195
      },
      "guild": {
       "pulls": 1,
@@ -2823,19 +2823,19 @@
         "school": "nature",
         "icon": "spell_nature_thorns.jpg",
         "id": 1330887,
-        "pct": 49.9,
-        "avg": 131,
-        "max": 236,
+        "pct": 50.2,
+        "avg": 130,
+        "max": 210,
         "lo": 5,
-        "hi": 236
+        "hi": 201
        },
        {
         "name": "Melee (Treant)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 17.9,
-        "avg": 747,
+        "pct": 18,
+        "avg": 730,
         "max": null,
         "lo": null,
         "hi": null
@@ -2845,8 +2845,8 @@
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 14.7,
-        "avg": 756,
+        "pct": 14.1,
+        "avg": 732,
         "max": null,
         "lo": null,
         "hi": null
@@ -2856,10 +2856,10 @@
         "school": "nature",
         "icon": "inv_sword_1h_nature_d_01.jpg",
         "id": 1250494,
-        "pct": 11,
-        "avg": 4508,
+        "pct": 11.2,
+        "avg": 4493,
         "max": 5694,
-        "lo": 5233,
+        "lo": 5567,
         "hi": 5694
        },
        {
@@ -2867,19 +2867,19 @@
         "school": "nature",
         "icon": "ability_vehicle_electrocharge.jpg",
         "id": 1250396,
-        "pct": 6.5,
-        "avg": 2754,
+        "pct": 6.6,
+        "avg": 2753,
         "max": 3643,
         "lo": 2987,
         "hi": 3530
        }
       ],
       "schools": {
-       "nature": 67.4,
-       "physical": 32.6,
+       "nature": 68,
+       "physical": 32.1,
        "holy": 0
       },
-      "tables": 10
+      "tables": 9
      },
      "deadly": {
       "at": 1797281808429,
@@ -3025,10 +3025,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 332,
-      "kills": 128,
-      "wipes": 204,
-      "avgKill": 249
+      "pulls": 333,
+      "kills": 131,
+      "wipes": 202,
+      "avgKill": 251
      },
      "guild": {
       "pulls": 2,
@@ -3290,10 +3290,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 502,
+      "pulls": 520,
       "kills": 87,
-      "wipes": 415,
-      "avgKill": 418
+      "wipes": 433,
+      "avgKill": 413
      },
      "guild": {
       "pulls": 4,
@@ -3349,7 +3349,7 @@
         "name": "Avalanche Wave",
         "school": "physical",
         "icon": "spell_shaman_earthquake.jpg",
-        "id": 1291138,
+        "id": 1291107,
         "pct": 9.7,
         "avg": 767,
         "max": 1384,
@@ -3857,10 +3857,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 197,
-      "kills": 71,
-      "wipes": 126,
-      "avgKill": 340
+      "pulls": 205,
+      "kills": 74,
+      "wipes": 131,
+      "avgKill": 337
      },
      "guild": {
       "pulls": 0,
@@ -4286,10 +4286,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 218,
-      "kills": 34,
-      "wipes": 184,
-      "avgKill": 184
+      "pulls": 237,
+      "kills": 40,
+      "wipes": 197,
+      "avgKill": 181
      },
      "guild": {
       "pulls": 0,
@@ -4809,10 +4809,10 @@
       "count": 680
      },
      "week": {
-      "pulls": 77,
-      "kills": 18,
-      "wipes": 59,
-      "avgKill": 409
+      "pulls": 106,
+      "kills": 21,
+      "wipes": 85,
+      "avgKill": 395
      },
      "guild": {
       "pulls": 0,
@@ -4898,17 +4898,6 @@
         "hi": null
        },
        {
-        "name": "Bloom",
-        "school": "nature",
-        "icon": "spell_nature_nullifypoison.jpg",
-        "id": 1288559,
-        "pct": 3.7,
-        "avg": 647,
-        "max": 798,
-        "lo": 557,
-        "hi": 798
-       },
-       {
         "name": "Melee (Huntress Sylandris)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
@@ -4918,6 +4907,17 @@
         "max": null,
         "lo": null,
         "hi": null
+       },
+       {
+        "name": "Bloom",
+        "school": "nature",
+        "icon": "spell_nature_nullifypoison.jpg",
+        "id": 1288559,
+        "pct": 3.7,
+        "avg": 647,
+        "max": 798,
+        "lo": 557,
+        "hi": 798
        },
        {
         "name": "Lucent Beam",
@@ -4973,7 +4973,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797199954916,
+      "at": 1797292161599,
       "wipes": 10,
       "cut": 4,
       "spells": [
@@ -4981,30 +4981,30 @@
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 15
+        "deaths": 13
        },
        {
         "name": "Lunar Rage",
         "icon": "ability_druid_cresentburn.jpg",
         "school": "arcane",
-        "deaths": 14
-       },
-       {
-        "name": "Lucent Beam",
-        "icon": "ability_druid_cresentburn.jpg",
-        "school": "arcane",
-        "deaths": 3
+        "deaths": 10
        },
        {
         "name": "Moonfire",
         "icon": "spell_nature_starfall.jpg",
         "school": "arcane",
-        "deaths": 3
+        "deaths": 5
        },
        {
-        "name": "Glaive",
-        "icon": "ability_upgrademoonglaive.jpg",
-        "school": "physical",
+        "name": "Lucent Beam",
+        "icon": "ability_druid_cresentburn.jpg",
+        "school": "arcane",
+        "deaths": 2
+       },
+       {
+        "name": "Bloom",
+        "icon": "spell_nature_nullifypoison.jpg",
+        "school": "nature",
         "deaths": 2
        }
       ]
@@ -5351,10 +5351,10 @@
       "count": 342
      },
      "week": {
-      "pulls": 97,
-      "kills": 11,
-      "wipes": 86,
-      "avgKill": 256
+      "pulls": 110,
+      "kills": 15,
+      "wipes": 95,
+      "avgKill": 254
      },
      "guild": {
       "pulls": 0,
@@ -5470,10 +5470,22 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797204664803,
-      "wipes": 3,
+      "at": 1797292163830,
+      "wipes": 10,
       "cut": 4,
       "spells": [
+       {
+        "name": "Serrated Barb",
+        "icon": "ability_hunter_barbedshot.jpg",
+        "school": "physical",
+        "deaths": 12
+       },
+       {
+        "name": "Burning Blade",
+        "icon": "spell_fire_flametounge.jpg",
+        "school": "fire",
+        "deaths": 6
+       },
        {
         "name": "Multi-Shot",
         "icon": "inv_111_hunter_ability_doubleknock.jpg",
@@ -5484,19 +5496,13 @@
         "name": "Biting Chill",
         "icon": "spell_frost_arcticwinds.jpg",
         "school": "frost",
-        "deaths": 2
+        "deaths": 5
        },
        {
-        "name": "Chilling Blade",
-        "icon": "spell_frost_frostbrand.jpg",
-        "school": "frost",
-        "deaths": 1
-       },
-       {
-        "name": "Serrated Barb",
-        "icon": "ability_hunter_barbedshot.jpg",
+        "name": "Melee",
+        "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 1
+        "deaths": 2
        }
       ]
      },
@@ -5869,9 +5875,9 @@
       "capped": false
      },
      "week": {
-      "pulls": 828,
-      "kills": 141,
-      "wipes": 687,
+      "pulls": 889,
+      "kills": 143,
+      "wipes": 746,
       "avgKill": 242
      },
      "guild": {
@@ -6176,9 +6182,9 @@
       "capped": false
      },
      "week": {
-      "pulls": 273,
+      "pulls": 272,
       "kills": 94,
-      "wipes": 179,
+      "wipes": 178,
       "avgKill": 204
      },
      "guild": {
@@ -6261,7 +6267,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797199952316,
+      "at": 1797292159748,
       "wipes": 10,
       "cut": 4,
       "spells": [
@@ -6272,28 +6278,28 @@
         "deaths": 12
        },
        {
-        "name": "Boiling Scream",
-        "icon": "ability_ironmaidens_corruptedblood.jpg",
-        "school": "physical",
-        "deaths": 8
-       },
-       {
-        "name": "Reeking Miasma",
-        "icon": "ability_creature_disease_02.jpg",
-        "school": "nature",
-        "deaths": 6
-       },
-       {
         "name": "Vicious Bite",
         "icon": "ability_racial_cannibalize.jpg",
         "school": "physical",
-        "deaths": 5
+        "deaths": 7
        },
        {
         "name": "Rotting Spit",
         "icon": "spell_yorsahj_bloodboil_purple.jpg",
         "school": "shadow",
-        "deaths": 3
+        "deaths": 6
+       },
+       {
+        "name": "Boiling Scream",
+        "icon": "ability_ironmaidens_corruptedblood.jpg",
+        "school": "physical",
+        "deaths": 5
+       },
+       {
+        "name": "Reeking Miasma",
+        "icon": "ability_creature_disease_02.jpg",
+        "school": "nature",
+        "deaths": 4
        }
       ]
      },
@@ -6397,10 +6403,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 386,
-      "kills": 23,
-      "wipes": 363,
-      "avgKill": 262
+      "pulls": 427,
+      "kills": 30,
+      "wipes": 397,
+      "avgKill": 256
      },
      "guild": {
       "pulls": 5,
@@ -6810,10 +6816,10 @@
       "count": 150
      },
      "week": {
-      "pulls": 98,
-      "kills": 6,
-      "wipes": 92,
-      "avgKill": 303
+      "pulls": 120,
+      "kills": 7,
+      "wipes": 113,
+      "avgKill": 298
      },
      "guild": {
       "pulls": 0,
@@ -6996,39 +7002,39 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797204666057,
-      "wipes": 6,
+      "at": 1797292166375,
+      "wipes": 10,
       "cut": 4,
       "spells": [
-       {
-        "name": "Melee",
-        "icon": "inv_axe_02.jpg",
-        "school": "physical",
-        "deaths": 6
-       },
        {
         "name": "Hurricane",
         "icon": "spell_nature_cyclone.jpg",
         "school": "nature",
-        "deaths": 5
+        "deaths": 11
+       },
+       {
+        "name": "Melee",
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "deaths": 11
        },
        {
         "name": "Starsurge",
         "icon": "spell_arcane_invocation.jpg",
         "school": "arcane",
-        "deaths": 4
+        "deaths": 6
        },
        {
-        "name": "Moonfire",
-        "icon": "spell_nature_starfall.jpg",
-        "school": "arcane",
+        "name": "Mass Insect Swarm",
+        "icon": "spell_nature_insectswarm.jpg",
+        "school": "nature",
         "deaths": 3
        },
        {
-        "name": "Maul",
-        "icon": "ability_druid_maul.jpg",
-        "school": "physical",
-        "deaths": 2
+        "name": "Arcane Wrath",
+        "icon": "spell_arcane_arcane03.jpg",
+        "school": "arcane",
+        "deaths": 3
        }
       ]
      },
@@ -7468,10 +7474,10 @@
       "count": 134
      },
      "week": {
-      "pulls": 12,
-      "kills": 3,
-      "wipes": 9,
-      "avgKill": 292
+      "pulls": 19,
+      "kills": 4,
+      "wipes": 15,
+      "avgKill": 287
      },
      "guild": {
       "pulls": 0,
@@ -7495,7 +7501,7 @@
         "school": "nature",
         "icon": "inv_misc_root_02.jpg",
         "id": 1270260,
-        "pct": 62.5,
+        "pct": 62.2,
         "avg": 243,
         "max": 667,
         "lo": 150,
@@ -7506,8 +7512,8 @@
         "school": "nature",
         "icon": "spell_nature_stranglevines.jpg",
         "id": 1271000,
-        "pct": 18.8,
-        "avg": 1251,
+        "pct": 19.1,
+        "avg": 1246,
         "max": 2647,
         "lo": 433,
         "hi": 2647
@@ -7517,8 +7523,8 @@
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 9.3,
-        "avg": 2373,
+        "pct": 9.6,
+        "avg": 2381,
         "max": null,
         "lo": null,
         "hi": null
@@ -7528,8 +7534,8 @@
         "school": "nature",
         "icon": "spell_deathknight_necroticplague.jpg",
         "id": 1315237,
-        "pct": 5.3,
-        "avg": 4634,
+        "pct": 5.2,
+        "avg": 4577,
         "max": 7396,
         "lo": 1607,
         "hi": 7396
@@ -7539,53 +7545,53 @@
         "school": "nature",
         "icon": "ability_deathwing_grasping_tendrilsgreen.jpg",
         "id": 1270262,
-        "pct": 4,
-        "avg": 2564,
-        "max": 3931,
-        "lo": 3016,
-        "hi": 3312
+        "pct": 3.9,
+        "avg": 2533,
+        "max": 3576,
+        "lo": null,
+        "hi": null
        }
       ],
       "schools": {
-       "nature": 90.6,
-       "physical": 9.3
+       "nature": 90.4,
+       "physical": 9.6
       },
-      "tables": 10
+      "tables": 9
      },
      "deadly": {
-      "at": 1797204666808,
-      "wipes": 3,
+      "at": 1797292168482,
+      "wipes": 10,
       "cut": 4,
       "spells": [
        {
         "name": "Crushing Brambles",
         "icon": "spell_nature_stranglevines.jpg",
         "school": "nature",
-        "deaths": 5
-       },
-       {
-        "name": "Rootbound Agony",
-        "icon": "inv_misc_root_02.jpg",
-        "school": "nature",
-        "deaths": 3
-       },
-       {
-        "name": "Breath of Decay",
-        "icon": "spell_deathknight_necroticplague.jpg",
-        "school": "nature",
-        "deaths": 2
+        "deaths": 21
        },
        {
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 1
+        "deaths": 7
+       },
+       {
+        "name": "Rootbound Agony",
+        "icon": "inv_misc_root_02.jpg",
+        "school": "nature",
+        "deaths": 4
+       },
+       {
+        "name": "Breath of Decay",
+        "icon": "spell_deathknight_necroticplague.jpg",
+        "school": "nature",
+        "deaths": 4
        },
        {
         "name": "Emerald Lightning",
         "icon": "ability_deathwing_grasping_tendrilsgreen.jpg",
         "school": "nature",
-        "deaths": 1
+        "deaths": 4
        }
       ]
      },
@@ -7711,9 +7717,9 @@
       "count": 38
      },
      "week": {
-      "pulls": 106,
+      "pulls": 146,
       "kills": 3,
-      "wipes": 103,
+      "wipes": 143,
       "avgKill": 416
      },
      "guild": {
@@ -7818,7 +7824,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797204668959,
+      "at": 1797292170998,
       "wipes": 10,
       "cut": 4,
       "spells": [
@@ -7829,28 +7835,28 @@
         "deaths": 17
        },
        {
-        "name": "Chain Lightning",
-        "icon": "spell_nature_chainlightning.jpg",
-        "school": "nature",
-        "deaths": 9
-       },
-       {
-        "name": "Dreamfall",
-        "icon": "spell_druid_sunfall.jpg",
-        "school": "nature",
-        "deaths": 4
-       },
-       {
         "name": "Cosmic Wrath",
         "icon": "spell_nature_lightning.jpg",
         "school": "nature",
-        "deaths": 3
+        "deaths": 5
        },
        {
-        "name": "Malignancy",
-        "icon": "ability_creature_poison_06.jpg",
+        "name": "Dire Laceration",
+        "icon": "ability_ironmaidens_corruptedblood.jpg",
+        "school": "physical",
+        "deaths": 5
+       },
+       {
+        "name": "Chain Lightning",
+        "icon": "spell_nature_chainlightning.jpg",
         "school": "nature",
-        "deaths": 2
+        "deaths": 5
+       },
+       {
+        "name": "Melee",
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "deaths": 4
        }
       ]
      },
@@ -8129,10 +8135,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 911,
-      "kills": 293,
-      "wipes": 618,
-      "avgKill": 747
+      "pulls": 921,
+      "kills": 289,
+      "wipes": 632,
+      "avgKill": 742
      },
      "guild": {
       "pulls": 0,
@@ -8591,10 +8597,13 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "retable dyphm7FVAB412fJ8: [{\"message\":\"You do not have permission to view this report.\",\"locations\":[{\"line\":1,\"column\":86}],\"path\":[\"reportData\",\"report\"]}]",
+  "retable qcX4wrdyxvW2aYkN: [{\"message\":\"You do not have permission to view this report.\",\"locations\":[{\"line\":1,\"column\":86}],\"path\":[\"reportData\",\"report\"]}]"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 717.11
+  "left": 625.71
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
