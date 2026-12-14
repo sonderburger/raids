@@ -256,6 +256,9 @@ async function deadly(enc, refs, size) {
   return { at: Date.now(), wipes: used, cut, spells: Object.values(tally).sort((a, b) => b.deaths - a.deaths).slice(0, 5) };
 }
 
+const CRITTERS = /^(rat|spider|beetle|snake|squirrel|rabbit|hare|toad|frog|roach|cockroach|maggot|larva|deer|fawn|prairie dog|adder|chicken|cow|sheep|crab|moth|bat|owl|fox|mouse|skunk|chipmunk|bird|parrot|scorpid|cat|dog|wolf pup)$/i;
+const encounterNPCs = (fights, encIds, names) => new Set(fights.filter((f) => encIds.has(f.encounterID)).flatMap((f) => (f.enemyNPCs ?? []).map((n) => names[n.gameID])));
+
 function inRaid(fights, encIds) {
   const raid = fights.filter((f) => encIds.has(f.encounterID));
   if (!raid.length) return () => false;
@@ -279,9 +282,11 @@ async function trash(enc, reports, encIds) {
       if (!packs.length) continue;
       const names = Object.fromEntries(rep.masterData.actors.map((a) => [a.gameID, a.name]));
       const mobs = {};
+      const adds = encounterNPCs(fights, encIds, names);
       for (const p of packs)
         for (const n of p.enemyNPCs ?? []) {
           const nm = names[n.gameID] ?? String(n.gameID);
+          if (adds.has(nm) || CRITTERS.test(nm) || /^\d+$/.test(nm)) continue;
           mobs[nm] = (mobs[nm] ?? 0) + (n.instanceCount ?? 1);
         }
       let dmg = { dmg: [] };
@@ -319,6 +324,7 @@ async function raidTrash(c, candidates) {
   const mobs = {};
   const packs = [];
   const ok = inRaid(fights, c.encIds);
+  const adds = encounterNPCs(fights, c.encIds, names);
   fights.forEach((f, i) => {
     if (f.encounterID || f.endTime <= f.startTime || bossNames.has(f.name) || !ok(f)) return;
     const next = fights.slice(i + 1).find((x) => x.encounterID && c.encIds.has(x.encounterID));
@@ -326,6 +332,7 @@ async function raidTrash(c, candidates) {
     packs.push(f.id);
     for (const n of f.enemyNPCs ?? []) {
       const nm = names[n.gameID] ?? String(n.gameID);
+      if (adds.has(nm) || CRITTERS.test(nm) || /^\d+$/.test(nm)) continue;
       const m = (mobs[nm] ??= { count: 0, enc: next?.encounterID ?? null, abilities: {} });
       m.count += n.instanceCount ?? 1;
       if (!m.enc && next) m.enc = next.encounterID;
