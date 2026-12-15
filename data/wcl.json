@@ -1,5 +1,5 @@
 {
- "updated": 1797349341,
+ "updated": 1797355907,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -649,10 +649,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 388,
-      "kills": 117,
-      "wipes": 271,
-      "avgKill": 209
+      "pulls": 382,
+      "kills": 116,
+      "wipes": 266,
+      "avgKill": 208
      },
      "guild": {
       "pulls": 6,
@@ -972,10 +972,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 556,
-      "kills": 174,
-      "wipes": 382,
-      "avgKill": 250
+      "pulls": 536,
+      "kills": 164,
+      "wipes": 372,
+      "avgKill": 249
      },
      "guild": {
       "pulls": 5,
@@ -1295,10 +1295,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 606,
-      "kills": 149,
-      "wipes": 457,
-      "avgKill": 259
+      "pulls": 612,
+      "kills": 141,
+      "wipes": 471,
+      "avgKill": 261
      },
      "guild": {
       "pulls": 5,
@@ -1676,10 +1676,10 @@
       "count": 0
      },
      "week": {
-      "pulls": 0,
-      "kills": 0,
-      "wipes": 0,
-      "avgKill": null
+      "pulls": 16,
+      "kills": 2,
+      "wipes": 14,
+      "avgKill": 254
      },
      "guild": {
       "pulls": 0,
@@ -1688,7 +1688,31 @@
       "best": null
      },
      "top": null,
-     "deadly": null,
+     "deadly": {
+      "at": 1797355991006,
+      "wipes": 10,
+      "cut": 2,
+      "spells": [
+       {
+        "name": "Arcane Orb",
+        "icon": "spell_mage_arcaneorb.jpg",
+        "school": "arcane",
+        "deaths": 16
+       },
+       {
+        "name": "Inexorable Advance",
+        "icon": "ability_mage_massinvisibility.jpg",
+        "school": "arcane",
+        "deaths": 2
+       },
+       {
+        "name": "Overflowing Mana",
+        "icon": "ability_mage_netherwindpresence.jpg",
+        "school": "arcane",
+        "deaths": 2
+       }
+      ]
+     },
      "trash": null,
      "logtl": null
     },
@@ -1700,10 +1724,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 668,
-      "kills": 169,
-      "wipes": 499,
-      "avgKill": 254
+      "pulls": 673,
+      "kills": 166,
+      "wipes": 507,
+      "avgKill": 255
      },
      "guild": {
       "pulls": 11,
@@ -2071,10 +2095,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 346,
-      "kills": 219,
-      "wipes": 127,
-      "avgKill": 195
+      "pulls": 343,
+      "kills": 217,
+      "wipes": 126,
+      "avgKill": 194
      },
      "guild": {
       "pulls": 14,
@@ -2796,10 +2820,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 277,
-      "kills": 154,
-      "wipes": 123,
-      "avgKill": 210
+      "pulls": 265,
+      "kills": 141,
+      "wipes": 124,
+      "avgKill": 214
      },
      "guild": {
       "pulls": 1,
@@ -3020,15 +3044,15 @@
     "3338": {
      "name": "Old Gloomlurker",
      "kills": {
-      "at": 1797328970948,
-      "count": 3041,
+      "at": 1797355929832,
+      "count": 3082,
       "capped": false
      },
      "week": {
-      "pulls": 393,
-      "kills": 126,
-      "wipes": 267,
-      "avgKill": 251
+      "pulls": 383,
+      "kills": 120,
+      "wipes": 263,
+      "avgKill": 254
      },
      "guild": {
       "pulls": 2,
@@ -3285,15 +3309,15 @@
     "3339": {
      "name": "Time-Lost Battalion",
      "kills": {
-      "at": 1797328992272,
-      "count": 2133,
+      "at": 1797355971484,
+      "count": 2159,
       "capped": false
      },
      "week": {
-      "pulls": 587,
-      "kills": 111,
-      "wipes": 476,
-      "avgKill": 421
+      "pulls": 588,
+      "kills": 103,
+      "wipes": 485,
+      "avgKill": 423
      },
      "guild": {
       "pulls": 4,
@@ -3857,10 +3881,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 240,
-      "kills": 79,
-      "wipes": 161,
-      "avgKill": 338
+      "pulls": 231,
+      "kills": 76,
+      "wipes": 155,
+      "avgKill": 343
      },
      "guild": {
       "pulls": 0,
@@ -4286,10 +4310,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 304,
+      "pulls": 317,
       "kills": 41,
-      "wipes": 263,
-      "avgKill": 181
+      "wipes": 276,
+      "avgKill": 180
      },
      "guild": {
       "pulls": 0,
@@ -4809,10 +4833,10 @@
       "count": 765
      },
      "week": {
-      "pulls": 134,
+      "pulls": 140,
       "kills": 10,
-      "wipes": 124,
-      "avgKill": 446
+      "wipes": 130,
+      "avgKill": 451
      },
      "guild": {
       "pulls": 0,
@@ -5351,10 +5375,10 @@
       "count": 393
      },
      "week": {
-      "pulls": 116,
-      "kills": 7,
-      "wipes": 109,
-      "avgKill": 265
+      "pulls": 132,
+      "kills": 10,
+      "wipes": 122,
+      "avgKill": 260
      },
      "guild": {
       "pulls": 0,
@@ -5870,15 +5894,15 @@
     "3344": {
      "name": "Ancient of Decay",
      "kills": {
-      "at": 1797328986990,
-      "count": 3122,
+      "at": 1797355961328,
+      "count": 3148,
       "capped": true
      },
      "week": {
-      "pulls": 806,
-      "kills": 140,
-      "wipes": 666,
-      "avgKill": 247
+      "pulls": 820,
+      "kills": 130,
+      "wipes": 690,
+      "avgKill": 249
      },
      "guild": {
       "pulls": 3,
@@ -6177,15 +6201,15 @@
     "3345": {
      "name": "Gharalis the Abyssal",
      "kills": {
-      "at": 1797328978746,
-      "count": 2412,
+      "at": 1797355945217,
+      "count": 2445,
       "capped": false
      },
      "week": {
-      "pulls": 281,
-      "kills": 92,
-      "wipes": 189,
-      "avgKill": 206
+      "pulls": 262,
+      "kills": 86,
+      "wipes": 176,
+      "avgKill": 205
      },
      "guild": {
       "pulls": 2,
@@ -6403,10 +6427,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 595,
-      "kills": 46,
-      "wipes": 549,
-      "avgKill": 263
+      "pulls": 579,
+      "kills": 47,
+      "wipes": 532,
+      "avgKill": 262
      },
      "guild": {
       "pulls": 5,
@@ -6816,10 +6840,10 @@
       "count": 178
      },
      "week": {
-      "pulls": 63,
-      "kills": 2,
-      "wipes": 61,
-      "avgKill": 297
+      "pulls": 75,
+      "kills": 3,
+      "wipes": 72,
+      "avgKill": 309
      },
      "guild": {
       "pulls": 0,
@@ -7474,10 +7498,10 @@
       "count": 164
      },
      "week": {
-      "pulls": 8,
-      "kills": 2,
-      "wipes": 6,
-      "avgKill": 323
+      "pulls": 11,
+      "kills": 3,
+      "wipes": 8,
+      "avgKill": 316
      },
      "guild": {
       "pulls": 0,
@@ -7717,10 +7741,10 @@
       "count": 44
      },
      "week": {
-      "pulls": 71,
-      "kills": 4,
-      "wipes": 67,
-      "avgKill": 438
+      "pulls": 78,
+      "kills": 2,
+      "wipes": 76,
+      "avgKill": 459
      },
      "guild": {
       "pulls": 0,
@@ -8130,15 +8154,15 @@
     "251084": {
      "name": "Onyxia",
      "kills": {
-      "at": 1797328996476,
-      "count": 1838,
+      "at": 1797355979557,
+      "count": 1854,
       "capped": false
      },
      "week": {
-      "pulls": 1050,
-      "kills": 259,
-      "wipes": 791,
-      "avgKill": 748
+      "pulls": 1043,
+      "kills": 251,
+      "wipes": 792,
+      "avgKill": 753
      },
      "guild": {
       "pulls": 1,
@@ -8600,7 +8624,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 637.73
+  "left": 667.37
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
