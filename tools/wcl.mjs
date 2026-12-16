@@ -372,6 +372,89 @@ async function raidTrash(c, candidates) {
   return { at: Date.now(), from: best.code, mobs: Object.fromEntries(Object.entries(mobs).map(([k, v]) => [k, { ...v, abilities: Object.values(v.abilities) }])) };
 }
 
+const CUES = { 251084: ["Fireball", "Bellowing Roar"], 3349: ["Spider Form", "Dread Raven Form", "Thunder Lizard Form"] };
+const CUE_FIRST = { 251084: "Phase 1", 3349: "Opening" };
+const CUE_NAMES = { 251084: ["Phase 2 (she flies)", "Phase 3 (she lands)"], 3349: ["Spider Form", "Dread Raven Form", "Thunder Lizard Form"] };
+
+async function killCasts(code, fight) {
+  const r = (await gql(`query($c:String,$f:[Int]){reportData{report(code:$c){
+    fights(fightIDs:$f){id startTime endTime}
+    masterData{abilities{gameID name icon type} actors(type:"NPC"){id name}}}}}`, { c: code, f: [fight] })).reportData.report;
+  const f = r.fights?.[0];
+  if (!f) return null;
+  const events = [];
+  let start = f.startTime;
+  for (let i = 0; i < 6 && start != null && canSpend(80); i++) {
+    const e = (await gql("query($c:String,$f:[Int],$s:Float,$e:Float){reportData{report(code:$c){events(dataType:Casts,hostilityType:Enemies,fightIDs:$f,startTime:$s,endTime:$e,limit:5000){data nextPageTimestamp}}}}",
+      { c: code, f: [fight], s: start, e: f.endTime })).reportData.report.events;
+    events.push(...(parse(e.data) ?? []));
+    start = e.nextPageTimestamp ?? null;
+  }
+  const ab = Object.fromEntries((r.masterData.abilities ?? []).map((a) => [a.gameID, a]));
+  const actors = Object.fromEntries((r.masterData.actors ?? []).map((a) => [a.id, a.name]));
+  const rows = {};
+  for (const ev of events) {
+    if (ev.type !== "cast") continue;
+    const a = ab[ev.abilityGameID];
+    if (!a || /^(melee|attack|auto shot|shoot)$/i.test(a.name) || /^\[DNT\]/i.test(a.name)) continue;
+    const row = (rows[a.name] ??= { name: a.name, id: a.gameID, icon: a.icon, school: SCHOOLS[a.type] ?? "chaos", src: actors[ev.sourceID] ?? null, raw: [] });
+    row.raw.push((ev.timestamp - f.startTime) / 1000);
+  }
+  for (const row of Object.values(rows)) {
+    const t = [];
+    let last = -99;
+    for (const x of row.raw.sort((a, b) => a - b)) { if (x - last > 1.5) t.push(x); last = x; }
+    row.times = t;
+    delete row.raw;
+  }
+  return { len: (f.endTime - f.startTime) / 1000, rows };
+}
+
+function splitPhases(enc, k) {
+  const cues = CUES[enc];
+  const bounds = [0];
+  const names = [CUE_FIRST[enc] ?? "Full fight"];
+  if (cues) cues.forEach((c, i) => { const t = k.rows[c]?.times?.[0]; if (t != null && t > bounds[bounds.length - 1] + 2) { bounds.push(t); names.push(CUE_NAMES[enc][i]); } });
+  bounds.push(k.len);
+  return names.map((name, i) => ({ name, start: bounds[i], len: bounds[i + 1] - bounds[i],
+    rows: Object.values(k.rows).map((r) => ({ ...r, times: r.times.filter((t) => t >= bounds[i] && t < bounds[i + 1]).map((t) => t - bounds[i]) })).filter((r) => r.times.length) }));
+}
+
+const median = (a) => { const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+
+async function typicalTimeline(enc, refs) {
+  const kills = [];
+  for (const [code, fight] of refs.slice(0, 5)) {
+    if (!canSpend(150)) break;
+    try { const k = await killCasts(code, fight); if (k && Object.keys(k.rows).length) kills.push(k); } catch (e) { if (!quiet(e)) note(`typical ${enc}`, e); }
+  }
+  if (!kills.length) return null;
+  const n = kills.length, need = Math.ceil(n / 2);
+  const split = kills.map((k) => splitPhases(enc, k));
+  const phaseNames = [...new Set(split.flat().map((p) => p.name))];
+  const phases = [];
+  for (const name of phaseNames) {
+    const segs = split.map((s) => s.find((p) => p.name === name)).filter(Boolean);
+    if (segs.length < need) continue;
+    const byName = {};
+    for (const seg of segs) for (const r of seg.rows) (byName[r.name] ??= { meta: r, lists: [] }).lists.push(r.times);
+    const rows = [];
+    for (const { meta, lists } of Object.values(byName)) {
+      if (lists.length < need) continue;
+      const times = [];
+      for (let i = 0; i < 200; i++) {
+        const vals = lists.map((l) => l[i]).filter((v) => v != null);
+        if (vals.length < need) break;
+        times.push(Math.round(median(vals) * 10) / 10);
+      }
+      if (times.length) rows.push({ name: meta.name, id: meta.id, icon: meta.icon, school: meta.school, src: meta.src, times, seen: lists.length });
+    }
+    rows.sort((a, b) => a.times[0] - b.times[0]);
+    phases.push({ name, start: Math.round(median(segs.map((x) => x.start))), len: Math.round(median(segs.map((x) => x.len))), rows: rows.slice(0, 16) });
+  }
+  return { at: Date.now(), kills: n, len: Math.round(median(kills.map((k) => k.len))), phases };
+}
+
 async function logTimeline(enc, refs, dmgRows, extra = []) {
   for (const [code, fight] of refs.slice(0, 3)) {
     if (!canSpend(150)) return null;
@@ -518,13 +601,18 @@ async function main() {
 
   const wipeRefs = (zid, enc) => Object.entries(state.sample[zid] ?? {}).flatMap(([code, v]) => v.f.filter((f) => f[0] === enc && !f[1]).map((f) => [code, f[2], f[3]])).sort((a, b) => b[2] - a[2]);
 
-  for (const c of encs.filter((c) => stale(state.top, c.enc, DAY)).sort(oldest(state.top))) {
+  for (const c of encs.filter((c) => stale(state.top, c.enc, state.top[c.enc]?.fights ? DAY : 3 * 3600e3)).sort(oldest(state.top))) {
     if (!canSpend(budget.limit * 0.3)) break;
     const prev = state.top[c.enc];
     try {
       if (prev?.from?.length && prev.comp) { const r = await retable(prev); if (r) state.top[c.enc] = r; }
       else state.top[c.enc] = (await topKills(c.enc)) ?? { at: now, fights: 0 };
     } catch (e) { note(`top ${c.enc}`, e); if (String(e.message).includes("database points")) break; }
+  }
+  state.typ ??= {};
+  for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.typ, c.enc, 3 * DAY)).sort(oldest(state.typ))) {
+    if (!canSpend(budget.limit * 0.3)) break;
+    try { const t = await typicalTimeline(c.enc, state.top[c.enc].from); state.typ[c.enc] = t ?? { at: now }; } catch (e) { note(`typical ${c.enc}`, e); }
   }
   state.logtl ??= {};
   for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.logtl, c.enc, 3 * DAY)).sort(oldest(state.logtl))) {
@@ -578,6 +666,7 @@ async function main() {
           deadly: state.deadly[e.id]?.spells?.length ? state.deadly[e.id] : null,
           trash: state.trash[e.id]?.packs ? state.trash[e.id] : null,
           logtl: state.logtl[e.id]?.rows ? state.logtl[e.id] : null,
+          typ: state.typ[e.id]?.phases ? state.typ[e.id] : null,
         }];
       })),
     };
