@@ -1,5 +1,5 @@
 {
- "updated": 1797380530,
+ "updated": 1797380771,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -649,9 +649,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 364,
-      "kills": 131,
-      "wipes": 233,
+      "pulls": 354,
+      "kills": 130,
+      "wipes": 224,
       "avgKill": 201
      },
      "guild": {
@@ -1075,10 +1075,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 431,
-      "kills": 145,
-      "wipes": 286,
-      "avgKill": 243
+      "pulls": 420,
+      "kills": 137,
+      "wipes": 283,
+      "avgKill": 245
      },
      "guild": {
       "pulls": 5,
@@ -2044,10 +2044,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 531,
-      "kills": 150,
-      "wipes": 381,
-      "avgKill": 254
+      "pulls": 546,
+      "kills": 145,
+      "wipes": 401,
+      "avgKill": 255
      },
      "guild": {
       "pulls": 5,
@@ -2981,10 +2981,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 534,
-      "kills": 138,
-      "wipes": 396,
-      "avgKill": 244
+      "pulls": 517,
+      "kills": 128,
+      "wipes": 389,
+      "avgKill": 245
      },
      "guild": {
       "pulls": 11,
@@ -3442,9 +3442,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 310,
-      "kills": 217,
-      "wipes": 93,
+      "pulls": 317,
+      "kills": 220,
+      "wipes": 97,
       "avgKill": 185
      },
      "guild": {
@@ -3971,17 +3971,6 @@
           "seen": 5
          },
          {
-          "name": "Curative Spores",
-          "id": 1295371,
-          "icon": "creature_sporemushroom.jpg",
-          "school": "physical",
-          "src": "Fungal Abomination",
-          "times": [
-           25.5
-          ],
-          "seen": 3
-         },
-         {
           "name": "Frigid Squall",
           "id": 1302882,
           "icon": "spell_shadow_soulleech_2.jpg",
@@ -4285,10 +4274,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 298,
-      "kills": 172,
-      "wipes": 126,
-      "avgKill": 201
+      "pulls": 305,
+      "kills": 184,
+      "wipes": 121,
+      "avgKill": 199
      },
      "guild": {
       "pulls": 1,
@@ -4615,10 +4604,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 361,
-      "kills": 118,
-      "wipes": 243,
-      "avgKill": 251
+      "pulls": 345,
+      "kills": 115,
+      "wipes": 230,
+      "avgKill": 250
      },
      "guild": {
       "pulls": 2,
@@ -4925,18 +4914,6 @@
           "seen": 5
          },
          {
-          "name": "Renewing Fog",
-          "id": 1289927,
-          "icon": "ability_monk_renewingmists.jpg",
-          "school": "physical",
-          "src": "Old Gloomlurker",
-          "times": [
-           34.5,
-           78.2
-          ],
-          "seen": 3
-         },
-         {
           "name": "Mournful Blow",
           "id": 1306438,
           "icon": "ability_kick.jpg",
@@ -4962,10 +4939,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 538,
-      "kills": 77,
-      "wipes": 461,
-      "avgKill": 420
+      "pulls": 526,
+      "kills": 76,
+      "wipes": 450,
+      "avgKill": 416
      },
      "guild": {
       "pulls": 4,
@@ -5736,10 +5713,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 194,
-      "kills": 60,
-      "wipes": 134,
-      "avgKill": 348
+      "pulls": 191,
+      "kills": 62,
+      "wipes": 129,
+      "avgKill": 340
      },
      "guild": {
       "pulls": 0,
@@ -6335,10 +6312,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 168,
+      "pulls": 164,
       "kills": 25,
-      "wipes": 143,
-      "avgKill": 176
+      "wipes": 139,
+      "avgKill": 175
      },
      "guild": {
       "pulls": 0,
@@ -6989,10 +6966,10 @@
       "count": 802
      },
      "week": {
-      "pulls": 83,
-      "kills": 18,
-      "wipes": 65,
-      "avgKill": 428
+      "pulls": 88,
+      "kills": 19,
+      "wipes": 69,
+      "avgKill": 423
      },
      "guild": {
       "pulls": 0,
@@ -7606,18 +7583,6 @@
           "seen": 5
          },
          {
-          "name": "Berserk",
-          "id": 1331089,
-          "icon": "spell_shadow_shadowworddominate.jpg",
-          "school": "physical",
-          "src": "Druid of the Claw",
-          "times": [
-           70.6,
-           136.1
-          ],
-          "seen": 3
-         },
-         {
           "name": "Moonfire",
           "id": 1331079,
           "icon": "spell_nature_starfall.jpg",
@@ -7688,9 +7653,9 @@
       "count": 411
      },
      "week": {
-      "pulls": 179,
+      "pulls": 187,
       "kills": 16,
-      "wipes": 163,
+      "wipes": 171,
       "avgKill": 245
      },
      "guild": {
@@ -8377,10 +8342,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 719,
-      "kills": 125,
-      "wipes": 594,
-      "avgKill": 255
+      "pulls": 658,
+      "kills": 118,
+      "wipes": 540,
+      "avgKill": 251
      },
      "guild": {
       "pulls": 3,
@@ -8775,9 +8740,9 @@
       "capped": false
      },
      "week": {
-      "pulls": 254,
+      "pulls": 248,
       "kills": 92,
-      "wipes": 162,
+      "wipes": 156,
       "avgKill": 208
      },
      "guild": {
@@ -9075,10 +9040,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 503,
-      "kills": 36,
-      "wipes": 467,
-      "avgKill": 267
+      "pulls": 492,
+      "kills": 41,
+      "wipes": 451,
+      "avgKill": 262
      },
      "guild": {
       "pulls": 5,
@@ -10967,9 +10932,9 @@
       "count": 47
      },
      "week": {
-      "pulls": 104,
+      "pulls": 81,
       "kills": 1,
-      "wipes": 103,
+      "wipes": 80,
       "avgKill": 458
      },
      "guild": {
@@ -11377,42 +11342,6 @@
            40.3
           ],
           "seen": 5
-         },
-         {
-          "name": "Thunder Lizard Form",
-          "id": 1268826,
-          "icon": "inv_minespider2_wetlands.jpg",
-          "school": "physical",
-          "src": "Valdrus Blackthorne",
-          "times": [
-           44.9
-          ],
-          "seen": 3
-         },
-         {
-          "name": "Chain Lightning",
-          "id": 1269904,
-          "icon": "spell_nature_chainlightning.jpg",
-          "school": "nature",
-          "src": "Valdrus Blackthorne",
-          "times": [
-           52,
-           62.9,
-           70.2
-          ],
-          "seen": 3
-         },
-         {
-          "name": "Savage Slam",
-          "id": 1269868,
-          "icon": "ability_warrior_charge.jpg",
-          "school": "physical",
-          "src": "Valdrus Blackthorne",
-          "times": [
-           58,
-           67.6
-          ],
-          "seen": 3
          }
         ]
        },
@@ -11553,10 +11482,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 974,
-      "kills": 246,
-      "wipes": 728,
-      "avgKill": 749
+      "pulls": 967,
+      "kills": 245,
+      "wipes": 722,
+      "avgKill": 752
      },
      "guild": {
       "pulls": 1,
@@ -12304,7 +12233,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 532
+  "left": 425
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
