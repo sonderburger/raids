@@ -611,7 +611,7 @@ async function main() {
   }
   state.typ ??= {};
   for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.typ, c.enc, 3 * DAY)).sort(oldest(state.typ))) {
-    if (!canSpend(budget.limit * 0.3)) break;
+    if (!canSpend(200)) break;
     try { const t = await typicalTimeline(c.enc, state.top[c.enc].from); state.typ[c.enc] = t ?? { at: now }; } catch (e) { note(`typical ${c.enc}`, e); }
   }
   state.logtl ??= {};
@@ -666,7 +666,7 @@ async function main() {
           deadly: state.deadly[e.id]?.spells?.length ? state.deadly[e.id] : null,
           trash: state.trash[e.id]?.packs ? state.trash[e.id] : null,
           logtl: state.logtl[e.id]?.rows ? state.logtl[e.id] : null,
-          typ: state.typ[e.id]?.phases ? state.typ[e.id] : null,
+          typ: state.typ[e.id]?.phases ? { ...state.typ[e.id], phases: state.typ[e.id].phases.map((p) => ({ ...p, rows: p.rows.filter((r) => !state.raidTrash[key]?.mobs?.[r.src]) })) } : null,
         }];
       })),
     };
