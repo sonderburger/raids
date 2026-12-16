@@ -1,5 +1,5 @@
 {
- "updated": 1797399900,
+ "updated": 1797404180,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -649,10 +649,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 294,
-      "kills": 134,
-      "wipes": 160,
-      "avgKill": 193
+      "pulls": 286,
+      "kills": 144,
+      "wipes": 142,
+      "avgKill": 191
      },
      "guild": {
       "pulls": 6,
@@ -1075,10 +1075,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 419,
-      "kills": 165,
-      "wipes": 254,
-      "avgKill": 240
+      "pulls": 459,
+      "kills": 178,
+      "wipes": 281,
+      "avgKill": 237
      },
      "guild": {
       "pulls": 5,
@@ -1457,9 +1457,9 @@
       "count": 12
      },
      "week": {
-      "pulls": 63,
+      "pulls": 93,
       "kills": 6,
-      "wipes": 57,
+      "wipes": 87,
       "avgKill": 263
      },
      "guild": {
@@ -2044,10 +2044,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 532,
-      "kills": 171,
-      "wipes": 361,
-      "avgKill": 245
+      "pulls": 574,
+      "kills": 186,
+      "wipes": 388,
+      "avgKill": 244
      },
      "guild": {
       "pulls": 5,
@@ -2500,10 +2500,10 @@
       "count": 16
      },
      "week": {
-      "pulls": 48,
-      "kills": 10,
-      "wipes": 38,
-      "avgKill": 239
+      "pulls": 115,
+      "kills": 15,
+      "wipes": 100,
+      "avgKill": 253
      },
      "guild": {
       "pulls": 0,
@@ -2986,10 +2986,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 439,
-      "kills": 143,
-      "wipes": 296,
-      "avgKill": 236
+      "pulls": 450,
+      "kills": 157,
+      "wipes": 293,
+      "avgKill": 235
      },
      "guild": {
       "pulls": 11,
@@ -3433,7 +3433,113 @@
       "wipes": 0,
       "best": null
      },
-     "top": null,
+     "top": {
+      "fights": 1,
+      "comp": {
+       "tanks": 2,
+       "healers": 2,
+       "dps": 6,
+       "melee": 4,
+       "ranged": 2
+      },
+      "fastest": 302,
+      "dmg": [
+       {
+        "name": "Deepening Shadows",
+        "school": "shadow",
+        "icon": "spell_shadow_auraofdarkness.jpg",
+        "id": 1293002,
+        "pct": 35.8,
+        "avg": 311,
+        "max": 353,
+        "lo": 275,
+        "hi": 353
+       },
+       {
+        "name": "Fan of Knives",
+        "school": "physical",
+        "icon": "ability_rogue_fanofknives.jpg",
+        "id": 1292396,
+        "pct": 15,
+        "avg": 1723,
+        "max": 2495,
+        "lo": 1117,
+        "hi": 2495
+       },
+       {
+        "name": "Melee (Sonya Darkhallow)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 13.6,
+        "avg": 1530,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Shadow Strike",
+        "school": "shadow",
+        "icon": "ability_rogue_shadowstrike.jpg",
+        "id": 1292387,
+        "pct": 13.2,
+        "avg": 1178,
+        "max": 2083,
+        "lo": 428,
+        "hi": 2083
+       },
+       {
+        "name": "Shadow Sphere",
+        "school": "shadow",
+        "icon": "inv_nullstone_shadow.jpg",
+        "id": 1292604,
+        "pct": 12,
+        "avg": 525,
+        "max": 805,
+        "lo": 473,
+        "hi": 640
+       },
+       {
+        "name": "Melee (Avatar of Vengeance)",
+        "school": "shadow",
+        "icon": "inv_axe_02.jpg",
+        "id": -32,
+        "pct": 5.1,
+        "avg": 1705,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Mark of the Raven",
+        "school": "arcane",
+        "icon": "inv_pet_wardenowl.jpg",
+        "id": 1310753,
+        "pct": 4.6,
+        "avg": 1652,
+        "max": 1789,
+        "lo": 1478,
+        "hi": 1789
+       },
+       {
+        "name": "Forceful Kick",
+        "school": "physical",
+        "icon": "ability_monk_roundhousekick.jpg",
+        "id": 1292753,
+        "pct": 0.8,
+        "avg": 438,
+        "max": 506,
+        "lo": 190,
+        "hi": 506
+       }
+      ],
+      "schools": {
+       "shadow": 66.1,
+       "physical": 29.4,
+       "arcane": 4.6
+      },
+      "tables": 1
+     },
      "deadly": {
       "at": 1797399917797,
       "wipes": 3,
@@ -3465,9 +3571,598 @@
        }
       ]
      },
-     "trash": null,
-     "logtl": null,
-     "typ": null
+     "trash": {
+      "at": 1797404237578,
+      "packs": 4,
+      "mobs": [
+       {
+        "name": "Vor'danaar Sentinel",
+        "count": 4
+       },
+       {
+        "name": "Vor'danaar Huntress",
+        "count": 4
+       },
+       {
+        "name": "Vor'danaar Sentry",
+        "count": 2
+       },
+       {
+        "name": "Vor'danaar Jailer",
+        "count": 2
+       },
+       {
+        "name": "Vor'danaar Wildkin",
+        "count": 1
+       },
+       {
+        "name": "Vor'danaar Priestess",
+        "count": 1
+       }
+      ],
+      "dmg": [
+       {
+        "name": "Glaive",
+        "school": "physical",
+        "icon": "ability_upgrademoonglaive.jpg",
+        "id": 1300342,
+        "pct": 29.7,
+        "avg": 506,
+        "max": 1291,
+        "lo": 298,
+        "hi": 1291
+       },
+       {
+        "name": "Poisoned Knife",
+        "school": "nature",
+        "icon": "ability_rogue_poisonedknife.jpg",
+        "id": 1300347,
+        "pct": 13.4,
+        "avg": 881,
+        "max": 1437,
+        "lo": 361,
+        "hi": 1437
+       },
+       {
+        "name": "Melee (Vor'danaar Huntress)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 12,
+        "avg": 612,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Shoot",
+        "school": "physical",
+        "icon": "ability_marksmanship.jpg",
+        "id": 1300398,
+        "pct": 10.6,
+        "avg": 630,
+        "max": 1048,
+        "lo": 471,
+        "hi": 1048
+       },
+       {
+        "name": "Melee (Vor'danaar Jailer)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 10.4,
+        "avg": 617,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Melee (Vor'danaar Sentinel)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 10.4,
+        "avg": 616,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Mortal Strike",
+        "school": "physical",
+        "icon": "ability_warrior_savageblow.jpg",
+        "id": 1308857,
+        "pct": 4.1,
+        "avg": 2496,
+        "max": 2911,
+        "lo": 1957,
+        "hi": 2911
+       },
+       {
+        "name": "Melee (Vor'danaar Wildkin)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 3.9,
+        "avg": 605,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Rend",
+        "school": "physical",
+        "icon": "ability_gouge.jpg",
+        "id": 1300383,
+        "pct": 3.1,
+        "avg": 1898,
+        "max": 2079,
+        "lo": 1808,
+        "hi": 2079
+       },
+       {
+        "name": "Melee (Vor'danaar Priestess)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 2.3,
+        "avg": 610,
+        "max": null,
+        "lo": null,
+        "hi": null
+       }
+      ]
+     },
+     "logtl": {
+      "at": 1797404237026,
+      "from": [
+       "hLmZn2V4GWR6c9Qw",
+       50
+      ],
+      "len": 302,
+      "phases": [],
+      "rows": [
+       {
+        "name": "Forceful Kick",
+        "id": 1292753,
+        "icon": "ability_monk_roundhousekick.jpg",
+        "school": "physical",
+        "src": "Sonya Darkhallow",
+        "times": [
+         16,
+         33,
+         82,
+         102,
+         149,
+         169,
+         213,
+         234,
+         254,
+         275
+        ]
+       },
+       {
+        "name": "Shadow Strike",
+        "id": 1292387,
+        "icon": "ability_rogue_shadowstrike.jpg",
+        "school": "shadow",
+        "src": "Sonya Darkhallow",
+        "times": [
+         17,
+         34,
+         83,
+         104,
+         150,
+         170,
+         214,
+         235,
+         255,
+         276
+        ]
+       },
+       {
+        "name": "Blink",
+        "id": 1292467,
+        "icon": "spell_arcane_blink.jpg",
+        "school": "nature",
+        "src": "Sonya Darkhallow",
+        "times": [
+         20,
+         87,
+         154,
+         218,
+         249,
+         279
+        ]
+       },
+       {
+        "name": "Fan of Knives",
+        "id": 1292396,
+        "icon": "ability_rogue_fanofknives.jpg",
+        "school": "physical",
+        "src": "Sonya Darkhallow",
+        "times": [
+         21,
+         88,
+         155,
+         219,
+         250,
+         280
+        ]
+       },
+       {
+        "name": "Enveloping Shadows",
+        "id": 1292989,
+        "icon": "spell_shadow_auraofdarkness.jpg",
+        "school": "shadow",
+        "src": "Sonya Darkhallow",
+        "times": [
+         44,
+         111,
+         174
+        ]
+       },
+       {
+        "name": "Deepening Shadows",
+        "id": 1293002,
+        "icon": "spell_shadow_auraofdarkness.jpg",
+        "school": "shadow",
+        "src": null,
+        "times": [
+         46,
+         113,
+         176
+        ],
+        "hitTimed": true,
+        "other": false
+       },
+       {
+        "name": "Shadow Barrage",
+        "id": 1305053,
+        "icon": "spell_holy_circleofrenewal_shadow.jpg",
+        "school": "shadow",
+        "src": "Sonya Darkhallow",
+        "times": [
+         51,
+         57,
+         63,
+         118,
+         124,
+         130,
+         181,
+         187,
+         193
+        ]
+       },
+       {
+        "name": "Mark of the Raven",
+        "id": 1308915,
+        "icon": "trade_engineering.jpg",
+        "school": "physical",
+        "src": "Guardian Effigy",
+        "times": [
+         78,
+         81,
+         106,
+         109,
+         110,
+         111,
+         145,
+         148,
+         172,
+         175,
+         209,
+         212,
+         214,
+         237,
+         240,
+         242,
+         248,
+         272,
+         275,
+         281,
+         282,
+         298,
+         301
+        ]
+       },
+       {
+        "name": "[DNT] Line of Sight tracker",
+        "id": 1335551,
+        "icon": "trade_engineering.jpg",
+        "school": "physical",
+        "src": "Guardian Effigy",
+        "times": [
+         78,
+         106,
+         145,
+         172,
+         209,
+         237,
+         272,
+         298
+        ]
+       },
+       {
+        "name": "Shadow Pool",
+        "id": 1305343,
+        "icon": "ability_rogue_envelopingshadows.jpg",
+        "school": "shadow",
+        "src": "Sonya Darkhallow",
+        "times": [
+         92
+        ]
+       },
+       {
+        "name": "Avatar of Vengeance",
+        "id": 1295565,
+        "icon": "trade_engineering.jpg",
+        "school": "physical",
+        "src": "Sonya Darkhallow",
+        "times": [
+         203
+        ]
+       },
+       {
+        "name": "Shadow Sphere",
+        "id": 1292604,
+        "icon": "inv_nullstone_shadow.jpg",
+        "school": "shadow",
+        "src": "Spirit of Vengeance",
+        "times": [
+         210,
+         213,
+         215,
+         217,
+         218,
+         220,
+         222,
+         224,
+         225,
+         226,
+         227,
+         228,
+         229,
+         230,
+         232,
+         233,
+         234,
+         235,
+         237,
+         239,
+         241,
+         244,
+         245,
+         246,
+         247,
+         249,
+         250,
+         251,
+         252,
+         254,
+         255,
+         256,
+         257,
+         258,
+         259,
+         260
+        ]
+       },
+       {
+        "name": "Assimilate",
+        "id": 1292828,
+        "icon": "spell_shadow_burningspirit.jpg",
+        "school": "shadow",
+        "src": "Avatar of Vengeance",
+        "times": [
+         261
+        ]
+       }
+      ]
+     },
+     "typ": {
+      "at": 1797404236512,
+      "kills": 1,
+      "len": 302,
+      "phases": [
+       {
+        "name": "Full fight",
+        "start": 0,
+        "len": 302,
+        "rows": [
+         {
+          "name": "Forceful Kick",
+          "id": 1292753,
+          "icon": "ability_monk_roundhousekick.jpg",
+          "school": "physical",
+          "src": "Sonya Darkhallow",
+          "times": [
+           16.4,
+           33,
+           81.6,
+           102.3,
+           148.5,
+           169.1,
+           213.2,
+           233.8,
+           254.4,
+           275.1
+          ],
+          "seen": 1
+         },
+         {
+          "name": "Shadow Strike",
+          "id": 1292387,
+          "icon": "ability_rogue_shadowstrike.jpg",
+          "school": "shadow",
+          "src": "Sonya Darkhallow",
+          "times": [
+           17.2,
+           34.2,
+           82.8,
+           103.5,
+           149.7,
+           170.3,
+           214.4,
+           235,
+           255.2,
+           276.3
+          ],
+          "seen": 1
+         },
+         {
+          "name": "Blink",
+          "id": 1292467,
+          "icon": "spell_arcane_blink.jpg",
+          "school": "nature",
+          "src": "Sonya Darkhallow",
+          "times": [
+           20.3,
+           87.2,
+           154,
+           217.5,
+           248.7,
+           279
+          ],
+          "seen": 1
+         },
+         {
+          "name": "Fan of Knives",
+          "id": 1292396,
+          "icon": "ability_rogue_fanofknives.jpg",
+          "school": "physical",
+          "src": "Sonya Darkhallow",
+          "times": [
+           21.3,
+           88.2,
+           155,
+           218.5,
+           249.7,
+           280.1
+          ],
+          "seen": 1
+         },
+         {
+          "name": "Enveloping Shadows",
+          "id": 1292989,
+          "icon": "spell_shadow_auraofdarkness.jpg",
+          "school": "shadow",
+          "src": "Sonya Darkhallow",
+          "times": [
+           44,
+           110.9,
+           174.4
+          ],
+          "seen": 1
+         },
+         {
+          "name": "Shadow Barrage",
+          "id": 1305053,
+          "icon": "spell_holy_circleofrenewal_shadow.jpg",
+          "school": "shadow",
+          "src": "Sonya Darkhallow",
+          "times": [
+           51.3,
+           57.4,
+           63.4,
+           118.2,
+           124.2,
+           130.3,
+           180.7,
+           187.3,
+           193.4
+          ],
+          "seen": 1
+         },
+         {
+          "name": "Mark of the Raven",
+          "id": 1308908,
+          "icon": "ability_fixated_state_red.jpg",
+          "school": "physical",
+          "src": "Environment",
+          "times": [
+           78.2,
+           81.2,
+           106.1,
+           109.1,
+           144.6,
+           147.6,
+           172.4,
+           175.4,
+           209.1,
+           212.1,
+           213.7,
+           236.9,
+           239.8,
+           241.7,
+           248.2,
+           272.3,
+           275.3,
+           280.5,
+           282.1,
+           297.6,
+           300.6
+          ],
+          "seen": 1
+         },
+         {
+          "name": "Shadow Pool",
+          "id": 1305343,
+          "icon": "ability_rogue_envelopingshadows.jpg",
+          "school": "shadow",
+          "src": "Sonya Darkhallow",
+          "times": [
+           91.8
+          ],
+          "seen": 1
+         },
+         {
+          "name": "Avatar of Vengeance",
+          "id": 1295565,
+          "icon": "trade_engineering.jpg",
+          "school": "physical",
+          "src": "Sonya Darkhallow",
+          "times": [
+           202.6
+          ],
+          "seen": 1
+         },
+         {
+          "name": "Shadow Sphere",
+          "id": 1292604,
+          "icon": "inv_nullstone_shadow.jpg",
+          "school": "shadow",
+          "src": "Spirit of Vengeance",
+          "times": [
+           210.3,
+           212.7,
+           215.1,
+           216.8,
+           219.6,
+           221.6,
+           224.4,
+           233.3,
+           239,
+           241.4,
+           243.8
+          ],
+          "seen": 1
+         },
+         {
+          "name": "Assimilate",
+          "id": 1292828,
+          "icon": "spell_shadow_burningspirit.jpg",
+          "school": "shadow",
+          "src": "Avatar of Vengeance",
+          "times": [
+           260.7
+          ],
+          "seen": 1
+         }
+        ]
+       }
+      ]
+     }
     },
     "3491": {
      "name": "Chillhowl",
@@ -3477,9 +4172,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 332,
-      "kills": 276,
-      "wipes": 56,
+      "pulls": 346,
+      "kills": 289,
+      "wipes": 57,
       "avgKill": 183
      },
      "guild": {
@@ -4309,10 +5004,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 374,
-      "kills": 275,
-      "wipes": 99,
-      "avgKill": 186
+      "pulls": 380,
+      "kills": 296,
+      "wipes": 84,
+      "avgKill": 184
      },
      "guild": {
       "pulls": 1,
@@ -4634,15 +5329,15 @@
     "3338": {
      "name": "Old Gloomlurker",
      "kills": {
-      "at": 1797380301400,
-      "count": 3227,
-      "capped": false
+      "at": 1797404189138,
+      "count": 3434,
+      "capped": true
      },
      "week": {
-      "pulls": 351,
-      "kills": 183,
-      "wipes": 168,
-      "avgKill": 221
+      "pulls": 376,
+      "kills": 206,
+      "wipes": 170,
+      "avgKill": 218
      },
      "guild": {
       "pulls": 2,
@@ -4969,15 +5664,15 @@
     "3339": {
      "name": "Time-Lost Battalion",
      "kills": {
-      "at": 1797380324555,
-      "count": 2298,
+      "at": 1797404212268,
+      "count": 2540,
       "capped": false
      },
      "week": {
-      "pulls": 480,
-      "kills": 113,
-      "wipes": 367,
-      "avgKill": 388
+      "pulls": 510,
+      "kills": 130,
+      "wipes": 380,
+      "avgKill": 386
      },
      "guild": {
       "pulls": 4,
@@ -5748,10 +6443,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 166,
-      "kills": 81,
-      "wipes": 85,
-      "avgKill": 305
+      "pulls": 177,
+      "kills": 97,
+      "wipes": 80,
+      "avgKill": 303
      },
      "guild": {
       "pulls": 0,
@@ -6347,10 +7042,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 162,
-      "kills": 50,
-      "wipes": 112,
-      "avgKill": 160
+      "pulls": 175,
+      "kills": 59,
+      "wipes": 116,
+      "avgKill": 155
      },
      "guild": {
       "pulls": 0,
@@ -7001,10 +7696,10 @@
       "count": 875
      },
      "week": {
-      "pulls": 115,
-      "kills": 32,
-      "wipes": 83,
-      "avgKill": 405
+      "pulls": 127,
+      "kills": 36,
+      "wipes": 91,
+      "avgKill": 393
      },
      "guild": {
       "pulls": 0,
@@ -7688,10 +8383,10 @@
       "count": 457
      },
      "week": {
-      "pulls": 115,
-      "kills": 16,
-      "wipes": 99,
-      "avgKill": 240
+      "pulls": 114,
+      "kills": 19,
+      "wipes": 95,
+      "avgKill": 237
      },
      "guild": {
       "pulls": 0,
@@ -8372,15 +9067,15 @@
     "3344": {
      "name": "Ancient of Decay",
      "kills": {
-      "at": 1797380318362,
-      "count": 3222,
+      "at": 1797404204795,
+      "count": 3466,
       "capped": true
      },
      "week": {
-      "pulls": 578,
-      "kills": 179,
-      "wipes": 399,
-      "avgKill": 236
+      "pulls": 596,
+      "kills": 201,
+      "wipes": 395,
+      "avgKill": 234
      },
      "guild": {
       "pulls": 3,
@@ -8770,15 +9465,15 @@
     "3345": {
      "name": "Gharalis the Abyssal",
      "kills": {
-      "at": 1797380310164,
-      "count": 2594,
+      "at": 1797404197356,
+      "count": 2841,
       "capped": false
      },
      "week": {
-      "pulls": 271,
-      "kills": 154,
-      "wipes": 117,
-      "avgKill": 192
+      "pulls": 298,
+      "kills": 168,
+      "wipes": 130,
+      "avgKill": 190
      },
      "guild": {
       "pulls": 2,
@@ -9075,10 +9770,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 505,
-      "kills": 80,
-      "wipes": 425,
-      "avgKill": 250
+      "pulls": 550,
+      "kills": 95,
+      "wipes": 455,
+      "avgKill": 249
      },
      "guild": {
       "pulls": 5,
@@ -9594,10 +10289,10 @@
       "count": 208
      },
      "week": {
-      "pulls": 162,
-      "kills": 5,
-      "wipes": 157,
-      "avgKill": 298
+      "pulls": 161,
+      "kills": 6,
+      "wipes": 155,
+      "avgKill": 308
      },
      "guild": {
       "pulls": 0,
@@ -10616,9 +11311,9 @@
      },
      "week": {
       "pulls": 7,
-      "kills": 3,
-      "wipes": 4,
-      "avgKill": 280
+      "kills": 4,
+      "wipes": 3,
+      "avgKill": 294
      },
      "guild": {
       "pulls": 0,
@@ -10967,9 +11662,9 @@
       "count": 52
      },
      "week": {
-      "pulls": 37,
+      "pulls": 35,
       "kills": 0,
-      "wipes": 37,
+      "wipes": 35,
       "avgKill": null
      },
      "guild": {
@@ -11512,15 +12207,15 @@
     "251084": {
      "name": "Onyxia",
      "kills": {
-      "at": 1797380331314,
-      "count": 2019,
+      "at": 1797404217071,
+      "count": 2085,
       "capped": false
      },
      "week": {
-      "pulls": 721,
-      "kills": 332,
-      "wipes": 389,
-      "avgKill": 689
+      "pulls": 723,
+      "kills": 340,
+      "wipes": 383,
+      "avgKill": 683
      },
      "guild": {
       "pulls": 1,
@@ -12268,7 +12963,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 474.96000000000004
+  "left": 646.1700000000001
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
