@@ -666,7 +666,7 @@ async function main() {
           deadly: state.deadly[e.id]?.spells?.length ? state.deadly[e.id] : null,
           trash: state.trash[e.id]?.packs ? state.trash[e.id] : null,
           logtl: state.logtl[e.id]?.rows ? state.logtl[e.id] : null,
-          typ: state.typ[e.id]?.phases ? { ...state.typ[e.id], phases: state.typ[e.id].phases.map((p) => ({ ...p, rows: p.rows.filter((r) => !state.raidTrash[key]?.mobs?.[r.src]) })) } : null,
+          typ: state.typ[e.id]?.phases ? { ...state.typ[e.id], phases: state.typ[e.id].phases.map((p) => ({ ...p, rows: p.rows.filter((r) => !state.raidTrash[key]?.mobs?.[r.src] && r.seen >= Math.ceil(state.typ[e.id].kills * 0.7)) })) } : null,
         }];
       })),
     };
