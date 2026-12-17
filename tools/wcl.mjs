@@ -73,6 +73,9 @@ function abilityRows(entries) {
   return rows.filter((r) => r.total > 0);
 }
 
+const ascii = (t) => /^[\x00-\x7F]*$/.test(t ?? "");
+const akey = (name, id) => (/^Melee/.test(name) || !id ? name : `#${id}`);
+
 function shareTable(lists) {
   const acc = {};
   let n = 0;
@@ -82,8 +85,10 @@ function shareTable(lists) {
     if (!total) continue;
     n++;
     for (const x of rows) {
-      acc[x.name] ??= { name: x.name, school: SCHOOLS[x.type] ?? "chaos", icon: x.abilityIcon ?? null, id: x.guid ?? null, sum: 0, dmg: 0, hits: 0, max: 0, lo: 0, hi: 0 };
-      const a = acc[x.name];
+      const key = akey(x.name, x.guid);
+      acc[key] ??= { name: x.name, school: SCHOOLS[x.type] ?? "chaos", icon: x.abilityIcon ?? null, id: x.guid ?? null, sum: 0, dmg: 0, hits: 0, max: 0, lo: 0, hi: 0 };
+      const a = acc[key];
+      if (!ascii(a.name) && ascii(x.name)) a.name = x.name;
       a.sum += (x.total / total) * 100;
       a.dmg += x.total;
       a.hits += (x.hitCount ?? 0) + (x.tickCount ?? 0);
@@ -93,7 +98,7 @@ function shareTable(lists) {
       }
     }
   }
-  const rows = Object.values(acc).map((x) => ({ name: x.name, school: x.school, icon: x.icon, id: x.id, pct: round(x.sum / (n || 1)), avg: x.hits ? Math.round(x.dmg / x.hits) : null, max: x.max || null, lo: x.lo || null, hi: x.hi || null })).sort((a, b) => b.pct - a.pct);
+  const rows = Object.values(acc).map((x) => ({ name: x.name, school: x.school, icon: x.icon, id: x.id, pct: round(x.sum / (n || 1)), avg: x.hits ? Math.round(x.dmg / x.hits) : null, max: x.max || null, lo: x.lo || null, hi: x.hi || null })).filter((x) => ascii(x.name)).sort((a, b) => b.pct - a.pct);
   const schools = {};
   for (const r of rows) schools[r.school] = round((schools[r.school] ?? 0) + r.pct);
   return { dmg: rows.filter((r) => r.pct >= 0.5).slice(0, 14), schools };
@@ -379,15 +384,19 @@ function mergeTrash(reps) {
     m.seen++;
     m.counts.push(Object.values(encs).reduce((a, b) => a + b, 0));
     for (const e of Object.keys(encs)) m.by[e] = (m.by[e] ?? 0) + 1;
-    for (const [an, a] of Object.entries(r.ab?.[nm] ?? {})) if (!m.abilities[an] || (a.avg && !m.abilities[an].avg)) m.abilities[an] = a;
+    for (const a of Object.values(r.ab?.[nm] ?? {})) {
+      const k = akey(a.name, a.id), cur = m.abilities[k];
+      if (!cur || (a.avg && !cur.avg)) m.abilities[k] = cur && ascii(cur.name) && !ascii(a.name) ? { ...a, name: cur.name } : a;
+      else if (!ascii(cur.name) && ascii(a.name)) cur.name = a.name;
+    }
   }
   const mobs = {};
   for (const [nm, m] of Object.entries(out)) {
-    if (n >= 4 && m.seen < 2) continue;
+    if ((n >= 4 && m.seen < 2) || !ascii(nm)) continue;
     const ranked = Object.entries(m.by).sort((a, b) => b[1] - a[1]);
     const encs = ranked.filter(([, k]) => k >= Math.max(1, m.seen * 0.34)).map(([e]) => +e);
     const cs = m.counts.sort((a, b) => a - b);
-    mobs[nm] = { count: cs[cs.length >> 1], enc: +ranked[0][0], encs, seen: m.seen, abilities: Object.values(m.abilities) };
+    mobs[nm] = { count: cs[cs.length >> 1], enc: +ranked[0][0], encs, seen: m.seen, abilities: Object.values(m.abilities).filter((a) => ascii(a.name)) };
   }
   return { reports: n, mobs };
 }
@@ -484,7 +493,7 @@ async function typicalTimeline(enc, refs) {
     const segs = split.map((s) => s.find((p) => p.name === name)).filter(Boolean);
     if (segs.length < need) continue;
     const byName = {};
-    for (const seg of segs) for (const r of seg.rows) (byName[r.name] ??= { meta: r, lists: [] }).lists.push(r.times);
+    for (const seg of segs) for (const r of seg.rows) { const b = (byName[akey(r.name, r.id)] ??= { meta: r, lists: [] }); if (!ascii(b.meta.name) && ascii(r.name)) b.meta = r; b.lists.push(r.times); }
     const rows = [];
     for (const { meta, lists } of Object.values(byName)) {
       if (lists.length < need) continue;
@@ -494,7 +503,7 @@ async function typicalTimeline(enc, refs) {
         if (vals.length < need) break;
         times.push(Math.round(median(vals) * 10) / 10);
       }
-      if (times.length) rows.push({ name: meta.name, id: meta.id, icon: meta.icon, school: meta.school, src: meta.src, times, seen: lists.length });
+      if (times.length && ascii(meta.name)) rows.push({ name: meta.name, id: meta.id, icon: meta.icon, school: meta.school, src: meta.src, times, seen: lists.length });
     }
     if (phases.length === 0 && kills.some((k) => k.waves?.length)) {
       const wl = kills.map((k) => k.waves ?? []);
