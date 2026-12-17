@@ -1,5 +1,5 @@
 {
- "updated": 1797481250,
+ "updated": 1797484283,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -649,8 +649,8 @@
       "capped": true
      },
      "week": {
-      "pulls": 316,
-      "kills": 184,
+      "pulls": 333,
+      "kills": 201,
       "wipes": 132,
       "avgKill": 185
      },
@@ -662,33 +662,35 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484348195,
       "comp": {
        "tanks": 1.3,
        "healers": 2,
        "dps": 6.7,
-       "melee": 3.3,
-       "ranged": 3.4
+       "melee": 3.1,
+       "ranged": 3.6
       },
-      "fastest": 111,
+      "fastest": 105,
       "dmg": [
        {
         "name": "Merciless Flood",
         "school": "frost",
         "icon": "shaman_pvp_ripplingwaters.jpg",
         "id": 1293569,
-        "pct": 47.5,
-        "avg": 1513,
-        "max": 2232,
-        "lo": 1205,
-        "hi": 2232
+        "pct": 42.7,
+        "avg": 1254,
+        "max": 2091,
+        "lo": 666,
+        "hi": 2091
        },
        {
         "name": "Melee (Well of Sorrow)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 22.5,
-        "avg": 623,
+        "pct": 23.2,
+        "avg": 618,
         "max": null,
         "lo": null,
         "hi": null
@@ -698,8 +700,8 @@
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 18.2,
-        "avg": 616,
+        "pct": 21.3,
+        "avg": 615,
         "max": null,
         "lo": null,
         "hi": null
@@ -709,16 +711,16 @@
         "school": "frost",
         "icon": "shaman_pvp_ripplingwaters.jpg",
         "id": 1293599,
-        "pct": 11.8,
-        "avg": 2350,
-        "max": 3015,
-        "lo": 844,
-        "hi": 3014
+        "pct": 12.8,
+        "avg": 2444,
+        "max": 3349,
+        "lo": 2770,
+        "hi": 3349
        }
       ],
       "schools": {
-       "frost": 59.3,
-       "physical": 40.7
+       "frost": 55.5,
+       "physical": 44.5
       },
       "tables": 10
      },
@@ -747,219 +749,17 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263561892,
-      "packs": 6,
-      "mobs": [
-       {
-        "name": "Deathvenom Spiderling",
-        "count": 20
-       },
-       {
-        "name": "Fel Pollutant",
-        "count": 5
-       },
-       {
-        "name": "Deathvenom Crawler",
-        "count": 3
-       },
-       {
-        "name": "Blistering Carbuncle",
-        "count": 2
-       },
-       {
-        "name": "Deathvenom Spider",
-        "count": 2
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Melee (Fungal Abomination)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 22.5,
-        "avg": 349,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Trample",
-        "school": "physical",
-        "icon": "spell_nature_natureswrath.jpg",
-        "id": 5568,
-        "pct": 21.5,
-        "avg": 1883,
-        "max": 2826,
-        "lo": 1142,
-        "hi": 2826
-       },
-       {
-        "name": "Poison Charge",
-        "school": "nature",
-        "icon": "spell_nature_corrosivebreath.jpg",
-        "id": 28431,
-        "pct": 20.9,
-        "avg": 2500,
-        "max": 2500,
-        "lo": 2500,
-        "hi": 2500
-       },
-       {
-        "name": "Melee (Deathvenom Spiderling)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 11.5,
-        "avg": 345,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Fungal Brute)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 11,
-        "avg": 345,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Deathvenom Crawler)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 6.8,
-        "avg": 346,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Deathvenom Spider)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 5,
-        "avg": 346,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Forceful Howl",
-        "school": "physical",
-        "icon": "ability_bullrush.jpg",
-        "id": 30121,
-        "pct": 0.8,
-        "avg": 998,
-        "max": 998,
-        "lo": 998,
-        "hi": 998
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272028376,
-      "from": [
-       "j13MJQGB8aFzxyZ2",
-       60
-      ],
-      "len": 134,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Power Overwhelming",
-        "id": 1311134,
-        "icon": "inv_artifact_powerofthedarkside.jpg",
-        "school": "nature",
-        "src": "Well of Sorrow",
-        "times": [
-         14,
-         44,
-         75,
-         105
-        ]
-       },
-       {
-        "name": "Hydraulic Press",
-        "id": 1293599,
-        "icon": "shaman_pvp_ripplingwaters.jpg",
-        "school": "frost",
-        "src": "Well of Sorrow",
-        "times": [
-         18,
-         38,
-         56,
-         78,
-         98,
-         117
-        ]
-       },
-       {
-        "name": "Curative Spores",
-        "id": 1295371,
-        "icon": "creature_sporemushroom.jpg",
-        "school": "physical",
-        "src": "Fungal Abomination",
-        "times": [
-         24
-        ]
-       },
-       {
-        "name": "Merciless Flood",
-        "id": 1293569,
-        "icon": "shaman_pvp_ripplingwaters.jpg",
-        "school": "frost",
-        "src": "Well of Sorrow",
-        "times": [
-         28,
-         51,
-         77,
-         108
-        ]
-       },
-       {
-        "name": "Summon Tears",
-        "id": 1293400,
-        "icon": "inv_maldraxxusslime_green.jpg",
-        "school": "physical",
-        "src": "Well of Sorrow",
-        "times": [
-         30,
-         71,
-         111
-        ]
-       },
-       {
-        "name": "Fel Drenched",
-        "id": 1311670,
-        "icon": "spell_fel_elementaldevastation.jpg",
-        "school": "physical",
-        "src": "Corrupted Tear",
-        "times": [
-         52,
-         60,
-         76,
-         86,
-         90
-        ]
-       }
-      ]
-     },
+     "trash": null,
+     "logtl": null,
      "typ": {
-      "at": 1797380551998,
+      "at": 1797484401664,
       "kills": 5,
-      "len": 134,
+      "len": 147,
       "phases": [
        {
         "name": "Full fight",
         "start": 0,
-        "len": 134,
+        "len": 147,
         "rows": [
          {
           "name": "Curative Spores",
@@ -968,18 +768,21 @@
           "school": "physical",
           "src": "Fungal Abomination",
           "times": [
-           8.9,
-           18.5,
-           30.3,
-           34,
-           47.3,
-           53.8,
-           57.8,
-           73.2,
-           80.8,
-           90,
-           101.3,
-           89.6
+           6.2,
+           14.6,
+           17,
+           30.1,
+           38.2,
+           42.5,
+           53.4,
+           69.8,
+           72.4,
+           76,
+           83.7,
+           88.3,
+           91.3,
+           110.7,
+           116
           ],
           "seen": 5
          },
@@ -991,9 +794,10 @@
           "src": "Well of Sorrow",
           "times": [
            13.9,
-           44.3,
-           74.7,
-           105.1
+           44.2,
+           74.6,
+           105,
+           135.3
           ],
           "seen": 5
          },
@@ -1004,13 +808,13 @@
           "school": "frost",
           "src": "Well of Sorrow",
           "times": [
-           18.2,
-           36.1,
+           17,
+           35.2,
            52,
-           69.1,
-           88.5,
-           109.4,
-           127.6
+           75.3,
+           92.3,
+           108,
+           129.9
           ],
           "seen": 5
          },
@@ -1021,10 +825,11 @@
           "school": "frost",
           "src": "Well of Sorrow",
           "times": [
-           26.1,
-           52.9,
-           78.6,
-           107.7
+           24.8,
+           52.8,
+           82,
+           110,
+           139.1
           ],
           "seen": 5
          },
@@ -1035,9 +840,9 @@
           "school": "physical",
           "src": "Well of Sorrow",
           "times": [
-           30.4,
+           30.3,
            70.4,
-           110.5
+           110.4
           ],
           "seen": 5
          },
@@ -1049,16 +854,18 @@
           "src": "Corrupted Tear",
           "times": [
            43.3,
-           45.7,
-           62.2,
-           87,
-           96.4
+           46.2,
+           78.6,
+           88.3,
+           91.2,
+           106.5
           ],
           "seen": 5
          }
         ]
        }
-      ]
+      ],
+      "pre": false
      }
     },
     "3484": {
@@ -1069,10 +876,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 452,
-      "kills": 249,
-      "wipes": 203,
-      "avgKill": 222
+      "pulls": 472,
+      "kills": 266,
+      "wipes": 206,
+      "avgKill": 218
      },
      "guild": {
       "pulls": 5,
@@ -1082,33 +889,35 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484358941,
       "comp": {
-       "tanks": 1.9,
+       "tanks": 1.6,
        "healers": 2,
-       "dps": 6.1,
-       "melee": 2.8,
-       "ranged": 3.3
+       "dps": 6.4,
+       "melee": 2.7,
+       "ranged": 3.7
       },
-      "fastest": 145,
+      "fastest": 99,
       "dmg": [
        {
         "name": "Geode Pulse",
         "school": "arcane",
         "icon": "inv_datacrystal07.jpg",
         "id": 1305867,
-        "pct": 62.1,
-        "avg": 320,
-        "max": 1769,
-        "lo": 56,
-        "hi": 1769
+        "pct": 60.2,
+        "avg": 261,
+        "max": 1393,
+        "lo": 90,
+        "hi": 1393
        },
        {
         "name": "Melee (Amethrax)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 22.7,
-        "avg": 1216,
+        "pct": 23.7,
+        "avg": 1010,
         "max": null,
         "lo": null,
         "hi": null
@@ -1118,16 +927,16 @@
         "school": "physical",
         "icon": "inv_weapon_hand_08.jpg",
         "id": 1322304,
-        "pct": 15.2,
-        "avg": 5062,
-        "max": 8167,
-        "lo": 2074,
-        "hi": 6265
+        "pct": 16.1,
+        "avg": 4140,
+        "max": 6666,
+        "lo": 2776,
+        "hi": 6666
        }
       ],
       "schools": {
-       "arcane": 62.1,
-       "physical": 37.9
+       "arcane": 60.2,
+       "physical": 39.8
       },
       "tables": 10
      },
@@ -1168,225 +977,17 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263562360,
-      "packs": 8,
-      "mobs": [
-       {
-        "name": "Frost Elemental",
-        "count": 34
-       },
-       {
-        "name": "Crystal Revenant",
-        "count": 4
-       },
-       {
-        "name": "Deepscar Wendigo",
-        "count": 2
-       },
-       {
-        "name": "Frost Giant",
-        "count": 2
-       },
-       {
-        "name": "Deepscar Brute",
-        "count": 1
-       },
-       {
-        "name": "Stone Giant",
-        "count": 1
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Frost Aura",
-        "school": "frost",
-        "icon": "spell_frost_frostshock.jpg",
-        "id": 1300230,
-        "pct": 30.4,
-        "avg": 410,
-        "max": 598,
-        "lo": 394,
-        "hi": 598
-       },
-       {
-        "name": "Melee (Frost Elemental)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 28.2,
-        "avg": 440,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Smash",
-        "school": "physical",
-        "icon": "ability_smash.jpg",
-        "id": 1334648,
-        "pct": 8.6,
-        "avg": 2235,
-        "max": 2543,
-        "lo": 2053,
-        "hi": 2543
-       },
-       {
-        "name": "Melee (Frost Giant)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 7.1,
-        "avg": 442,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Crystal Revenant)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 4.9,
-        "avg": 434,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Frost Nova",
-        "school": "frost",
-        "icon": "spell_frost_frostnova.jpg",
-        "id": 1300193,
-        "pct": 4.7,
-        "avg": 1478,
-        "max": 1738,
-        "lo": 1144,
-        "hi": 1738
-       },
-       {
-        "name": "Melee (Stone Giant)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 4.7,
-        "avg": 443,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Frost Breath",
-        "school": "frost",
-        "icon": "spell_frost_frostnova.jpg",
-        "id": 1334651,
-        "pct": 2.9,
-        "avg": 823,
-        "max": 953,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Deepscar Wendigo)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 2.5,
-        "avg": 434,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Cleave",
-        "school": "physical",
-        "icon": "ability_warrior_cleave.jpg",
-        "id": 1300626,
-        "pct": 2.1,
-        "avg": 1309,
-        "max": 1529,
-        "lo": 781,
-        "hi": 1529
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272029187,
-      "from": [
-       "fbxrdZ7AFPL4hMTn",
-       17
-      ],
-      "len": 186,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Geode Pulse",
-        "id": 1305867,
-        "icon": "inv_datacrystal07.jpg",
-        "school": "arcane",
-        "src": "Amethrax",
-        "times": [
-         8,
-         20,
-         72,
-         84,
-         133,
-         145
-        ]
-       },
-       {
-        "name": "Amethyst Attunement",
-        "id": 1304518,
-        "icon": "inv_jewelcrafting_nightseye_02.jpg",
-        "school": "physical",
-        "src": "Amethrax",
-        "times": [
-         33,
-         94,
-         155
-        ]
-       },
-       {
-        "name": "Crystal Breaker",
-        "id": 1322304,
-        "icon": "inv_weapon_hand_08.jpg",
-        "school": "physical",
-        "src": "Amethrax",
-        "times": [
-         41,
-         51,
-         60,
-         102,
-         111,
-         121,
-         162,
-         172,
-         182
-        ]
-       },
-       {
-        "name": "Amethyst Expulsion",
-        "id": 1305127,
-        "icon": "inv_ore_eternium.jpg",
-        "school": "physical",
-        "src": "Amethrax",
-        "times": [
-         63,
-         124,
-         185
-        ]
-       }
-      ]
-     },
+     "trash": null,
+     "logtl": null,
      "typ": {
-      "at": 1797380553988,
+      "at": 1797484403986,
       "kills": 5,
-      "len": 161,
+      "len": 135,
       "phases": [
        {
         "name": "Full fight",
         "start": 0,
-        "len": 161,
+        "len": 135,
         "rows": [
          {
           "name": "Geode Pulse",
@@ -1399,8 +1000,7 @@
            19.9,
            72.1,
            84.2,
-           132.8,
-           145
+           132.9
           ],
           "seen": 5
          },
@@ -1411,9 +1011,8 @@
           "school": "physical",
           "src": "Amethrax",
           "times": [
-           33.1,
-           93.8,
-           154.6
+           33.3,
+           94.1
           ],
           "seen": 5
          },
@@ -1424,12 +1023,12 @@
           "school": "physical",
           "src": "Amethrax",
           "times": [
-           40.8,
-           50.6,
-           60.3,
-           101.5,
-           111.3,
-           120.9
+           41,
+           50.7,
+           60.5,
+           101.9,
+           111.5,
+           121.2
           ],
           "seen": 5
          },
@@ -1440,27 +1039,28 @@
           "school": "physical",
           "src": "Amethrax",
           "times": [
-           63.5,
-           124.2
+           63.4,
+           124.4
           ],
           "seen": 5
          }
         ]
        }
-      ]
+      ],
+      "pre": false
      }
     },
     "3485": {
      "name": "Ravus and Darlissa",
      "kills": {
-      "at": 1797460721470,
-      "count": 224
+      "at": 1797484285930,
+      "count": 613
      },
      "week": {
-      "pulls": 175,
-      "kills": 22,
-      "wipes": 153,
-      "avgKill": 273
+      "pulls": 191,
+      "kills": 46,
+      "wipes": 145,
+      "avgKill": 235
      },
      "guild": {
       "pulls": 0,
@@ -1469,56 +1069,58 @@
       "best": null
      },
      "top": {
-      "fights": 7,
+      "fights": 10,
+      "pre": false,
+      "at": 1797484355700,
       "comp": {
        "tanks": 2,
        "healers": 2,
        "dps": 6,
-       "melee": 3,
-       "ranged": 3
+       "melee": 2.4,
+       "ranged": 3.6
       },
-      "fastest": 227,
+      "fastest": 109,
       "dmg": [
        {
         "name": "Passion Nova",
         "school": "shadow",
         "icon": "inv_misc_greateressence.jpg",
         "id": 1293180,
-        "pct": 27.2,
-        "avg": 1112,
-        "max": 1858,
-        "lo": 786,
-        "hi": 1720
+        "pct": 31.8,
+        "avg": 923,
+        "max": 1238,
+        "lo": 300,
+        "hi": 1191
        },
        {
         "name": "Ravish",
         "school": "physical",
         "icon": "inv_misc_crop_01.jpg",
         "id": 1292465,
-        "pct": 23.7,
-        "avg": 3766,
-        "max": 4602,
-        "lo": 1843,
-        "hi": 4552
-       },
-       {
-        "name": "Melee (Ravus)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 18.4,
-        "avg": 772,
-        "max": null,
-        "lo": null,
-        "hi": null
+        "pct": 22.5,
+        "avg": 2552,
+        "max": 3456,
+        "lo": 1399,
+        "hi": 3128
        },
        {
         "name": "Melee (Darlissa)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 18.4,
-        "avg": 764,
+        "pct": 15.9,
+        "avg": 520,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Melee (Ravus)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 15.3,
+        "avg": 521,
         "max": null,
         "lo": null,
         "hi": null
@@ -1528,29 +1130,29 @@
         "school": "shadow",
         "icon": "sha_spell_warlock_demonsoul_nightborne.jpg",
         "id": 1292406,
-        "pct": 9.2,
-        "avg": 2564,
-        "max": 2866,
-        "lo": 938,
-        "hi": 2866
+        "pct": 9.4,
+        "avg": 1777,
+        "max": 2006,
+        "lo": 657,
+        "hi": 2006
        },
        {
         "name": "Wicked Discharge",
         "school": "shadow",
         "icon": "ability_hunter_harass.jpg",
         "id": 1292412,
-        "pct": 3,
-        "avg": 637,
-        "max": 895,
-        "lo": 336,
-        "hi": 895
+        "pct": 5.2,
+        "avg": 627,
+        "max": 814,
+        "lo": 293,
+        "hi": 814
        }
       ],
       "schools": {
-       "shadow": 39.4,
-       "physical": 60.5
+       "shadow": 46.4,
+       "physical": 53.7
       },
-      "tables": 7
+      "tables": 10
      },
      "deadly": {
       "at": 1797471439757,
@@ -1589,319 +1191,17 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797380424097,
-      "packs": 10,
-      "mobs": [
-       {
-        "name": "Vor'danaar Sentinel",
-        "count": 11
-       },
-       {
-        "name": "Vor'danaar Huntress",
-        "count": 8
-       },
-       {
-        "name": "Vor'danaar Jailer",
-        "count": 5
-       },
-       {
-        "name": "Vor'danaar Wildkin",
-        "count": 4
-       },
-       {
-        "name": "Vor'danaar Priestess",
-        "count": 3
-       },
-       {
-        "name": "Ice Thistle Yeti",
-        "count": 1
-       },
-       {
-        "name": "Chillwind Chimaera",
-        "count": 1
-       },
-       {
-        "name": "Raging Owlbeast",
-        "count": 1
-       },
-       {
-        "name": "Vor'danaar Sentry",
-        "count": 1
-       },
-       {
-        "name": "Oghma",
-        "count": 1
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Glaive",
-        "school": "physical",
-        "icon": "ability_upgrademoonglaive.jpg",
-        "id": 1300342,
-        "pct": 21.3,
-        "avg": 564,
-        "max": 1295,
-        "lo": 197,
-        "hi": 1295
-       },
-       {
-        "name": "Melee (Vor'danaar Jailer)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 14.8,
-        "avg": 615,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Poisoned Knife",
-        "school": "nature",
-        "icon": "ability_rogue_poisonedknife.jpg",
-        "id": 1300347,
-        "pct": 13.3,
-        "avg": 867,
-        "max": 1422,
-        "lo": 328,
-        "hi": 1421
-       },
-       {
-        "name": "Melee (Vor'danaar Sentinel)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 11.1,
-        "avg": 618,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Vor'danaar Huntress)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 9.1,
-        "avg": 618,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Rend",
-        "school": "physical",
-        "icon": "ability_gouge.jpg",
-        "id": 1300383,
-        "pct": 8.1,
-        "avg": 1862,
-        "max": 2080,
-        "lo": 1808,
-        "hi": 2080
-       },
-       {
-        "name": "Hurricane",
-        "school": "nature",
-        "icon": "spell_nature_cyclone.jpg",
-        "id": 1289130,
-        "pct": 5.7,
-        "avg": 1546,
-        "max": 1677,
-        "lo": 1329,
-        "hi": 1677
-       },
-       {
-        "name": "Mortal Strike",
-        "school": "physical",
-        "icon": "ability_warrior_savageblow.jpg",
-        "id": 1308857,
-        "pct": 4.8,
-        "avg": 1832,
-        "max": 2656,
-        "lo": 1224,
-        "hi": 2656
-       },
-       {
-        "name": "Melee (Vor'danaar Wildkin)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 4.7,
-        "avg": 613,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Shoot",
-        "school": "physical",
-        "icon": "ability_marksmanship.jpg",
-        "id": 1300398,
-        "pct": 3.6,
-        "avg": 522,
-        "max": 1093,
-        "lo": 306,
-        "hi": 1093
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797380591745,
-      "from": [
-       "rPbaWCGJ8npZQ1Vm",
-       55
-      ],
-      "len": 258,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Ravish",
-        "id": 1292465,
-        "icon": "inv_misc_crop_01.jpg",
-        "school": "physical",
-        "src": "Darlissa",
-        "times": [
-         15,
-         28,
-         29,
-         41,
-         43,
-         54,
-         57,
-         68,
-         72,
-         81,
-         88,
-         94,
-         101,
-         107,
-         113,
-         119,
-         128,
-         133,
-         140,
-         147,
-         155,
-         158,
-         165,
-         172,
-         180,
-         186,
-         193,
-         201,
-         204,
-         217,
-         218,
-         230,
-         234,
-         243,
-         248,
-         254
-        ]
-       },
-       {
-        "name": "Out With a Bang",
-        "id": 1292407,
-        "icon": "sha_spell_warlock_demonsoul_nightborne.jpg",
-        "school": "physical",
-        "src": "Darlissa",
-        "times": [
-         16,
-         46,
-         77,
-         107,
-         138,
-         168,
-         198,
-         229,
-         230
-        ]
-       },
-       {
-        "name": "Wicked Discharge",
-        "id": 1292412,
-        "icon": "ability_hunter_harass.jpg",
-        "school": "shadow",
-        "src": "Ravus",
-        "times": [
-         22,
-         53,
-         54,
-         83,
-         114,
-         124,
-         144,
-         169,
-         175,
-         203,
-         204,
-         205,
-         235,
-         237,
-         243
-        ]
-       },
-       {
-        "name": "Passion Nova",
-        "id": 1293180,
-        "icon": "inv_misc_greateressence.jpg",
-        "school": "shadow",
-        "src": "Darlissa",
-        "times": [
-         23,
-         41,
-         46,
-         62,
-         67,
-         80,
-         85,
-         99,
-         105,
-         118,
-         127,
-         136,
-         149,
-         158,
-         171,
-         178,
-         191,
-         198,
-         211,
-         216,
-         229,
-         236,
-         248,
-         254
-        ]
-       },
-       {
-        "name": "Primal Attraction",
-        "id": 1292375,
-        "icon": "inv_valentinescardtornleft.jpg",
-        "school": "physical",
-        "src": "Ravus",
-        "times": [
-         26,
-         66,
-         106,
-         146,
-         186,
-         226
-        ]
-       }
-      ]
-     },
+     "trash": null,
+     "logtl": null,
      "typ": {
-      "at": 1797380557852,
+      "at": 1797484408456,
       "kills": 5,
-      "len": 260,
+      "len": 144,
       "phases": [
        {
         "name": "Full fight",
         "start": 0,
-        "len": 260,
+        "len": 144,
         "rows": [
          {
           "name": "Ravish",
@@ -1910,39 +1210,24 @@
           "school": "physical",
           "src": "Darlissa",
           "times": [
-           11.8,
-           25.4,
-           30.3,
-           40,
-           43.6,
-           52.2,
-           58,
-           64.3,
-           72.6,
-           86,
-           99.4,
-           107,
-           113.1,
-           119.2,
-           127.7,
-           132.6,
-           139.9,
-           147.2,
-           154.5,
-           158.1,
-           165.4,
-           171.5,
-           180,
-           186.1,
-           193.4,
-           200.7,
-           204.3,
-           216.5,
-           229.9,
-           233.5,
-           249.3,
-           248.1,
-           254.2
+           11.9,
+           24.3,
+           28,
+           39,
+           43.8,
+           51.1,
+           56,
+           65.7,
+           68.1,
+           79.1,
+           81.5,
+           93.7,
+           102.9,
+           109.5,
+           118.9,
+           123.9,
+           130,
+           137.9
           ],
           "seen": 5
          },
@@ -1953,15 +1238,11 @@
           "school": "physical",
           "src": "Darlissa",
           "times": [
-           15.7,
-           46,
+           15.6,
+           46.1,
            76.5,
            106.9,
-           137.3,
-           167.6,
-           197.9,
-           228.4,
-           231
+           137.3
           ],
           "seen": 5
          },
@@ -1972,30 +1253,16 @@
           "school": "shadow",
           "src": "Darlissa",
           "times": [
-           19.8,
-           37.1,
-           40.7,
-           55.3,
-           62.6,
-           74.8,
-           82.1,
-           97.1,
-           104,
-           117.6,
-           125.9,
-           135.8,
-           145.3,
-           156.3,
-           167.2,
-           178.1,
-           189,
-           196.3,
-           210.1,
-           219.7,
-           229.9,
-           242.8,
-           247.6,
-           253.7
+           19.1,
+           39.7,
+           43.4,
+           59.2,
+           65.3,
+           79.9,
+           99.3,
+           107.2,
+           113.9,
+           118.8
           ],
           "seen": 5
          },
@@ -2007,17 +1274,11 @@
           "src": "Ravus",
           "times": [
            22.2,
-           51.8,
-           81.2,
-           83.1,
+           52.4,
+           82.8,
+           109.4,
            113.5,
-           142,
-           143.9,
-           170.5,
-           174.4,
-           204.8,
-           235.1,
-           237.6
+           116.6
           ],
           "seen": 5
          },
@@ -2030,16 +1291,14 @@
           "times": [
            25.4,
            65.6,
-           105.7,
-           146,
-           186.1,
-           226.2
+           105.7
           ],
           "seen": 5
          }
         ]
        }
-      ]
+      ],
+      "pre": false
      }
     },
     "3486": {
@@ -2050,10 +1309,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 466,
-      "kills": 197,
-      "wipes": 269,
-      "avgKill": 230
+      "pulls": 479,
+      "kills": 216,
+      "wipes": 263,
+      "avgKill": 225
      },
      "guild": {
       "pulls": 5,
@@ -2063,22 +1322,24 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484341393,
       "comp": {
        "tanks": 1,
        "healers": 2,
        "dps": 7,
-       "melee": 3.7,
-       "ranged": 3.3
+       "melee": 3.6,
+       "ranged": 3.4
       },
-      "fastest": 106,
+      "fastest": 86,
       "dmg": [
        {
         "name": "Melee (Elder Tangleclaw)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 44.6,
-        "avg": 401,
+        "pct": 41.5,
+        "avg": 339,
         "max": null,
         "lo": null,
         "hi": null
@@ -2088,51 +1349,51 @@
         "school": "nature",
         "icon": "spell_nature_chainlightning.jpg",
         "id": 1302131,
-        "pct": 23.2,
-        "avg": 2112,
-        "max": 2476,
-        "lo": 867,
-        "hi": 2476
-       },
-       {
-        "name": "Flame Nova",
-        "school": "fire",
-        "icon": "spell_shaman_improvedfirenova.jpg",
-        "id": 1298920,
-        "pct": 14.5,
-        "avg": 510,
-        "max": 861,
-        "lo": 354,
-        "hi": 861
+        "pct": 26.8,
+        "avg": 1712,
+        "max": 2271,
+        "lo": 1135,
+        "hi": 2271
        },
        {
         "name": "Melee (Raging Rumbler)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 11.2,
-        "avg": 390,
+        "pct": 14.5,
+        "avg": 325,
         "max": null,
         "lo": null,
         "hi": null
+       },
+       {
+        "name": "Flame Nova",
+        "school": "fire",
+        "icon": "spell_shaman_improvedfirenova.jpg",
+        "id": 1298920,
+        "pct": 13.3,
+        "avg": 479,
+        "max": 754,
+        "lo": 165,
+        "hi": 730
        },
        {
         "name": "Crushing Waters",
         "school": "frost",
         "icon": "inv_elemental_primal_water.jpg",
         "id": 1301177,
-        "pct": 6.5,
-        "avg": 672,
-        "max": 687,
-        "lo": 568,
-        "hi": 687
+        "pct": 4,
+        "avg": 512,
+        "max": 541,
+        "lo": 463,
+        "hi": 541
        }
       ],
       "schools": {
-       "physical": 55.8,
-       "nature": 23.2,
-       "fire": 14.5,
-       "frost": 6.5
+       "physical": 56,
+       "nature": 26.8,
+       "fire": 13.3,
+       "frost": 4
       },
       "tables": 10
      },
@@ -2167,271 +1428,17 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263560488,
-      "packs": 13,
-      "mobs": [
-       {
-        "name": "Blackmaw Shaman",
-        "count": 8
-       },
-       {
-        "name": "Frost Elemental",
-        "count": 6
-       },
-       {
-        "name": "Blackmaw Ursa",
-        "count": 5
-       },
-       {
-        "name": "Blackmaw Warrior",
-        "count": 4
-       },
-       {
-        "name": "Blackmaw Defender",
-        "count": 3
-       },
-       {
-        "name": "Legashi Slayer",
-        "count": 3
-       },
-       {
-        "name": "Legashi Spiritcaller",
-        "count": 3
-       },
-       {
-        "name": "Fire Nova Totem",
-        "count": 3
-       },
-       {
-        "name": "Crystal Revenant",
-        "count": 2
-       },
-       {
-        "name": "Legashi Warlock",
-        "count": 2
-       },
-       {
-        "name": "Blackmaw Augur",
-        "count": 2
-       },
-       {
-        "name": "Blackmaw Totemic",
-        "count": 2
-       },
-       {
-        "name": "Healing Ward",
-        "count": 2
-       },
-       {
-        "name": "Enslaved Felhunter",
-        "count": 1
-       },
-       {
-        "name": "Blackmaw Avenger",
-        "count": 1
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Furious Swipes",
-        "school": "physical",
-        "icon": "ability_druid_rake.jpg",
-        "id": 1299778,
-        "pct": 26.3,
-        "avg": 900,
-        "max": 3240,
-        "lo": 345,
-        "hi": 3240
-       },
-       {
-        "name": "Melee (Blackmaw Ursa)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 20.6,
-        "avg": 632,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Fire Nova",
-        "school": "fire",
-        "icon": "spell_fire_sealoffire.jpg",
-        "id": 1299910,
-        "pct": 12.6,
-        "avg": 2921,
-        "max": 3388,
-        "lo": 3144,
-        "hi": 3388
-       },
-       {
-        "name": "Melee (Blackmaw Warrior)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 10.4,
-        "avg": 640,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Blackmaw Shaman)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 9.2,
-        "avg": 637,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Legashi Slayer)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 7.9,
-        "avg": 628,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Blackmaw Defender)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 6.5,
-        "avg": 637,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Crystal Shock",
-        "school": "nature",
-        "icon": "spell_nature_earthshock.jpg",
-        "id": 1300405,
-        "pct": 1.7,
-        "avg": 897,
-        "max": 923,
-        "lo": 846,
-        "hi": 923
-       },
-       {
-        "name": "Rend Flesh",
-        "school": "physical",
-        "icon": "ability_ghoulfrenzy.jpg",
-        "id": 1334689,
-        "pct": 1.6,
-        "avg": 324,
-        "max": 341,
-        "lo": 309,
-        "hi": 341
-       },
-       {
-        "name": "Strike",
-        "school": "physical",
-        "icon": "ability_rogue_ambush.jpg",
-        "id": 11976,
-        "pct": 1.6,
-        "avg": 751,
-        "max": 891,
-        "lo": 726,
-        "hi": 851
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272027273,
-      "from": [
-       "TYcZfqCG9Wndz8Xm",
-       50
-      ],
-      "len": 174,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Chain Lightning",
-        "id": 1302131,
-        "icon": "spell_nature_chainlightning.jpg",
-        "school": "nature",
-        "src": "Elder Tangleclaw",
-        "times": [
-         8,
-         24,
-         38,
-         52,
-         65,
-         80,
-         95,
-         107,
-         120,
-         133,
-         147,
-         160,
-         174
-        ]
-       },
-       {
-        "name": "Summon Totem",
-        "id": 1298801,
-        "icon": "trade_engineering.jpg",
-        "school": "physical",
-        "src": "Elder Tangleclaw",
-        "times": [
-         14,
-         60,
-         112
-        ]
-       },
-       {
-        "name": "Furious Assault",
-        "id": 1298962,
-        "icon": "ability_skyreach_four_wind.jpg",
-        "school": "nature",
-        "src": "Wind Totem",
-        "times": [
-         15,
-         61,
-         117
-        ]
-       },
-       {
-        "name": "Call of the Earth",
-        "id": 1299020,
-        "icon": "spell_nature_earthelemental_totem.jpg",
-        "school": "physical",
-        "src": "Earth Totem",
-        "times": [
-         17,
-         116
-        ]
-       },
-       {
-        "name": "Totemic Resurgence",
-        "id": 1302496,
-        "icon": "ability_shaman_totemrelocation.jpg",
-        "school": "physical",
-        "src": "Elder Tangleclaw",
-        "times": [
-         116
-        ]
-       }
-      ]
-     },
+     "trash": null,
+     "logtl": null,
      "typ": {
-      "at": 1797380546394,
+      "at": 1797484397518,
       "kills": 5,
-      "len": 155,
+      "len": 140,
       "phases": [
        {
         "name": "Full fight",
         "start": 0,
-        "len": 155,
+        "len": 140,
         "rows": [
          {
           "name": "Chain Lightning",
@@ -2440,17 +1447,16 @@
           "school": "nature",
           "src": "Elder Tangleclaw",
           "times": [
-           8.9,
-           23.7,
-           37.2,
-           51.4,
-           65.2,
-           78.5,
-           93.8,
-           107.1,
-           120.7,
-           134.7,
-           149.2
+           8.8,
+           23.5,
+           36.7,
+           51.5,
+           67.4,
+           81,
+           94.4,
+           107.7,
+           122.3,
+           134.5
           ],
           "seen": 5
          },
@@ -2462,19 +1468,7 @@
           "src": "Elder Tangleclaw",
           "times": [
            14.3,
-           59.6
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Call of the Earth",
-          "id": 1299020,
-          "icon": "spell_nature_earthelemental_totem.jpg",
-          "school": "physical",
-          "src": "Earth Totem",
-          "times": [
-           18.2,
-           109.6
+           59.5
           ],
           "seen": 5
          },
@@ -2485,7 +1479,20 @@
           "school": "nature",
           "src": "Wind Totem",
           "times": [
-           62
+           16,
+           78.4
+          ],
+          "seen": 5
+         },
+         {
+          "name": "Call of the Earth",
+          "id": 1299020,
+          "icon": "spell_nature_earthelemental_totem.jpg",
+          "school": "physical",
+          "src": "Earth Totem",
+          "times": [
+           61,
+           93.8
           ],
           "seen": 5
          },
@@ -2496,26 +1503,27 @@
           "school": "physical",
           "src": "Elder Tangleclaw",
           "times": [
-           99.8
+           92.4
           ],
           "seen": 5
          }
         ]
        }
-      ]
+      ],
+      "pre": false
      }
     },
     "3487": {
      "name": "Del'lynar Songwood",
      "kills": {
-      "at": 1797460722946,
-      "count": 450
+      "at": 1797484286984,
+      "count": 844
      },
      "week": {
-      "pulls": 277,
-      "kills": 44,
-      "wipes": 233,
-      "avgKill": 249
+      "pulls": 310,
+      "kills": 63,
+      "wipes": 247,
+      "avgKill": 238
      },
      "guild": {
       "pulls": 0,
@@ -2524,88 +1532,68 @@
       "best": null
      },
      "top": {
-      "fights": 9,
+      "fights": 10,
+      "pre": false,
+      "at": 1797484352302,
       "comp": {
-       "tanks": 2,
-       "healers": 2,
-       "dps": 6,
-       "melee": 2.9,
-       "ranged": 3.1
+       "tanks": 1.8,
+       "healers": 2.1,
+       "dps": 6.1,
+       "melee": 3.1,
+       "ranged": 3
       },
-      "fastest": 201,
+      "fastest": 132,
       "dmg": [
        {
         "name": "Arcane Orb",
         "school": "arcane",
         "icon": "spell_mage_arcaneorb.jpg",
         "id": 1295764,
-        "pct": 59.3,
-        "avg": 1862,
-        "max": 5628,
-        "lo": 342,
-        "hi": 5628
+        "pct": 61.9,
+        "avg": 1265,
+        "max": 5706,
+        "lo": 337,
+        "hi": 5706
        },
        {
         "name": "Melee (Del'lynar Songwood)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 19.7,
-        "avg": 1004,
+        "pct": 25.3,
+        "avg": 848,
         "max": null,
         "lo": null,
         "hi": null
-       },
-       {
-        "name": "Runic Tempest",
-        "school": "arcane",
-        "icon": "spell_mage_nethertempest.jpg",
-        "id": 1295659,
-        "pct": 12.2,
-        "avg": 679,
-        "max": 838,
-        "lo": 581,
-        "hi": 838
        },
        {
         "name": "Arcane Cascade",
         "school": "arcane",
         "icon": "spell_shadow_teleport.jpg",
         "id": 1295641,
-        "pct": 4.9,
-        "avg": 1254,
-        "max": 1525,
-        "lo": 1225,
-        "hi": 1525
+        "pct": 10.7,
+        "avg": 1227,
+        "max": 1530,
+        "lo": 1072,
+        "hi": 1530
        },
        {
-        "name": "Inexorable Advance",
+        "name": "Runic Tempest",
         "school": "arcane",
-        "icon": "ability_mage_massinvisibility.jpg",
-        "id": 1297898,
-        "pct": 2.3,
-        "avg": 3041,
-        "max": 3696,
-        "lo": 1090,
-        "hi": 3696
-       },
-       {
-        "name": "Overflowing Mana",
-        "school": "arcane",
-        "icon": "ability_mage_netherwindpresence.jpg",
-        "id": 1297905,
-        "pct": 1.6,
-        "avg": 658,
-        "max": 825,
-        "lo": 273,
-        "hi": 825
+        "icon": "spell_mage_nethertempest.jpg",
+        "id": 1295659,
+        "pct": 1.4,
+        "avg": 401,
+        "max": 456,
+        "lo": 394,
+        "hi": 456
        }
       ],
       "schools": {
-       "arcane": 80.3,
-       "physical": 19.7
+       "arcane": 74.7,
+       "physical": 25.3
       },
-      "tables": 9
+      "tables": 10
      },
      "deadly": {
       "at": 1797442745238,
@@ -2626,249 +1614,17 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797380423525,
-      "packs": 3,
-      "mobs": [
-       {
-        "name": "Vor'danaar Huntress",
-        "count": 6
-       },
-       {
-        "name": "Hungering Felhound",
-        "count": 4
-       },
-       {
-        "name": "Vor'danaar Sentinel",
-        "count": 2
-       },
-       {
-        "name": "Vor'danaar Priestess",
-        "count": 2
-       },
-       {
-        "name": "Nightsaber",
-        "count": 2
-       },
-       {
-        "name": "Vor'danaar Jailer",
-        "count": 1
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Glaive",
-        "school": "physical",
-        "icon": "ability_upgrademoonglaive.jpg",
-        "id": 1300342,
-        "pct": 36.4,
-        "avg": 610,
-        "max": 1199,
-        "lo": 275,
-        "hi": 1199
-       },
-       {
-        "name": "Melee (Vor'danaar Huntress)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 21.4,
-        "avg": 498,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Vor'danaar Sentinel)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 13.4,
-        "avg": 494,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Poisoned Knife",
-        "school": "nature",
-        "icon": "ability_rogue_poisonedknife.jpg",
-        "id": 1300347,
-        "pct": 11.4,
-        "avg": 776,
-        "max": 1282,
-        "lo": 416,
-        "hi": 1282
-       },
-       {
-        "name": "Melee (Vor'danaar Jailer)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 8.1,
-        "avg": 507,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Nightsaber)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 4.8,
-        "avg": 488,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Mortal Strike",
-        "school": "physical",
-        "icon": "ability_warrior_savageblow.jpg",
-        "id": 1308857,
-        "pct": 2.4,
-        "avg": 1970,
-        "max": 2112,
-        "lo": 1828,
-        "hi": 2112
-       },
-       {
-        "name": "Melee (Vor'danaar Priestess)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 2,
-        "avg": 471,
-        "max": null,
-        "lo": null,
-        "hi": null
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797380591422,
-      "from": [
-       "TVN7rnqy3cKCLx2h",
-       80
-      ],
-      "len": 215,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Astral Presence",
-        "id": 1297871,
-        "icon": "spell_arcane_arcaneresilience.jpg",
-        "school": "arcane",
-        "src": "Arcane Image",
-        "times": [
-         0
-        ]
-       },
-       {
-        "name": "Arcane Orb",
-        "id": 1295752,
-        "icon": "spell_mage_arcaneorb.jpg",
-        "school": "arcane",
-        "src": "Del'lynar Songwood",
-        "times": [
-         24,
-         76,
-         98,
-         132,
-         152,
-         189
-        ]
-       },
-       {
-        "name": "Runic Tempest",
-        "id": 1296873,
-        "icon": "spell_mage_nethertempest.jpg",
-        "school": "arcane",
-        "src": "Del'lynar Songwood",
-        "times": [
-         26,
-         78,
-         137,
-         191
-        ]
-       },
-       {
-        "name": "Inexorable Advance",
-        "id": 1296945,
-        "icon": "trade_engineering.jpg",
-        "school": "arcane",
-        "src": "Del'lynar Songwood",
-        "times": [
-         42,
-         46,
-         48,
-         50,
-         100,
-         105,
-         106,
-         109,
-         155,
-         159,
-         161,
-         163
-        ]
-       },
-       {
-        "name": "Arcane Cascade",
-        "id": 1295641,
-        "icon": "spell_shadow_teleport.jpg",
-        "school": "arcane",
-        "src": null,
-        "times": [
-         103
-        ],
-        "hitTimed": true,
-        "other": false
-       },
-       {
-        "name": "Overflowing Mana",
-        "id": 1297905,
-        "icon": "ability_mage_netherwindpresence.jpg",
-        "school": "arcane",
-        "src": null,
-        "times": [
-         177
-        ],
-        "hitTimed": true,
-        "other": true
-       },
-       {
-        "name": "Time Stop",
-        "id": 1297966,
-        "icon": "spell_mage_altertime_active.jpg",
-        "school": "arcane",
-        "src": "Del'lynar Songwood",
-        "times": [
-         204
-        ]
-       },
-       {
-        "name": "Open Portal",
-        "id": 1297971,
-        "icon": "spell_arcane_blast.jpg",
-        "school": "arcane",
-        "src": "Del'lynar Songwood",
-        "times": [
-         212
-        ]
-       }
-      ]
-     },
+     "trash": null,
+     "logtl": null,
      "typ": {
-      "at": 1797380555874,
+      "at": 1797484406314,
       "kills": 5,
-      "len": 215,
+      "len": 155,
       "phases": [
        {
         "name": "Full fight",
         "start": 0,
-        "len": 215,
+        "len": 155,
         "rows": [
          {
           "name": "Astral Presence",
@@ -2888,12 +1644,10 @@
           "school": "arcane",
           "src": "Del'lynar Songwood",
           "times": [
-           23.7,
-           44.4,
-           86.2,
-           107.7,
-           143.2,
-           165.2
+           23,
+           45.2,
+           89.3,
+           110.9
           ],
           "seen": 5
          },
@@ -2904,10 +1658,9 @@
           "school": "arcane",
           "src": "Del'lynar Songwood",
           "times": [
-           26.4,
-           48.8,
-           91.8,
-           149.4
+           26.6,
+           48.2,
+           94
           ],
           "seen": 5
          },
@@ -2918,18 +1671,14 @@
           "school": "arcane",
           "src": "Del'lynar Songwood",
           "times": [
-           52.4,
-           56.6,
-           58.6,
-           60.7,
-           109.5,
+           53.5,
+           58.7,
+           61.2,
+           63.8,
            113.8,
-           115.8,
-           117.8,
-           167.6,
-           171.9,
-           173.9,
-           175.9
+           119.1,
+           121.6,
+           124.1
           ],
           "seen": 5
          },
@@ -2940,7 +1689,7 @@
           "school": "arcane",
           "src": "Del'lynar Songwood",
           "times": [
-           204.4
+           145.1
           ],
           "seen": 5
          },
@@ -2951,13 +1700,14 @@
           "school": "arcane",
           "src": "Del'lynar Songwood",
           "times": [
-           211.8
+           151.3
           ],
           "seen": 5
          }
         ]
        }
-      ]
+      ],
+      "pre": false
      }
     },
     "3488": {
@@ -2967,9 +1717,9 @@
       "count": 1
      },
      "week": {
-      "pulls": 0,
+      "pulls": 9,
       "kills": 0,
-      "wipes": 0,
+      "wipes": 9,
       "avgKill": null
      },
      "guild": {
@@ -2979,13 +1729,15 @@
       "best": null
      },
      "top": {
-      "fights": 1,
+      "fights": 2,
+      "pre": true,
+      "at": 1797484349024,
       "comp": {
        "tanks": 1,
        "healers": 3,
        "dps": 6,
-       "melee": 4,
-       "ranged": 2
+       "melee": 4.5,
+       "ranged": 1.5
       },
       "fastest": 505,
       "dmg": [
@@ -2994,22 +1746,11 @@
         "school": "fire",
         "icon": "spell_fire_felrainoffire.jpg",
         "id": 1295722,
-        "pct": 48.2,
-        "avg": 345,
-        "max": 418,
+        "pct": 51.9,
+        "avg": 350,
+        "max": 579,
         "lo": 278,
-        "hi": 418
-       },
-       {
-        "name": "Melee (Umbrinoth)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 19.8,
-        "avg": 758,
-        "max": null,
-        "lo": null,
-        "hi": null
+        "hi": 511
        },
        {
         "name": "Infernal Slash",
@@ -3017,62 +1758,73 @@
         "icon": "spell_fire_felhellfire.jpg",
         "id": 1295687,
         "pct": 18.8,
-        "avg": 1313,
-        "max": 2010,
+        "avg": 1545,
+        "max": 8312,
         "lo": 924,
-        "hi": 2010
+        "hi": 8312
+       },
+       {
+        "name": "Melee (Umbrinoth)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 16.2,
+        "avg": 674,
+        "max": null,
+        "lo": null,
+        "hi": null
        },
        {
         "name": "Fel Blast",
         "school": "fire",
         "icon": "spell_fel_firebolt.jpg",
         "id": 1296422,
-        "pct": 5,
-        "avg": 175,
-        "max": 246,
-        "lo": 46,
-        "hi": 219
-       },
-       {
-        "name": "Mark of Chaos",
-        "school": "fire",
-        "icon": "spell_fire_felrainoffire.jpg",
-        "id": 1295809,
-        "pct": 2.2,
-        "avg": 227,
-        "max": 310,
-        "lo": 212,
-        "hi": 228
+        "pct": 4.9,
+        "avg": 163,
+        "max": 273,
+        "lo": 1,
+        "hi": 273
        },
        {
         "name": "Phase Explosion",
         "school": "fire",
         "icon": "spell_fel_elementaldevastation.jpg",
         "id": 1296425,
-        "pct": 2.1,
-        "avg": 2084,
-        "max": 2800,
+        "pct": 2.5,
+        "avg": 2204,
+        "max": 2843,
         "lo": null,
         "hi": null
+       },
+       {
+        "name": "Mark of Chaos",
+        "school": "fire",
+        "icon": "spell_fire_felrainoffire.jpg",
+        "id": 1295809,
+        "pct": 2.1,
+        "avg": 226,
+        "max": 310,
+        "lo": 170,
+        "hi": 273
        },
        {
         "name": "Mark of Doom",
         "school": "shadow",
         "icon": "ability_warlock_shadowfurytga.jpg",
         "id": 1296053,
-        "pct": 2.1,
-        "avg": 1975,
-        "max": 2387,
-        "lo": 1980,
-        "hi": 2387
+        "pct": 1.9,
+        "avg": 1982,
+        "max": 2784,
+        "lo": 1768,
+        "hi": 2784
        },
        {
         "name": "Melee (Fel Imp)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 0.8,
-        "avg": 765,
+        "pct": 0.6,
+        "avg": 692,
         "max": null,
         "lo": null,
         "hi": null
@@ -3083,18 +1835,18 @@
         "icon": "inv_axe_02.jpg",
         "id": 1,
         "pct": 0.5,
-        "avg": 765,
+        "avg": 652,
         "max": null,
         "lo": null,
         "hi": null
        }
       ],
       "schools": {
-       "fire": 76.8,
-       "physical": 21.1,
-       "shadow": 2.1
+       "fire": 80.5,
+       "physical": 17.5,
+       "shadow": 1.9
       },
-      "tables": 1
+      "tables": 2
      },
      "deadly": null,
      "trash": {
@@ -3738,10 +2490,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 429,
-      "kills": 249,
-      "wipes": 180,
-      "avgKill": 226
+      "pulls": 439,
+      "kills": 260,
+      "wipes": 179,
+      "avgKill": 225
      },
      "guild": {
       "pulls": 11,
@@ -3751,33 +2503,35 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484338109,
       "comp": {
        "tanks": 0.8,
        "healers": 2,
        "dps": 7.2,
-       "melee": 4.1,
-       "ranged": 3.1
+       "melee": 4,
+       "ranged": 3.2
       },
-      "fastest": 137,
+      "fastest": 112,
       "dmg": [
        {
         "name": "Ruinous Blight",
         "school": "nature",
         "icon": "inv_ability_poison_orb.jpg",
         "id": 1292328,
-        "pct": 67.6,
-        "avg": 1690,
-        "max": 3316,
-        "lo": 89,
-        "hi": 3316
+        "pct": 62.2,
+        "avg": 1352,
+        "max": 2261,
+        "lo": 210,
+        "hi": 2261
        },
        {
         "name": "Melee (Broodweaver Arrax)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 22.6,
-        "avg": 903,
+        "pct": 28.4,
+        "avg": 981,
         "max": null,
         "lo": null,
         "hi": null
@@ -3787,19 +2541,18 @@
         "school": "physical",
         "icon": "inv_minespider2_blood.jpg",
         "id": 1292327,
-        "pct": 9.8,
-        "avg": 3292,
-        "max": 4067,
-        "lo": 1365,
-        "hi": 4067
+        "pct": 9.3,
+        "avg": 2608,
+        "max": 3285,
+        "lo": 1033,
+        "hi": 3285
        }
       ],
       "schools": {
-       "nature": 67.6,
-       "physical": 32.4,
-       "holy": 0
+       "nature": 62.2,
+       "physical": 37.7
       },
-      "tables": 9
+      "tables": 10
      },
      "deadly": {
       "at": 1797460765675,
@@ -3826,260 +2579,17 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263560031,
-      "packs": 13,
-      "mobs": [
-       {
-        "name": "Deathvenom Spiderling",
-        "count": 30
-       },
-       {
-        "name": "Deepfrost Spiderling",
-        "count": 15
-       },
-       {
-        "name": "Deathvenom Crawler",
-        "count": 9
-       },
-       {
-        "name": "Deathvenom Spider",
-        "count": 6
-       },
-       {
-        "name": "Deepfrost Weaver",
-        "count": 5
-       },
-       {
-        "name": "Deepscar Wendigo",
-        "count": 4
-       },
-       {
-        "name": "Blistering Carbuncle",
-        "count": 4
-       },
-       {
-        "name": "Deepscar Brute",
-        "count": 2
-       },
-       {
-        "name": "Deepfrost Matriarch",
-        "count": 2
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Melee (Deathvenom Crawler)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 19.2,
-        "avg": 390,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Deathvenom Spiderling)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 13.9,
-        "avg": 393,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Deathvenom Spider)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 13.5,
-        "avg": 391,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Trample",
-        "school": "physical",
-        "icon": "spell_nature_natureswrath.jpg",
-        "id": 5568,
-        "pct": 13.2,
-        "avg": 1718,
-        "max": 2174,
-        "lo": 922,
-        "hi": 2174
-       },
-       {
-        "name": "Melee (Fungal Abomination)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 13,
-        "avg": 388,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Deepfrost Spiderling)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 9.4,
-        "avg": 394,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Frost Breath",
-        "school": "frost",
-        "icon": "spell_frost_frostnova.jpg",
-        "id": 1334651,
-        "pct": 8.3,
-        "avg": 864,
-        "max": 1049,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Poison Charge",
-        "school": "nature",
-        "icon": "spell_nature_corrosivebreath.jpg",
-        "id": 1300429,
-        "pct": 6.3,
-        "avg": 1868,
-        "max": 2750,
-        "lo": 859,
-        "hi": 2750
-       },
-       {
-        "name": "War Stomp",
-        "school": "physical",
-        "icon": "ability_bullrush.jpg",
-        "id": 1300625,
-        "pct": 1.8,
-        "avg": 741,
-        "max": 789,
-        "lo": 692,
-        "hi": 789
-       },
-       {
-        "name": "Cleave",
-        "school": "physical",
-        "icon": "ability_warrior_cleave.jpg",
-        "id": 1300626,
-        "pct": 0.9,
-        "avg": 951,
-        "max": 1257,
-        "lo": 1257,
-        "hi": 1257
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272026565,
-      "from": [
-       "QdxJGLaZMqNm7tB3",
-       25
-      ],
-      "len": 150,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Fixate",
-        "id": 1308207,
-        "icon": "ability_fixated_state_red.jpg",
-        "school": "physical",
-        "src": "Khalith the Dreadspinner",
-        "times": [
-         1,
-         22,
-         43,
-         64,
-         85,
-         106,
-         127,
-         133
-        ]
-       },
-       {
-        "name": "Curative Spores",
-        "id": 1295371,
-        "icon": "creature_sporemushroom.jpg",
-        "school": "physical",
-        "src": "Fungal Abomination",
-        "times": [
-         7,
-         19,
-         21,
-         42,
-         51,
-         61,
-         80,
-         97,
-         107,
-         108,
-         111,
-         112
-        ]
-       },
-       {
-        "name": "Dreadful Pierce",
-        "id": 1292327,
-        "icon": "inv_minespider2_blood.jpg",
-        "school": "physical",
-        "src": "Broodweaver Arrax",
-        "times": [
-         13,
-         30,
-         46,
-         60,
-         76,
-         90,
-         107,
-         123,
-         138
-        ]
-       },
-       {
-        "name": "Ruinous Blight",
-        "id": 1292328,
-        "icon": "inv_ability_poison_orb.jpg",
-        "school": "nature",
-        "src": "Broodweaver Arrax",
-        "times": [
-         20,
-         46,
-         71,
-         97,
-         124
-        ]
-       },
-       {
-        "name": "Coiled Gallows",
-        "id": 1308194,
-        "icon": "inv_misc_web_01.jpg",
-        "school": "physical",
-        "src": "Khalith the Dreadspinner",
-        "times": [
-         131
-        ]
-       }
-      ]
-     },
+     "trash": null,
+     "logtl": null,
      "typ": {
-      "at": 1797380549222,
+      "at": 1797484399557,
       "kills": 5,
-      "len": 150,
+      "len": 138,
       "phases": [
        {
         "name": "Full fight",
         "start": 0,
-        "len": 150,
+        "len": 138,
         "rows": [
          {
           "name": "Fixate",
@@ -4089,13 +2599,12 @@
           "src": "Khalith the Dreadspinner",
           "times": [
            1,
-           22,
-           43.1,
-           64.1,
-           85.1,
-           106.1,
-           127.1,
-           142.8
+           22.1,
+           43,
+           64,
+           83.3,
+           104.4,
+           122
           ],
           "seen": 5
          },
@@ -4104,27 +2613,29 @@
           "id": 1295371,
           "icon": "creature_sporemushroom.jpg",
           "school": "physical",
-          "src": "Fungal Abomination",
+          "src": "Fungal Brute",
           "times": [
-           1.1,
-           18.8,
+           4.6,
+           13.9,
            24,
-           34.1,
-           45.5,
-           51.1,
-           55.2,
-           65.4,
-           69.5,
-           86,
-           87.9,
-           95.1,
-           101.2,
-           111.6,
-           115.3,
-           122.8,
-           131.6,
-           134,
-           135.7
+           32.1,
+           41.1,
+           44.4,
+           47.7,
+           53.6,
+           56.2,
+           59.7,
+           67.8,
+           74.8,
+           73.1,
+           82.8,
+           90.9,
+           92.9,
+           96.6,
+           101.8,
+           104.3,
+           109.7,
+           115.4
           ],
           "seen": 5
          },
@@ -4136,14 +2647,14 @@
           "src": "Broodweaver Arrax",
           "times": [
            12.6,
-           29.1,
-           44.3,
-           59.5,
-           74.8,
-           89.3,
-           104.5,
-           118.5,
-           133.7
+           28.6,
+           43,
+           57.6,
+           73.4,
+           88,
+           105,
+           120.2,
+           136.6
           ],
           "seen": 5
          },
@@ -4156,28 +2667,41 @@
           "times": [
            20.4,
            45.9,
-           71.5,
-           97.1,
-           123.2
+           72.8,
+           98.4,
+           123.7
           ],
           "seen": 5
+         },
+         {
+          "name": "Coiled Gallows",
+          "id": 1308194,
+          "icon": "inv_misc_web_01.jpg",
+          "school": "physical",
+          "src": "Khalith the Dreadspinner",
+          "times": [
+           55,
+           35.3
+          ],
+          "seen": 4
          }
         ]
        }
-      ]
+      ],
+      "pre": false
      }
     },
     "3490": {
      "name": "Sonya Darkhallow",
      "kills": {
-      "at": 1797460723136,
-      "count": 10
+      "at": 1797484288171,
+      "count": 67
      },
      "week": {
-      "pulls": 54,
-      "kills": 0,
-      "wipes": 54,
-      "avgKill": null
+      "pulls": 124,
+      "kills": 2,
+      "wipes": 122,
+      "avgKill": 329
      },
      "guild": {
       "pulls": 0,
@@ -4186,111 +2710,124 @@
       "best": null
      },
      "top": {
-      "fights": 1,
+      "fights": 10,
+      "pre": false,
+      "at": 1797484334375,
       "comp": {
        "tanks": 2,
-       "healers": 2,
-       "dps": 6,
-       "melee": 4,
-       "ranged": 2
+       "healers": 2.2,
+       "dps": 5.8,
+       "melee": 2.5,
+       "ranged": 3.3
       },
-      "fastest": 302,
+      "fastest": 243,
       "dmg": [
        {
         "name": "Deepening Shadows",
         "school": "shadow",
         "icon": "spell_shadow_auraofdarkness.jpg",
         "id": 1293002,
-        "pct": 35.8,
-        "avg": 311,
-        "max": 353,
-        "lo": 275,
-        "hi": 353
-       },
-       {
-        "name": "Fan of Knives",
-        "school": "physical",
-        "icon": "ability_rogue_fanofknives.jpg",
-        "id": 1292396,
-        "pct": 15,
-        "avg": 1723,
-        "max": 2495,
-        "lo": 1117,
-        "hi": 2495
+        "pct": 26.4,
+        "avg": 140,
+        "max": 160,
+        "lo": 114,
+        "hi": 160
        },
        {
         "name": "Melee (Sonya Darkhallow)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 13.6,
-        "avg": 1530,
+        "pct": 19,
+        "avg": 1434,
         "max": null,
         "lo": null,
         "hi": null
-       },
-       {
-        "name": "Shadow Strike",
-        "school": "shadow",
-        "icon": "ability_rogue_shadowstrike.jpg",
-        "id": 1292387,
-        "pct": 13.2,
-        "avg": 1178,
-        "max": 2083,
-        "lo": 428,
-        "hi": 2083
        },
        {
         "name": "Shadow Sphere",
         "school": "shadow",
         "icon": "inv_nullstone_shadow.jpg",
         "id": 1292604,
-        "pct": 12,
-        "avg": 525,
-        "max": 805,
-        "lo": 473,
-        "hi": 640
+        "pct": 14,
+        "avg": 540,
+        "max": 935,
+        "lo": 191,
+        "hi": 913
        },
        {
-        "name": "Melee (Avatar of Vengeance)",
+        "name": "Fan of Knives",
+        "school": "physical",
+        "icon": "ability_rogue_fanofknives.jpg",
+        "id": 1292396,
+        "pct": 13.5,
+        "avg": 1357,
+        "max": 2335,
+        "lo": 990,
+        "hi": 2335
+       },
+       {
+        "name": "Shadow Strike",
         "school": "shadow",
-        "icon": "inv_axe_02.jpg",
-        "id": -32,
-        "pct": 5.1,
-        "avg": 1705,
-        "max": null,
-        "lo": null,
-        "hi": null
+        "icon": "ability_rogue_shadowstrike.jpg",
+        "id": 1292387,
+        "pct": 12.5,
+        "avg": 1178,
+        "max": 2265,
+        "lo": 428,
+        "hi": 2265
        },
        {
         "name": "Mark of the Raven",
         "school": "arcane",
         "icon": "inv_pet_wardenowl.jpg",
         "id": 1310753,
-        "pct": 4.6,
-        "avg": 1652,
-        "max": 1789,
-        "lo": 1478,
-        "hi": 1789
+        "pct": 5.8,
+        "avg": 1660,
+        "max": 1957,
+        "lo": 1351,
+        "hi": 1957
+       },
+       {
+        "name": "Melee (Avatar of Vengeance)",
+        "school": "shadow",
+        "icon": "inv_axe_02.jpg",
+        "id": -32,
+        "pct": 5.2,
+        "avg": 1251,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Shadow Barrage",
+        "school": "shadow",
+        "icon": "spell_holy_circleofrenewal_shadow.jpg",
+        "id": 1305053,
+        "pct": 2.1,
+        "avg": 3515,
+        "max": 3839,
+        "lo": 3021,
+        "hi": 3839
        },
        {
         "name": "Forceful Kick",
         "school": "physical",
         "icon": "ability_monk_roundhousekick.jpg",
         "id": 1292753,
-        "pct": 0.8,
-        "avg": 438,
-        "max": 506,
-        "lo": 190,
-        "hi": 506
+        "pct": 1.2,
+        "avg": 465,
+        "max": 734,
+        "lo": 205,
+        "hi": 734
        }
       ],
       "schools": {
-       "shadow": 66.1,
-       "physical": 29.4,
-       "arcane": 4.6
+       "shadow": 60.4,
+       "physical": 33.7,
+       "arcane": 5.8
       },
-      "tables": 1
+      "tables": 10
      },
      "deadly": {
       "at": 1797399917797,
@@ -4323,598 +2860,9 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797404237578,
-      "packs": 4,
-      "mobs": [
-       {
-        "name": "Vor'danaar Sentinel",
-        "count": 4
-       },
-       {
-        "name": "Vor'danaar Huntress",
-        "count": 4
-       },
-       {
-        "name": "Vor'danaar Sentry",
-        "count": 2
-       },
-       {
-        "name": "Vor'danaar Jailer",
-        "count": 2
-       },
-       {
-        "name": "Vor'danaar Wildkin",
-        "count": 1
-       },
-       {
-        "name": "Vor'danaar Priestess",
-        "count": 1
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Glaive",
-        "school": "physical",
-        "icon": "ability_upgrademoonglaive.jpg",
-        "id": 1300342,
-        "pct": 29.7,
-        "avg": 506,
-        "max": 1291,
-        "lo": 298,
-        "hi": 1291
-       },
-       {
-        "name": "Poisoned Knife",
-        "school": "nature",
-        "icon": "ability_rogue_poisonedknife.jpg",
-        "id": 1300347,
-        "pct": 13.4,
-        "avg": 881,
-        "max": 1437,
-        "lo": 361,
-        "hi": 1437
-       },
-       {
-        "name": "Melee (Vor'danaar Huntress)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 12,
-        "avg": 612,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Shoot",
-        "school": "physical",
-        "icon": "ability_marksmanship.jpg",
-        "id": 1300398,
-        "pct": 10.6,
-        "avg": 630,
-        "max": 1048,
-        "lo": 471,
-        "hi": 1048
-       },
-       {
-        "name": "Melee (Vor'danaar Jailer)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 10.4,
-        "avg": 617,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Vor'danaar Sentinel)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 10.4,
-        "avg": 616,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Mortal Strike",
-        "school": "physical",
-        "icon": "ability_warrior_savageblow.jpg",
-        "id": 1308857,
-        "pct": 4.1,
-        "avg": 2496,
-        "max": 2911,
-        "lo": 1957,
-        "hi": 2911
-       },
-       {
-        "name": "Melee (Vor'danaar Wildkin)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 3.9,
-        "avg": 605,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Rend",
-        "school": "physical",
-        "icon": "ability_gouge.jpg",
-        "id": 1300383,
-        "pct": 3.1,
-        "avg": 1898,
-        "max": 2079,
-        "lo": 1808,
-        "hi": 2079
-       },
-       {
-        "name": "Melee (Vor'danaar Priestess)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 2.3,
-        "avg": 610,
-        "max": null,
-        "lo": null,
-        "hi": null
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797404237026,
-      "from": [
-       "hLmZn2V4GWR6c9Qw",
-       50
-      ],
-      "len": 302,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Forceful Kick",
-        "id": 1292753,
-        "icon": "ability_monk_roundhousekick.jpg",
-        "school": "physical",
-        "src": "Sonya Darkhallow",
-        "times": [
-         16,
-         33,
-         82,
-         102,
-         149,
-         169,
-         213,
-         234,
-         254,
-         275
-        ]
-       },
-       {
-        "name": "Shadow Strike",
-        "id": 1292387,
-        "icon": "ability_rogue_shadowstrike.jpg",
-        "school": "shadow",
-        "src": "Sonya Darkhallow",
-        "times": [
-         17,
-         34,
-         83,
-         104,
-         150,
-         170,
-         214,
-         235,
-         255,
-         276
-        ]
-       },
-       {
-        "name": "Blink",
-        "id": 1292467,
-        "icon": "spell_arcane_blink.jpg",
-        "school": "nature",
-        "src": "Sonya Darkhallow",
-        "times": [
-         20,
-         87,
-         154,
-         218,
-         249,
-         279
-        ]
-       },
-       {
-        "name": "Fan of Knives",
-        "id": 1292396,
-        "icon": "ability_rogue_fanofknives.jpg",
-        "school": "physical",
-        "src": "Sonya Darkhallow",
-        "times": [
-         21,
-         88,
-         155,
-         219,
-         250,
-         280
-        ]
-       },
-       {
-        "name": "Enveloping Shadows",
-        "id": 1292989,
-        "icon": "spell_shadow_auraofdarkness.jpg",
-        "school": "shadow",
-        "src": "Sonya Darkhallow",
-        "times": [
-         44,
-         111,
-         174
-        ]
-       },
-       {
-        "name": "Deepening Shadows",
-        "id": 1293002,
-        "icon": "spell_shadow_auraofdarkness.jpg",
-        "school": "shadow",
-        "src": null,
-        "times": [
-         46,
-         113,
-         176
-        ],
-        "hitTimed": true,
-        "other": false
-       },
-       {
-        "name": "Shadow Barrage",
-        "id": 1305053,
-        "icon": "spell_holy_circleofrenewal_shadow.jpg",
-        "school": "shadow",
-        "src": "Sonya Darkhallow",
-        "times": [
-         51,
-         57,
-         63,
-         118,
-         124,
-         130,
-         181,
-         187,
-         193
-        ]
-       },
-       {
-        "name": "Mark of the Raven",
-        "id": 1308915,
-        "icon": "trade_engineering.jpg",
-        "school": "physical",
-        "src": "Guardian Effigy",
-        "times": [
-         78,
-         81,
-         106,
-         109,
-         110,
-         111,
-         145,
-         148,
-         172,
-         175,
-         209,
-         212,
-         214,
-         237,
-         240,
-         242,
-         248,
-         272,
-         275,
-         281,
-         282,
-         298,
-         301
-        ]
-       },
-       {
-        "name": "[DNT] Line of Sight tracker",
-        "id": 1335551,
-        "icon": "trade_engineering.jpg",
-        "school": "physical",
-        "src": "Guardian Effigy",
-        "times": [
-         78,
-         106,
-         145,
-         172,
-         209,
-         237,
-         272,
-         298
-        ]
-       },
-       {
-        "name": "Shadow Pool",
-        "id": 1305343,
-        "icon": "ability_rogue_envelopingshadows.jpg",
-        "school": "shadow",
-        "src": "Sonya Darkhallow",
-        "times": [
-         92
-        ]
-       },
-       {
-        "name": "Avatar of Vengeance",
-        "id": 1295565,
-        "icon": "trade_engineering.jpg",
-        "school": "physical",
-        "src": "Sonya Darkhallow",
-        "times": [
-         203
-        ]
-       },
-       {
-        "name": "Shadow Sphere",
-        "id": 1292604,
-        "icon": "inv_nullstone_shadow.jpg",
-        "school": "shadow",
-        "src": "Spirit of Vengeance",
-        "times": [
-         210,
-         213,
-         215,
-         217,
-         218,
-         220,
-         222,
-         224,
-         225,
-         226,
-         227,
-         228,
-         229,
-         230,
-         232,
-         233,
-         234,
-         235,
-         237,
-         239,
-         241,
-         244,
-         245,
-         246,
-         247,
-         249,
-         250,
-         251,
-         252,
-         254,
-         255,
-         256,
-         257,
-         258,
-         259,
-         260
-        ]
-       },
-       {
-        "name": "Assimilate",
-        "id": 1292828,
-        "icon": "spell_shadow_burningspirit.jpg",
-        "school": "shadow",
-        "src": "Avatar of Vengeance",
-        "times": [
-         261
-        ]
-       }
-      ]
-     },
-     "typ": {
-      "at": 1797404236512,
-      "kills": 1,
-      "len": 302,
-      "phases": [
-       {
-        "name": "Full fight",
-        "start": 0,
-        "len": 302,
-        "rows": [
-         {
-          "name": "Forceful Kick",
-          "id": 1292753,
-          "icon": "ability_monk_roundhousekick.jpg",
-          "school": "physical",
-          "src": "Sonya Darkhallow",
-          "times": [
-           16.4,
-           33,
-           81.6,
-           102.3,
-           148.5,
-           169.1,
-           213.2,
-           233.8,
-           254.4,
-           275.1
-          ],
-          "seen": 1
-         },
-         {
-          "name": "Shadow Strike",
-          "id": 1292387,
-          "icon": "ability_rogue_shadowstrike.jpg",
-          "school": "shadow",
-          "src": "Sonya Darkhallow",
-          "times": [
-           17.2,
-           34.2,
-           82.8,
-           103.5,
-           149.7,
-           170.3,
-           214.4,
-           235,
-           255.2,
-           276.3
-          ],
-          "seen": 1
-         },
-         {
-          "name": "Blink",
-          "id": 1292467,
-          "icon": "spell_arcane_blink.jpg",
-          "school": "nature",
-          "src": "Sonya Darkhallow",
-          "times": [
-           20.3,
-           87.2,
-           154,
-           217.5,
-           248.7,
-           279
-          ],
-          "seen": 1
-         },
-         {
-          "name": "Fan of Knives",
-          "id": 1292396,
-          "icon": "ability_rogue_fanofknives.jpg",
-          "school": "physical",
-          "src": "Sonya Darkhallow",
-          "times": [
-           21.3,
-           88.2,
-           155,
-           218.5,
-           249.7,
-           280.1
-          ],
-          "seen": 1
-         },
-         {
-          "name": "Enveloping Shadows",
-          "id": 1292989,
-          "icon": "spell_shadow_auraofdarkness.jpg",
-          "school": "shadow",
-          "src": "Sonya Darkhallow",
-          "times": [
-           44,
-           110.9,
-           174.4
-          ],
-          "seen": 1
-         },
-         {
-          "name": "Shadow Barrage",
-          "id": 1305053,
-          "icon": "spell_holy_circleofrenewal_shadow.jpg",
-          "school": "shadow",
-          "src": "Sonya Darkhallow",
-          "times": [
-           51.3,
-           57.4,
-           63.4,
-           118.2,
-           124.2,
-           130.3,
-           180.7,
-           187.3,
-           193.4
-          ],
-          "seen": 1
-         },
-         {
-          "name": "Mark of the Raven",
-          "id": 1308908,
-          "icon": "ability_fixated_state_red.jpg",
-          "school": "physical",
-          "src": "Environment",
-          "times": [
-           78.2,
-           81.2,
-           106.1,
-           109.1,
-           144.6,
-           147.6,
-           172.4,
-           175.4,
-           209.1,
-           212.1,
-           213.7,
-           236.9,
-           239.8,
-           241.7,
-           248.2,
-           272.3,
-           275.3,
-           280.5,
-           282.1,
-           297.6,
-           300.6
-          ],
-          "seen": 1
-         },
-         {
-          "name": "Shadow Pool",
-          "id": 1305343,
-          "icon": "ability_rogue_envelopingshadows.jpg",
-          "school": "shadow",
-          "src": "Sonya Darkhallow",
-          "times": [
-           91.8
-          ],
-          "seen": 1
-         },
-         {
-          "name": "Avatar of Vengeance",
-          "id": 1295565,
-          "icon": "trade_engineering.jpg",
-          "school": "physical",
-          "src": "Sonya Darkhallow",
-          "times": [
-           202.6
-          ],
-          "seen": 1
-         },
-         {
-          "name": "Shadow Sphere",
-          "id": 1292604,
-          "icon": "inv_nullstone_shadow.jpg",
-          "school": "shadow",
-          "src": "Spirit of Vengeance",
-          "times": [
-           210.3,
-           212.7,
-           215.1,
-           216.8,
-           219.6,
-           221.6,
-           224.4,
-           233.3,
-           239,
-           241.4,
-           243.8
-          ],
-          "seen": 1
-         },
-         {
-          "name": "Assimilate",
-          "id": 1292828,
-          "icon": "spell_shadow_burningspirit.jpg",
-          "school": "shadow",
-          "src": "Avatar of Vengeance",
-          "times": [
-           260.7
-          ],
-          "seen": 1
-         }
-        ]
-       }
-      ]
-     }
+     "trash": null,
+     "logtl": null,
+     "typ": null
     },
     "3491": {
      "name": "Chillhowl",
@@ -4924,10 +2872,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 414,
+      "pulls": 413,
       "kills": 351,
-      "wipes": 63,
-      "avgKill": 169
+      "wipes": 62,
+      "avgKill": 167
      },
      "guild": {
       "pulls": 14,
@@ -4937,87 +2885,100 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484344654,
       "comp": {
-       "tanks": 1.4,
+       "tanks": 1.2,
        "healers": 2,
-       "dps": 6.6,
-       "melee": 2.9,
-       "ranged": 3.7
+       "dps": 6.8,
+       "melee": 3.4,
+       "ranged": 3.4
       },
-      "fastest": 109,
+      "fastest": 84,
       "dmg": [
        {
         "name": "Blizzard",
         "school": "frost",
         "icon": "spell_frost_icestorm.jpg",
         "id": 1311628,
-        "pct": 36.4,
-        "avg": 603,
-        "max": 905,
-        "lo": 453,
-        "hi": 905
+        "pct": 30.1,
+        "avg": 515,
+        "max": 797,
+        "lo": 338,
+        "hi": 797
        },
        {
         "name": "Stalagmite Upheaval",
         "school": "frost",
         "icon": "spell_frost_iceshard.jpg",
-        "id": 1302989,
-        "pct": 27.1,
-        "avg": 1543,
-        "max": 2322,
-        "lo": 1116,
-        "hi": 1939
-       },
-       {
-        "name": "Melee (Chillhowl)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 17.8,
-        "avg": 979,
-        "max": null,
-        "lo": null,
-        "hi": null
+        "id": 1305105,
+        "pct": 27.9,
+        "avg": 1275,
+        "max": 1935,
+        "lo": 723,
+        "hi": 1843
        },
        {
         "name": "Rime Slam",
         "school": "frost",
         "icon": "spell_frost_iceclaw.jpg",
         "id": 1302623,
-        "pct": 15.2,
-        "avg": 2089,
-        "max": 3209,
-        "lo": 761,
-        "hi": 3209
+        "pct": 17.8,
+        "avg": 2281,
+        "max": 3517,
+        "lo": 2439,
+        "hi": 3517
+       },
+       {
+        "name": "Melee (Chillhowl)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 16.6,
+        "avg": 888,
+        "max": null,
+        "lo": null,
+        "hi": null
        },
        {
         "name": "Snowlder Toss",
         "school": "frost",
         "icon": "inv_ammo_snowball.jpg",
         "id": 1302846,
-        "pct": 2.7,
+        "pct": 5.5,
         "avg": 3535,
         "max": 3535,
         "lo": 3535,
         "hi": 3535
        },
        {
+        "name": "Furious Smash",
+        "school": "frost",
+        "icon": "ability_deathknight_pillaroffrost.jpg",
+        "id": 1304936,
+        "pct": 1.3,
+        "avg": 2459,
+        "max": 2977,
+        "lo": 1724,
+        "hi": 2977
+       },
+       {
         "name": "Snowdrift",
         "school": "frost",
         "icon": "spell_frost_chillingblast.jpg",
         "id": 1305338,
-        "pct": 0.6,
-        "avg": 1100,
-        "max": 1238,
-        "lo": null,
-        "hi": null
+        "pct": 0.8,
+        "avg": 1193,
+        "max": 1429,
+        "lo": 962,
+        "hi": 1334
        }
       ],
       "schools": {
-       "frost": 82.2,
-       "physical": 17.8
+       "frost": 83.4,
+       "physical": 16.6
       },
-      "tables": 9
+      "tables": 10
      },
      "deadly": {
       "at": 1797460770504,
@@ -5056,344 +3017,17 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263561197,
-      "packs": 26,
-      "mobs": [
-       {
-        "name": "Frost Elemental",
-        "count": 45
-       },
-       {
-        "name": "Deathvenom Spiderling",
-        "count": 20
-       },
-       {
-        "name": "Deepfrost Spiderling",
-        "count": 11
-       },
-       {
-        "name": "Blackmaw Shaman",
-        "count": 9
-       },
-       {
-        "name": "Crystal Revenant",
-        "count": 6
-       },
-       {
-        "name": "Deathvenom Crawler",
-        "count": 6
-       },
-       {
-        "name": "Deepscar Wendigo",
-        "count": 5
-       },
-       {
-        "name": "Blackmaw Warrior",
-        "count": 5
-       },
-       {
-        "name": "Deepscar Brute",
-        "count": 4
-       },
-       {
-        "name": "Legashi Warlock",
-        "count": 4
-       },
-       {
-        "name": "Legashi Spiritcaller",
-        "count": 4
-       },
-       {
-        "name": "Legashi Slayer",
-        "count": 4
-       },
-       {
-        "name": "Blackmaw Ursa",
-        "count": 4
-       },
-       {
-        "name": "Deepfrost Weaver",
-        "count": 4
-       },
-       {
-        "name": "Deathvenom Spider",
-        "count": 4
-       },
-       {
-        "name": "Deepscar Yeti",
-        "count": 3
-       },
-       {
-        "name": "Blackmaw Augur",
-        "count": 3
-       },
-       {
-        "name": "Blackmaw Hunter",
-        "count": 3
-       },
-       {
-        "name": "Blackmaw Defender",
-        "count": 3
-       },
-       {
-        "name": "Deepscar Seer",
-        "count": 2
-       },
-       {
-        "name": "Fel Imp",
-        "count": 2
-       },
-       {
-        "name": "Deepfrost Matriarch",
-        "count": 2
-       },
-       {
-        "name": "Blistering Carbuncle",
-        "count": 2
-       },
-       {
-        "name": "Blackmaw Totemic",
-        "count": 1
-       },
-       {
-        "name": "Fire Nova Totem",
-        "count": 1
-       },
-       {
-        "name": "Blackmaw Avenger",
-        "count": 1
-       },
-       {
-        "name": "Enslaved Felhunter",
-        "count": 1
-       },
-       {
-        "name": "Stone Giant",
-        "count": 1
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Furious Swipes",
-        "school": "physical",
-        "icon": "ability_druid_rake.jpg",
-        "id": 1299778,
-        "pct": 18.2,
-        "avg": 1397,
-        "max": 3501,
-        "lo": 313,
-        "hi": 3501
-       },
-       {
-        "name": "Melee (Frost Elemental)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 16.9,
-        "avg": 450,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Blackmaw Shaman)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 9.2,
-        "avg": 449,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Blackmaw Ursa)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 6.8,
-        "avg": 447,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Deepscar Brute)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 6.1,
-        "avg": 448,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Cleave",
-        "school": "physical",
-        "icon": "ability_warrior_cleave.jpg",
-        "id": 1300626,
-        "pct": 6,
-        "avg": 1199,
-        "max": 1629,
-        "lo": 726,
-        "hi": 1629
-       },
-       {
-        "name": "Melee (Blackmaw Warrior)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 5.5,
-        "avg": 450,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Smash",
-        "school": "physical",
-        "icon": "ability_smash.jpg",
-        "id": 1334648,
-        "pct": 5.4,
-        "avg": 1431,
-        "max": 2544,
-        "lo": 742,
-        "hi": 2544
-       },
-       {
-        "name": "Fire Nova",
-        "school": "fire",
-        "icon": "spell_fire_sealoffire.jpg",
-        "id": 1299910,
-        "pct": 5.3,
-        "avg": 2921,
-        "max": 3363,
-        "lo": 2593,
-        "hi": 3317
-       },
-       {
-        "name": "Frost Breath",
-        "school": "frost",
-        "icon": "spell_frost_frostnova.jpg",
-        "id": 1334651,
-        "pct": 4.5,
-        "avg": 799,
-        "max": 1165,
-        "lo": 613,
-        "hi": 1165
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272027714,
-      "from": [
-       "H4YdfcAtvR7VF1Da",
-       1
-      ],
-      "len": 109,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Rime Slam",
-        "id": 1302623,
-        "icon": "spell_frost_iceclaw.jpg",
-        "school": "frost",
-        "src": "Chillhowl",
-        "times": [
-         9,
-         19,
-         29,
-         51,
-         60,
-         70,
-         80,
-         103
-        ]
-       },
-       {
-        "name": "Stalagmite Upheaval",
-        "id": 1302987,
-        "icon": "spell_frost_iceshard.jpg",
-        "school": "frost",
-        "src": "Chillhowl",
-        "times": [
-         12,
-         22,
-         33,
-         51,
-         60,
-         71,
-         82,
-         101
-        ]
-       },
-       {
-        "name": "Snowlder Toss",
-        "id": 1302770,
-        "icon": "inv_ammo_snowball.jpg",
-        "school": "frost",
-        "src": "Chillhowl",
-        "times": [
-         16,
-         17,
-         56,
-         57,
-         80,
-         81,
-         107,
-         108
-        ]
-       },
-       {
-        "name": "Frigid Squall",
-        "id": 1302882,
-        "icon": "spell_shadow_soulleech_2.jpg",
-        "school": "physical",
-        "src": "Chillhowl",
-        "times": [
-         37,
-         88
-        ]
-       },
-       {
-        "name": "Furious Smash",
-        "id": 1304936,
-        "icon": "ability_deathknight_pillaroffrost.jpg",
-        "school": "frost",
-        "src": "Chillhowl",
-        "times": [
-         48,
-         99
-        ]
-       },
-       {
-        "name": "Snowdrift",
-        "id": 1305338,
-        "icon": "spell_frost_chillingblast.jpg",
-        "school": "frost",
-        "src": "Chillhowl",
-        "times": [
-         49,
-         50,
-         100,
-         101,
-         102,
-         103
-        ]
-       }
-      ]
-     },
+     "trash": null,
+     "logtl": null,
      "typ": {
-      "at": 1797380422953,
+      "at": 1797484395405,
       "kills": 5,
-      "len": 122,
+      "len": 98,
       "phases": [
        {
         "name": "Full fight",
         "start": 0,
-        "len": 122,
+        "len": 98,
         "rows": [
          {
           "name": "Rime Slam",
@@ -5402,16 +3036,14 @@
           "school": "frost",
           "src": "Chillhowl",
           "times": [
-           9.5,
-           19.1,
+           9.4,
+           19.2,
            28.9,
-           41.1,
-           55.7,
-           66.6,
-           76.4,
-           88.5,
-           106.2,
-           116.4
+           39.8,
+           58.1,
+           69.3,
+           80,
+           89.2
           ],
           "seen": 5
          },
@@ -5422,15 +3054,13 @@
           "school": "frost",
           "src": "Chillhowl",
           "times": [
-           11.8,
-           21.9,
-           31.6,
-           52.4,
-           62.1,
-           71.4,
-           82.3,
-           100.6,
-           110.4
+           11.9,
+           21.5,
+           31.2,
+           52.2,
+           61.9,
+           71.6,
+           83.4
           ],
           "seen": 5
          },
@@ -5442,13 +3072,11 @@
           "src": "Chillhowl",
           "times": [
            15.8,
-           17.4,
-           53.4,
-           60.5,
-           79.9,
-           81.4,
-           104.4,
-           110.3
+           36.4,
+           58.3,
+           78.4,
+           82.9,
+           84
           ],
           "seen": 5
          },
@@ -5459,8 +3087,8 @@
           "school": "physical",
           "src": "Chillhowl",
           "times": [
-           39.8,
-           91.3
+           40,
+           91.2
           ],
           "seen": 5
          },
@@ -5471,8 +3099,8 @@
           "school": "frost",
           "src": "Chillhowl",
           "times": [
-           50.2,
-           77.3
+           50.9,
+           53
           ],
           "seen": 4
          },
@@ -5483,14 +3111,14 @@
           "school": "frost",
           "src": "Chillhowl",
           "times": [
-           50.8,
-           102.3
+           51.1
           ],
           "seen": 5
          }
         ]
        }
-      ]
+      ],
+      "pre": false
      }
     }
    }
@@ -5756,10 +3384,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 381,
-      "kills": 331,
-      "wipes": 50,
-      "avgKill": 175
+      "pulls": 376,
+      "kills": 323,
+      "wipes": 53,
+      "avgKill": 179
      },
      "guild": {
       "pulls": 1,
@@ -5769,33 +3397,35 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484363141,
       "comp": {
-       "tanks": 1.5,
-       "healers": 4.1,
-       "dps": 14.4,
-       "melee": 6.1,
-       "ranged": 8.3
+       "tanks": 1.8,
+       "healers": 4,
+       "dps": 14.2,
+       "melee": 6.7,
+       "ranged": 7.5
       },
-      "fastest": 123,
+      "fastest": 103,
       "dmg": [
        {
         "name": "Thorns Aura",
         "school": "nature",
         "icon": "spell_nature_thorns.jpg",
         "id": 1330887,
-        "pct": 50.2,
-        "avg": 130,
-        "max": 210,
-        "lo": 5,
-        "hi": 201
+        "pct": 42.6,
+        "avg": 75,
+        "max": 179,
+        "lo": 6,
+        "hi": 155
        },
        {
         "name": "Melee (Treant)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 18,
-        "avg": 730,
+        "pct": 20.8,
+        "avg": 630,
         "max": null,
         "lo": null,
         "hi": null
@@ -5805,8 +3435,8 @@
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 14.1,
-        "avg": 732,
+        "pct": 15.3,
+        "avg": 642,
         "max": null,
         "lo": null,
         "hi": null
@@ -5816,10 +3446,10 @@
         "school": "nature",
         "icon": "inv_sword_1h_nature_d_01.jpg",
         "id": 1250494,
-        "pct": 11.2,
-        "avg": 4493,
+        "pct": 13.3,
+        "avg": 4026,
         "max": 5694,
-        "lo": 5567,
+        "lo": 4840,
         "hi": 5694
        },
        {
@@ -5827,19 +3457,18 @@
         "school": "nature",
         "icon": "ability_vehicle_electrocharge.jpg",
         "id": 1250396,
-        "pct": 6.6,
-        "avg": 2753,
-        "max": 3643,
-        "lo": 2987,
-        "hi": 3530
+        "pct": 8,
+        "avg": 2182,
+        "max": 3180,
+        "lo": 2443,
+        "hi": 2660
        }
       ],
       "schools": {
-       "nature": 68,
-       "physical": 32.1,
-       "holy": 0
+       "nature": 63.9,
+       "physical": 36.1
       },
-      "tables": 9
+      "tables": 10
      },
      "deadly": {
       "at": 1797460778889,
@@ -5873,210 +3502,8 @@
       ]
      },
      "trash": null,
-     "logtl": {
-      "at": 1797272029799,
-      "from": [
-       "4yvVC9zrKPGBwaNk",
-       1
-      ],
-      "len": 128,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Wild Slash",
-        "id": 1250494,
-        "icon": "inv_sword_1h_nature_d_01.jpg",
-        "school": "nature",
-        "src": "Bandalar, Summit Guardian",
-        "times": [
-         15,
-         34,
-         55,
-         72,
-         93,
-         114
-        ]
-       },
-       {
-        "name": "Savage Guidance",
-        "id": 1289139,
-        "icon": "spell_holy_blessingofagility.jpg",
-        "school": "nature",
-        "src": "Elder Sendariel",
-        "times": [
-         21,
-         25,
-         49,
-         56,
-         58,
-         84,
-         88,
-         112,
-         119,
-         121
-        ]
-       },
-       {
-        "name": "Force of Nature",
-        "id": 1250316,
-        "icon": "spell_nature_naturesblessing.jpg",
-        "school": "physical",
-        "src": "Bandalar, Summit Guardian",
-        "times": [
-         21,
-         22,
-         23,
-         25,
-         27,
-         28,
-         29,
-         30,
-         81,
-         83,
-         84,
-         85,
-         86,
-         87,
-         89,
-         90
-        ]
-       },
-       {
-        "name": "Entangling Roots",
-        "id": 1250381,
-        "icon": "spell_nature_stranglevines.jpg",
-        "school": "physical",
-        "src": "Bandalar, Summit Guardian",
-        "times": [
-         49,
-         110
-        ]
-       },
-       {
-        "name": "Heaven's Wrath",
-        "id": 1250387,
-        "icon": "ability_vehicle_electrocharge.jpg",
-        "school": "physical",
-        "src": "Bandalar, Summit Guardian",
-        "times": [
-         52,
-         112
-        ]
-       },
-       {
-        "name": "Lunar Guidance",
-        "id": 1289135,
-        "icon": "talentspec_druid_balance.jpg",
-        "school": "nature",
-        "src": "Baelin Ashleaf",
-        "times": [
-         59,
-         122
-        ]
-       }
-      ]
-     },
-     "typ": {
-      "at": 1797380560201,
-      "kills": 5,
-      "len": 140,
-      "phases": [
-       {
-        "name": "Full fight",
-        "start": 0,
-        "len": 140,
-        "rows": [
-         {
-          "name": "Wild Slash",
-          "id": 1250494,
-          "icon": "inv_sword_1h_nature_d_01.jpg",
-          "school": "nature",
-          "src": "Bandalar, Summit Guardian",
-          "times": [
-           13.1,
-           33.7,
-           53.2,
-           71.7,
-           93.2,
-           113.6,
-           134.4
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Savage Guidance",
-          "id": 1289139,
-          "icon": "spell_holy_blessingofagility.jpg",
-          "school": "nature",
-          "src": "Elder Sendariel",
-          "times": [
-           16.1,
-           23,
-           34.1,
-           53.3,
-           57.5,
-           79.4,
-           86,
-           102,
-           114.1,
-           118
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Force of Nature",
-          "id": 1250316,
-          "icon": "spell_nature_naturesblessing.jpg",
-          "school": "physical",
-          "src": "Bandalar, Summit Guardian",
-          "times": [
-           20.3,
-           25.4,
-           81.3,
-           29.1
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Lunar Guidance",
-          "id": 1289135,
-          "icon": "talentspec_druid_balance.jpg",
-          "school": "nature",
-          "src": "Baelin Ashleaf",
-          "times": [
-           43.8,
-           111.9
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Entangling Roots",
-          "id": 1250381,
-          "icon": "spell_nature_stranglevines.jpg",
-          "school": "physical",
-          "src": "Bandalar, Summit Guardian",
-          "times": [
-           48.9,
-           109.6
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Heaven's Wrath",
-          "id": 1250387,
-          "icon": "ability_vehicle_electrocharge.jpg",
-          "school": "physical",
-          "src": "Bandalar, Summit Guardian",
-          "times": [
-           51.7,
-           112.2
-          ],
-          "seen": 5
-         }
-        ]
-       }
-      ]
-     }
+     "logtl": null,
+     "typ": null
     },
     "3338": {
      "name": "Old Gloomlurker",
@@ -6086,10 +3513,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 389,
-      "kills": 223,
-      "wipes": 166,
-      "avgKill": 203
+      "pulls": 408,
+      "kills": 236,
+      "wipes": 172,
+      "avgKill": 207
      },
      "guild": {
       "pulls": 2,
@@ -6099,44 +3526,46 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484367071,
       "comp": {
        "tanks": 1.7,
-       "healers": 3.9,
-       "dps": 14.4,
-       "melee": 6.8,
-       "ranged": 7.6
+       "healers": 4.1,
+       "dps": 14.2,
+       "melee": 8,
+       "ranged": 6.2
       },
-      "fastest": 114,
+      "fastest": 96,
       "dmg": [
        {
         "name": "Gruesome Wail",
         "school": "physical",
         "icon": "spell_shadow_deathscream.jpg",
         "id": 1271848,
-        "pct": 41.7,
-        "avg": 1327,
-        "max": 1859,
-        "lo": 529,
-        "hi": 1859
+        "pct": 40.7,
+        "avg": 966,
+        "max": 1267,
+        "lo": 368,
+        "hi": 1267
        },
        {
         "name": "Writhing Agony",
         "school": "nature",
         "icon": "spell_warlock_soulburn.jpg",
         "id": 1271867,
-        "pct": 33.6,
-        "avg": 278,
-        "max": 420,
-        "lo": 183,
-        "hi": 402
+        "pct": 29.8,
+        "avg": 300,
+        "max": 462,
+        "lo": 159,
+        "hi": 462
        },
        {
         "name": "Melee (Old Gloomlurker)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 20.7,
-        "avg": 1690,
+        "pct": 19.8,
+        "avg": 1255,
         "max": null,
         "lo": null,
         "hi": null
@@ -6146,7 +3575,7 @@
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 2,
+        "pct": 8.5,
         "avg": 1264,
         "max": null,
         "lo": null,
@@ -6157,16 +3586,16 @@
         "school": "physical",
         "icon": "ability_kick.jpg",
         "id": 1306438,
-        "pct": 1.9,
-        "avg": 3397,
-        "max": 3928,
-        "lo": 2829,
-        "hi": 3648
+        "pct": 1.2,
+        "avg": 2105,
+        "max": 2514,
+        "lo": 1739,
+        "hi": 2514
        }
       ],
       "schools": {
-       "physical": 66.3,
-       "nature": 33.6
+       "physical": 70.2,
+       "nature": 29.8
       },
       "tables": 10
      },
@@ -6195,217 +3624,9 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263564000,
-      "packs": 3,
-      "mobs": [
-       {
-        "name": "Mistborn Ravager",
-        "count": 3
-       },
-       {
-        "name": "Seeping Wretch",
-        "count": 2
-       },
-       {
-        "name": "Sunless Atrocity",
-        "count": 2
-       },
-       {
-        "name": "Spectral Mauler",
-        "count": 2
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Melee (Mistborn Ravager)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 46.1,
-        "avg": 1149,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Spectral Mauler)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 18.7,
-        "avg": 1142,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Seeping Wretch)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 15.2,
-        "avg": 1132,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Mistrot",
-        "school": "shadow",
-        "icon": "inv_mount_spectralwolf.jpg",
-        "id": 1293928,
-        "pct": 11.9,
-        "avg": 665,
-        "max": 953,
-        "lo": 687,
-        "hi": 687
-       },
-       {
-        "name": "Melee (Sunless Atrocity)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 8.1,
-        "avg": 1095,
-        "max": null,
-        "lo": null,
-        "hi": null
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272030307,
-      "from": [
-       "GxCpwQB94D8jnatZ",
-       19
-      ],
-      "len": 134,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Gruesome Wail",
-        "id": 1271848,
-        "icon": "spell_shadow_deathscream.jpg",
-        "school": "physical",
-        "src": "Old Gloomlurker",
-        "times": [
-         18,
-         38,
-         56,
-         73,
-         109,
-         125
-        ]
-       },
-       {
-        "name": "Beseech the Mists",
-        "id": 1315307,
-        "icon": "ability_vanish.jpg",
-        "school": "physical",
-        "src": "Old Gloomlurker",
-        "times": [
-         33,
-         77,
-         121
-        ]
-       },
-       {
-        "name": "Writhing Agony",
-        "id": 1271868,
-        "icon": "spell_warlock_soulburn.jpg",
-        "school": "physical",
-        "src": "Mist-Forgotten Horror",
-        "times": [
-         33,
-         77,
-         121
-        ]
-       },
-       {
-        "name": "Mournful Blow",
-        "id": 1306438,
-        "icon": "ability_kick.jpg",
-        "school": "physical",
-        "src": "Old Gloomlurker",
-        "times": [
-         35,
-         70,
-         106
-        ]
-       }
-      ]
-     },
-     "typ": {
-      "at": 1797380562439,
-      "kills": 5,
-      "len": 151,
-      "phases": [
-       {
-        "name": "Full fight",
-        "start": 0,
-        "len": 151,
-        "rows": [
-         {
-          "name": "Gruesome Wail",
-          "id": 1271848,
-          "icon": "spell_shadow_deathscream.jpg",
-          "school": "physical",
-          "src": "Old Gloomlurker",
-          "times": [
-           18.2,
-           37.5,
-           55.8,
-           72.8,
-           97.1,
-           119.1,
-           143.1
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Writhing Agony",
-          "id": 1271868,
-          "icon": "spell_warlock_soulburn.jpg",
-          "school": "physical",
-          "src": "Mist-Forgotten Horror",
-          "times": [
-           33.5,
-           77.1,
-           120.8
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Beseech the Mists",
-          "id": 1315307,
-          "icon": "ability_vanish.jpg",
-          "school": "physical",
-          "src": "Old Gloomlurker",
-          "times": [
-           33.5,
-           77.1,
-           120.8
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Mournful Blow",
-          "id": 1306438,
-          "icon": "ability_kick.jpg",
-          "school": "physical",
-          "src": "Old Gloomlurker",
-          "times": [
-           35.2,
-           70.4,
-           105.6
-          ],
-          "seen": 5
-         }
-        ]
-       }
-      ]
-     }
+     "trash": null,
+     "logtl": null,
+     "typ": null
     },
     "3339": {
      "name": "Time-Lost Battalion",
@@ -6415,10 +3636,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 465,
-      "kills": 175,
-      "wipes": 290,
-      "avgKill": 352
+      "pulls": 469,
+      "kills": 193,
+      "wipes": 276,
+      "avgKill": 339
      },
      "guild": {
       "pulls": 4,
@@ -6428,6 +3649,8 @@
      },
      "top": {
       "fights": 10,
+      "pre": true,
+      "at": 1797471425092,
       "comp": {
        "tanks": 2,
        "healers": 4.2,
@@ -7190,15 +4413,15 @@
     "3340": {
      "name": "Sylvestris Dusksong",
      "kills": {
-      "at": 1797460745968,
-      "count": 2301,
+      "at": 1797484315462,
+      "count": 2633,
       "capped": false
      },
      "week": {
-      "pulls": 234,
-      "kills": 134,
-      "wipes": 100,
-      "avgKill": 291
+      "pulls": 251,
+      "kills": 154,
+      "wipes": 97,
+      "avgKill": 287
      },
      "guild": {
       "pulls": 0,
@@ -7208,118 +4431,120 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484393259,
       "comp": {
        "tanks": 1.8,
-       "healers": 4.4,
-       "dps": 13.8,
-       "melee": 6.6,
-       "ranged": 7.2
+       "healers": 4,
+       "dps": 14.2,
+       "melee": 7.1,
+       "ranged": 7.1
       },
-      "fastest": 215,
+      "fastest": 134,
       "dmg": [
        {
         "name": "Ricochet",
         "school": "physical",
         "icon": "inv_ability_darkrangerhunter_blackarrow.jpg",
         "id": 1272758,
-        "pct": 21,
-        "avg": 1322,
-        "max": 1978,
-        "lo": 473,
-        "hi": 1978
+        "pct": 19.6,
+        "avg": 819,
+        "max": 1229,
+        "lo": 154,
+        "hi": 1229
        },
        {
         "name": "Storm Leap",
         "school": "nature",
         "icon": "ability_thunderking_thunderstruck.jpg",
         "id": 1272962,
-        "pct": 17.9,
-        "avg": 2802,
-        "max": 3869,
-        "lo": 2248,
-        "hi": 3869
-       },
-       {
-        "name": "Shoot",
-        "school": "physical",
-        "icon": "ability_marksmanship.jpg",
-        "id": 1272941,
-        "pct": 15.8,
-        "avg": 883,
-        "max": 2299,
-        "lo": 289,
-        "hi": 2299
+        "pct": 18.5,
+        "avg": 1960,
+        "max": 2708,
+        "lo": 1616,
+        "hi": 2708
        },
        {
         "name": "Lightning Aura",
         "school": "nature",
         "icon": "spell_nature_lightning.jpg",
         "id": 1307008,
-        "pct": 13.4,
+        "pct": 16.3,
         "avg": 161,
-        "max": 267,
-        "lo": 6,
-        "hi": 267
+        "max": 269,
+        "lo": 16,
+        "hi": 269
        },
        {
         "name": "Melee (Stormwraith)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 13.3,
-        "avg": 1445,
+        "pct": 13,
+        "avg": 1265,
         "max": null,
         "lo": null,
         "hi": null
+       },
+       {
+        "name": "Shoot",
+        "school": "physical",
+        "icon": "ability_marksmanship.jpg",
+        "id": 1272941,
+        "pct": 11.5,
+        "avg": 542,
+        "max": 1308,
+        "lo": 304,
+        "hi": 1308
        },
        {
         "name": "Rupture",
         "school": "physical",
         "icon": "ability_druid_ravage.jpg",
         "id": 1272982,
-        "pct": 8.2,
+        "pct": 9.5,
         "avg": 330,
-        "max": 1293,
-        "lo": 67,
-        "hi": 1293
+        "max": 1238,
+        "lo": 109,
+        "hi": 1238
        },
        {
         "name": "Charged Shot",
         "school": "physical",
         "icon": "ability_hunter_zenarchery.jpg",
         "id": 1272771,
-        "pct": 5.9,
-        "avg": 3241,
-        "max": 6521,
-        "lo": 1861,
-        "hi": 6521
+        "pct": 6.3,
+        "avg": 3135,
+        "max": 5914,
+        "lo": 2147,
+        "hi": 5914
        },
        {
         "name": "Rain of Arrows",
         "school": "physical",
         "icon": "inv_ammo_arrow_01.jpg",
         "id": 1272606,
-        "pct": 3.3,
-        "avg": 1384,
-        "max": 1692,
-        "lo": 954,
-        "hi": 1692
+        "pct": 4.1,
+        "avg": 1335,
+        "max": 1695,
+        "lo": 745,
+        "hi": 1695
        },
        {
         "name": "Melee (Sylvestris Dusksong)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 1.2,
-        "avg": 1406,
+        "pct": 1.3,
+        "avg": 1177,
         "max": null,
         "lo": null,
         "hi": null
        }
       ],
       "schools": {
-       "physical": 68.7,
-       "nature": 31.3
+       "physical": 65.3,
+       "nature": 34.8
       },
       "tables": 10
      },
@@ -7360,444 +4585,22 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263567364,
-      "packs": 7,
-      "mobs": [
-       {
-        "name": "Howling Matriarch",
-        "count": 3
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Melee (Blackthorne Sentinel)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 31.4,
-        "avg": 1580,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Rain of Arrows",
-        "school": "physical",
-        "icon": "inv_ammo_arrow_01.jpg",
-        "id": 1323243,
-        "pct": 24.5,
-        "avg": 580,
-        "max": 766,
-        "lo": 282,
-        "hi": 766
-       },
-       {
-        "name": "Melee (Blackthorne Ranger)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 18.1,
-        "avg": 1582,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Corrosive Breath",
-        "school": "nature",
-        "icon": "spell_nature_corrosivebreath.jpg",
-        "id": 1294601,
-        "pct": 12.6,
-        "avg": 1921,
-        "max": 2393,
-        "lo": 1799,
-        "hi": 2393
-       },
-       {
-        "name": "Melee (Druid of the Claw)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 7,
-        "avg": 1590,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Druid of the Talon)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 3.1,
-        "avg": 1554,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Shoot",
-        "school": "physical",
-        "icon": "ability_marksmanship.jpg",
-        "id": 1323246,
-        "pct": 1.7,
-        "avg": 469,
-        "max": 1040,
-        "lo": 370,
-        "hi": 1040
-       },
-       {
-        "name": "Wrath",
-        "school": "nature",
-        "icon": "spell_nature_lightning.jpg",
-        "id": 1331071,
-        "pct": 0.8,
-        "avg": 1374,
-        "max": 1492,
-        "lo": null,
-        "hi": null
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272034490,
-      "from": [
-       "qckp28KxvbjN3FRr",
-       66
-      ],
-      "len": 224,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Elune's Grace",
-        "id": 1272804,
-        "icon": "spell_holy_elunesgrace.jpg",
-        "school": "physical",
-        "src": "Stormwraith",
-        "times": [
-         0,
-         46
-        ]
-       },
-       {
-        "name": "Ricochet",
-        "id": 1272758,
-        "icon": "inv_ability_darkrangerhunter_blackarrow.jpg",
-        "school": "physical",
-        "src": "Sylvestris Dusksong",
-        "times": [
-         14,
-         24,
-         34,
-         42,
-         110,
-         119,
-         130,
-         141,
-         154,
-         164,
-         173,
-         186,
-         195,
-         204,
-         217
-        ]
-       },
-       {
-        "name": "Charged Shot",
-        "id": 1272771,
-        "icon": "ability_hunter_zenarchery.jpg",
-        "school": "physical",
-        "src": "Sylvestris Dusksong",
-        "times": [
-         19,
-         38,
-         114,
-         135,
-         152,
-         170,
-         191,
-         210
-        ]
-       },
-       {
-        "name": "Rain of Arrows",
-        "id": 1272606,
-        "icon": "inv_ammo_arrow_01.jpg",
-        "school": "physical",
-        "src": "Sylvestris Dusksong",
-        "times": [
-         26,
-         49,
-         51,
-         148,
-         173,
-         197
-        ]
-       },
-       {
-        "name": "Rupture",
-        "id": 1272982,
-        "icon": "ability_druid_ravage.jpg",
-        "school": "physical",
-        "src": "Stormwraith",
-        "times": [
-         57,
-         68,
-         80,
-         90,
-         100,
-         113,
-         125,
-         136,
-         148,
-         159,
-         169,
-         181,
-         190,
-         201,
-         211,
-         221
-        ]
-       },
-       {
-        "name": "Storm Leap",
-        "id": 1272959,
-        "icon": "ability_thunderking_thunderstruck.jpg",
-        "school": "physical",
-        "src": "Stormwraith",
-        "times": [
-         58,
-         59,
-         74,
-         92,
-         107,
-         108,
-         124,
-         139,
-         140,
-         155,
-         172,
-         187,
-         188,
-         202,
-         204,
-         218,
-         219
-        ]
-       },
-       {
-        "name": "Ruination",
-        "id": 1272973,
-        "icon": "ability_creature_cursed_03.jpg",
-        "school": "shadow",
-        "src": "Stormwraith",
-        "times": [
-         61,
-         86,
-         109,
-         133,
-         156,
-         179,
-         205
-        ]
-       },
-       {
-        "name": "Lightning Aura",
-        "id": 1307007,
-        "icon": "spell_nature_lightning.jpg",
-        "school": "physical",
-        "src": "Stormwraith",
-        "times": [
-         98
-        ]
-       }
-      ]
-     },
-     "typ": {
-      "at": 1797380574114,
-      "kills": 5,
-      "len": 263,
-      "phases": [
-       {
-        "name": "Full fight",
-        "start": 0,
-        "len": 263,
-        "rows": [
-         {
-          "name": "Elune's Grace",
-          "id": 1272804,
-          "icon": "spell_holy_elunesgrace.jpg",
-          "school": "physical",
-          "src": "Stormwraith",
-          "times": [
-           0,
-           56.7
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Ricochet",
-          "id": 1272758,
-          "icon": "inv_ability_darkrangerhunter_blackarrow.jpg",
-          "school": "physical",
-          "src": "Sylvestris Dusksong",
-          "times": [
-           12.1,
-           24,
-           34.8,
-           44.1,
-           109.8,
-           137.2,
-           146.9,
-           161.5,
-           171.2,
-           180.9,
-           192.2,
-           201.6,
-           211.3,
-           222.2,
-           236.8,
-           252.5,
-           264.7
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Charged Shot",
-          "id": 1272771,
-          "icon": "ability_hunter_zenarchery.jpg",
-          "school": "physical",
-          "src": "Sylvestris Dusksong",
-          "times": [
-           16.9,
-           37.1,
-           56.5,
-           134.8,
-           151.8,
-           170,
-           190.2,
-           206.4,
-           222,
-           239.6,
-           261
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Rain of Arrows",
-          "id": 1272606,
-          "icon": "inv_ammo_arrow_01.jpg",
-          "school": "physical",
-          "src": "Sylvestris Dusksong",
-          "times": [
-           49.8,
-           60.6,
-           141,
-           193,
-           214.5,
-           219.8,
-           264.8
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Rupture",
-          "id": 1272982,
-          "icon": "ability_druid_ravage.jpg",
-          "school": "physical",
-          "src": "Stormwraith",
-          "times": [
-           67.6,
-           79.7,
-           90.7,
-           101.6,
-           112.5,
-           124,
-           136.8,
-           148.9,
-           158.2,
-           168.4,
-           180.5,
-           192.7,
-           203.6,
-           214.5,
-           224.3,
-           236,
-           249.8,
-           259.9
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Storm Leap",
-          "id": 1272959,
-          "icon": "ability_thunderking_thunderstruck.jpg",
-          "school": "physical",
-          "src": "Stormwraith",
-          "times": [
-           68.8,
-           83.4,
-           101,
-           116.8,
-           133.8,
-           150.1,
-           165.3,
-           179.9,
-           195.7,
-           211.4,
-           228.4,
-           248.1
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Ruination",
-          "id": 1272973,
-          "icon": "ability_creature_cursed_03.jpg",
-          "school": "shadow",
-          "src": "Stormwraith",
-          "times": [
-           68.8,
-           95.5,
-           118.6,
-           141.7,
-           164.7,
-           187.8,
-           214.5,
-           242.8
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Lightning Aura",
-          "id": 1307007,
-          "icon": "spell_nature_lightning.jpg",
-          "school": "physical",
-          "src": "Stormwraith",
-          "times": [
-           118.6
-          ],
-          "seen": 5
-         }
-        ]
-       }
-      ]
-     }
+     "trash": null,
+     "logtl": null,
+     "typ": null
     },
     "3341": {
      "name": "Anara Chillwind",
      "kills": {
-      "at": 1797460735431,
-      "count": 1772,
+      "at": 1797484303229,
+      "count": 2126,
       "capped": false
      },
      "week": {
-      "pulls": 321,
-      "kills": 100,
-      "wipes": 221,
-      "avgKill": 151
+      "pulls": 347,
+      "kills": 118,
+      "wipes": 229,
+      "avgKill": 157
      },
      "guild": {
       "pulls": 0,
@@ -7807,69 +4610,93 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484377852,
       "comp": {
        "tanks": 1.9,
-       "healers": 4.4,
-       "dps": 13.7,
-       "melee": 6.7,
-       "ranged": 7
+       "healers": 3.7,
+       "dps": 14.4,
+       "melee": 6.9,
+       "ranged": 7.5
       },
-      "fastest": 105,
+      "fastest": 81,
       "dmg": [
-       {
-        "name": "Lunar Mark",
-        "school": "arcane",
-        "icon": "spell_nature_moonglow.jpg",
-        "id": 1271351,
-        "pct": 30.3,
-        "avg": 802,
-        "max": 938,
-        "lo": 644,
-        "hi": 938
-       },
        {
         "name": "Melee (Anara Chillwind)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 25.8,
+        "pct": 28.2,
         "avg": 1506,
         "max": null,
         "lo": null,
         "hi": null
        },
        {
-        "name": "Lunar Cascade",
+        "name": "Lunar Mark",
         "school": "arcane",
-        "icon": "spell_arcane_starfire.jpg",
-        "id": 1294848,
-        "pct": 11.7,
-        "avg": 1483,
-        "max": 1713,
-        "lo": 1263,
-        "hi": 1713
+        "icon": "spell_nature_moonglow.jpg",
+        "id": 1271351,
+        "pct": 25.6,
+        "avg": 695,
+        "max": 822,
+        "lo": 567,
+        "hi": 822
        },
        {
         "name": "Lunar Venting",
         "school": "arcane",
         "icon": "spell_nature_wispsplode.jpg",
         "id": 1271100,
-        "pct": 6.5,
-        "avg": 2006,
-        "max": 2947,
-        "lo": 1386,
-        "hi": 2947
+        "pct": 10.5,
+        "avg": 1351,
+        "max": 1843,
+        "lo": 1146,
+        "hi": 1843
+       },
+       {
+        "name": "Lunar Cascade",
+        "school": "arcane",
+        "icon": "spell_arcane_starfire.jpg",
+        "id": 1294848,
+        "pct": 9,
+        "avg": 1477,
+        "max": 1682,
+        "lo": 1283,
+        "hi": 1682
+       },
+       {
+        "name": "Umbral Mark",
+        "school": "shadow",
+        "icon": "artifactability_balancedruid_newmoon.jpg",
+        "id": 1271352,
+        "pct": 4.9,
+        "avg": 1401,
+        "max": 2030,
+        "lo": 1047,
+        "hi": 2030
+       },
+       {
+        "name": "Starfall",
+        "school": "arcane",
+        "icon": "ability_druid_starfall.jpg",
+        "id": 1294728,
+        "pct": 4.9,
+        "avg": 2262,
+        "max": 3889,
+        "lo": 2228,
+        "hi": 3889
        },
        {
         "name": "Lunar Expulsion",
         "school": "arcane",
         "icon": "spell_mage_arcaneorb_nightborne.jpg",
         "id": 1270830,
-        "pct": 4.6,
-        "avg": 3133,
-        "max": 3642,
-        "lo": 3094,
-        "hi": 3642
+        "pct": 4.5,
+        "avg": 2717,
+        "max": 3787,
+        "lo": 2627,
+        "hi": 3787
        },
        {
         "name": "Umbral Collapse",
@@ -7877,104 +4704,71 @@
         "icon": "inv_engineering_90_blackhole.jpg",
         "id": 1294914,
         "pct": 4.4,
-        "avg": 696,
-        "max": 2680,
-        "lo": 428,
-        "hi": 2680
-       },
-       {
-        "name": "Umbral Mark",
-        "school": "shadow",
-        "icon": "artifactability_balancedruid_newmoon.jpg",
-        "id": 1271352,
-        "pct": 4.2,
-        "avg": 1735,
-        "max": 1936,
-        "lo": 1423,
-        "hi": 1936
-       },
-       {
-        "name": "Singularity",
-        "school": "shadow",
-        "icon": "inv_engineering_90_blackhole.jpg",
-        "id": 1293991,
-        "pct": 3.2,
-        "avg": 242,
-        "max": 296,
-        "lo": 194,
-        "hi": 296
-       },
-       {
-        "name": "Umbral Venting",
-        "school": "shadow",
-        "icon": "ability_warlock_shadowfurytga.jpg",
-        "id": 1271047,
-        "pct": 2.9,
-        "avg": 2313,
-        "max": 2791,
-        "lo": 2791,
-        "hi": 2791
+        "avg": 783,
+        "max": 5613,
+        "lo": 420,
+        "hi": 5613
        },
        {
         "name": "Lunar Fire",
         "school": "arcane",
         "icon": "spell_nature_starfall.jpg",
         "id": 1270650,
-        "pct": 2.4,
-        "avg": 2536,
-        "max": 2852,
-        "lo": 2217,
-        "hi": 2852
+        "pct": 2.8,
+        "avg": 2357,
+        "max": 2859,
+        "lo": 2024,
+        "hi": 2859
        },
        {
         "name": "Collapsing Star",
         "school": "arcane",
         "icon": "spell_nature_wispsplode.jpg",
         "id": 1271414,
-        "pct": 1.5,
-        "avg": 511,
-        "max": 568,
-        "lo": 408,
-        "hi": 568
-       },
-       {
-        "name": "Umbral Fire",
-        "school": "shadow",
-        "icon": "spell_nature_starfall.jpg",
-        "id": 1270651,
-        "pct": 0.8,
-        "avg": 2959,
-        "max": 3124,
-        "lo": 2893,
-        "hi": 3124
+        "pct": 1.8,
+        "avg": 560,
+        "max": 1494,
+        "lo": 417,
+        "hi": 1494
        },
        {
         "name": "Umbral Expulsion",
         "school": "shadow",
         "icon": "spell_shadow_seedofdestruction.jpg",
         "id": 1271008,
-        "pct": 0.7,
-        "avg": 2559,
-        "max": 3876,
-        "lo": 3461,
-        "hi": 3876
+        "pct": 1.3,
+        "avg": 2270,
+        "max": 2756,
+        "lo": 2586,
+        "hi": 2586
        },
        {
-        "name": "Gravity Well",
+        "name": "Umbral Venting",
         "school": "shadow",
-        "icon": "spell_priest_shadoworbs.jpg",
-        "id": 1294928,
-        "pct": 0.5,
-        "avg": 2865,
-        "max": 3126,
-        "lo": null,
-        "hi": null
+        "icon": "ability_warlock_shadowfurytga.jpg",
+        "id": 1271047,
+        "pct": 1.1,
+        "avg": 2442,
+        "max": 3071,
+        "lo": 2791,
+        "hi": 3071
+       },
+       {
+        "name": "Umbral Fire",
+        "school": "shadow",
+        "icon": "spell_nature_starfall.jpg",
+        "id": 1270651,
+        "pct": 1,
+        "avg": 2716,
+        "max": 2889,
+        "lo": 2647,
+        "hi": 2889
        }
       ],
       "schools": {
-       "arcane": 57.5,
-       "physical": 25.8,
-       "shadow": 16.7
+       "physical": 28.2,
+       "arcane": 59.1,
+       "shadow": 12.7
       },
       "tables": 10
      },
@@ -8015,444 +4809,22 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263565429,
-      "packs": 7,
-      "mobs": [
-       {
-        "name": "Elder Frostsaber",
-        "count": 4
-       },
-       {
-        "name": "Frostsaber",
-        "count": 4
-       },
-       {
-        "name": "Priestess of the Moon",
-        "count": 3
-       },
-       {
-        "name": "Ancient Protector",
-        "count": 2
-       },
-       {
-        "name": "Lady Starsong",
-        "count": 1
-       },
-       {
-        "name": "Stone Giant",
-        "count": 1
-       },
-       {
-        "name": "Elder Sendariel",
-        "count": 1
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Cleave",
-        "school": "physical",
-        "icon": "ability_warrior_cleave.jpg",
-        "id": 19632,
-        "pct": 31.8,
-        "avg": 1805,
-        "max": 2424,
-        "lo": 906,
-        "hi": 2424
-       },
-       {
-        "name": "Glaive",
-        "school": "physical",
-        "icon": "ability_upgrademoonglaive.jpg",
-        "id": 1289449,
-        "pct": 14.5,
-        "avg": 611,
-        "max": 1024,
-        "lo": 380,
-        "hi": 1024
-       },
-       {
-        "name": "Melee (Elder Frostsaber)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 13.1,
-        "avg": 753,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Rain of Arrows",
-        "school": "physical",
-        "icon": "inv_ammo_arrow_01.jpg",
-        "id": 1323243,
-        "pct": 6.8,
-        "avg": 590,
-        "max": 706,
-        "lo": 322,
-        "hi": 706
-       },
-       {
-        "name": "Melee (Blackthorne Sentinel)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 6.6,
-        "avg": 753,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Starfall",
-        "school": "arcane",
-        "icon": "ability_druid_starfall.jpg",
-        "id": 1300361,
-        "pct": 6.3,
-        "avg": 1163,
-        "max": 1403,
-        "lo": 1059,
-        "hi": 1403
-       },
-       {
-        "name": "Melee (Blackthorne Huntress)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 5,
-        "avg": 764,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Ancient Protector)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 4.5,
-        "avg": 757,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Sweeping Slam",
-        "school": "physical",
-        "icon": "ability_devour.jpg",
-        "id": 25322,
-        "pct": 3.2,
-        "avg": 1178,
-        "max": 1552,
-        "lo": 702,
-        "hi": 1552
-       },
-       {
-        "name": "Melee (Stone Giant)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 2.9,
-        "avg": 756,
-        "max": null,
-        "lo": null,
-        "hi": null
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272032090,
-      "from": [
-       "KyvkTMb2rCWF3gdL",
-       21
-      ],
-      "len": 123,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Lunar Fire",
-        "id": 1270650,
-        "icon": "spell_nature_starfall.jpg",
-        "school": "arcane",
-        "src": "Anara Chillwind",
-        "times": [
-         10,
-         44
-        ]
-       },
-       {
-        "name": "Lunar Mark",
-        "id": 1271351,
-        "icon": "spell_nature_moonglow.jpg",
-        "school": "arcane",
-        "src": "Anara Chillwind",
-        "times": [
-         15,
-         38
-        ]
-       },
-       {
-        "name": "Collapsing Star",
-        "id": 1271357,
-        "icon": "spell_nature_moonglow.jpg",
-        "school": "arcane",
-        "src": "Anara Chillwind",
-        "times": [
-         17,
-         18,
-         20,
-         21,
-         23,
-         39,
-         40,
-         41,
-         42,
-         45,
-         65,
-         66,
-         67,
-         78,
-         80,
-         81,
-         82,
-         83,
-         84,
-         85,
-         95,
-         115,
-         117,
-         118,
-         119,
-         121
-        ]
-       },
-       {
-        "name": "Starfall",
-        "id": 1286114,
-        "icon": "ability_druid_starfall.jpg",
-        "school": "arcane",
-        "src": "Anara Chillwind",
-        "times": [
-         22,
-         41,
-         59
-        ]
-       },
-       {
-        "name": "Astral Bulwark",
-        "id": 1271632,
-        "icon": "spell_arcane_arcaneresilience.jpg",
-        "school": "arcane",
-        "src": "Anara Chillwind",
-        "times": [
-         62
-        ]
-       },
-       {
-        "name": "Lunar Cascade",
-        "id": 1288388,
-        "icon": "spell_arcane_starfire.jpg",
-        "school": "arcane",
-        "src": "Anara Chillwind",
-        "times": [
-         65
-        ]
-       },
-       {
-        "name": "Umbral Mark",
-        "id": 1271352,
-        "icon": "artifactability_balancedruid_newmoon.jpg",
-        "school": "shadow",
-        "src": "Anara Chillwind",
-        "times": [
-         83,
-         114
-        ]
-       },
-       {
-        "name": "Umbral Collapse",
-        "id": 1271567,
-        "icon": "inv_artifact_powerofthedarkside.jpg",
-        "school": "shadow",
-        "src": "Umbral Void",
-        "times": [
-         85,
-         86,
-         87,
-         89,
-         90,
-         94,
-         95,
-         98,
-         102,
-         104,
-         107,
-         108,
-         117,
-         118,
-         119,
-         120,
-         121,
-         123
-        ]
-       },
-       {
-        "name": "Umbral Fire",
-        "id": 1270651,
-        "icon": "spell_nature_starfall.jpg",
-        "school": "shadow",
-        "src": "Anara Chillwind",
-        "times": [
-         92
-        ]
-       }
-      ]
-     },
-     "typ": {
-      "at": 1797380576217,
-      "kills": 5,
-      "len": 130,
-      "phases": [
-       {
-        "name": "Full fight",
-        "start": 0,
-        "len": 130,
-        "rows": [
-         {
-          "name": "Lunar Fire",
-          "id": 1270650,
-          "icon": "spell_nature_starfall.jpg",
-          "school": "arcane",
-          "src": "Anara Chillwind",
-          "times": [
-           10,
-           43.7
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Lunar Mark",
-          "id": 1271351,
-          "icon": "spell_nature_moonglow.jpg",
-          "school": "arcane",
-          "src": "Anara Chillwind",
-          "times": [
-           13.6,
-           36.3,
-           56.2
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Collapsing Star",
-          "id": 1271357,
-          "icon": "spell_nature_moonglow.jpg",
-          "school": "arcane",
-          "src": "Anara Chillwind",
-          "times": [
-           16.1,
-           20.4,
-           38.2,
-           42.6,
-           61.3,
-           76.2,
-           89.1,
-           103.8,
-           116
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Starfall",
-          "id": 1286114,
-          "icon": "ability_druid_starfall.jpg",
-          "school": "arcane",
-          "src": "Anara Chillwind",
-          "times": [
-           21.4,
-           39.7,
-           57.9
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Astral Bulwark",
-          "id": 1271632,
-          "icon": "spell_arcane_arcaneresilience.jpg",
-          "school": "arcane",
-          "src": "Anara Chillwind",
-          "times": [
-           62.7
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Lunar Cascade",
-          "id": 1288388,
-          "icon": "spell_arcane_starfire.jpg",
-          "school": "arcane",
-          "src": "Anara Chillwind",
-          "times": [
-           65.4
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Umbral Mark",
-          "id": 1271352,
-          "icon": "artifactability_balancedruid_newmoon.jpg",
-          "school": "shadow",
-          "src": "Anara Chillwind",
-          "times": [
-           82.9,
-           114.5
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Umbral Collapse",
-          "id": 1271567,
-          "icon": "inv_artifact_powerofthedarkside.jpg",
-          "school": "shadow",
-          "src": "Umbral Void",
-          "times": [
-           85.8,
-           90.9,
-           117.8,
-           116.5
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Umbral Fire",
-          "id": 1270651,
-          "icon": "spell_nature_starfall.jpg",
-          "school": "shadow",
-          "src": "Anara Chillwind",
-          "times": [
-           92.6,
-           124.5
-          ],
-          "seen": 5
-         }
-        ]
-       }
-      ]
-     }
+     "trash": null,
+     "logtl": null,
+     "typ": null
     },
     "3342": {
      "name": "Elder Minderel",
      "kills": {
-      "at": 1797460739162,
-      "count": 1093,
+      "at": 1797484306996,
+      "count": 1245,
       "capped": false
      },
      "week": {
-      "pulls": 239,
-      "kills": 41,
-      "wipes": 198,
-      "avgKill": 347
+      "pulls": 294,
+      "kills": 46,
+      "wipes": 248,
+      "avgKill": 364
      },
      "guild": {
       "pulls": 0,
@@ -8462,99 +4834,101 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484381674,
       "comp": {
-       "tanks": 1.4,
-       "healers": 4.5,
-       "dps": 14.1,
-       "melee": 7.5,
-       "ranged": 6.6
+       "tanks": 1.6,
+       "healers": 4.1,
+       "dps": 14.3,
+       "melee": 7.4,
+       "ranged": 6.9
       },
-      "fastest": 247,
+      "fastest": 185,
       "dmg": [
        {
         "name": "Moonfire",
         "school": "arcane",
         "icon": "spell_nature_starfall.jpg",
         "id": 1331079,
-        "pct": 45,
-        "avg": 1402,
-        "max": 2849,
-        "lo": 1030,
-        "hi": 2849
+        "pct": 28.5,
+        "avg": 1403,
+        "max": 3471,
+        "lo": 556,
+        "hi": 3471
        },
        {
         "name": "Glaive",
         "school": "physical",
         "icon": "ability_upgrademoonglaive.jpg",
         "id": 1288471,
-        "pct": 11.8,
-        "avg": 577,
-        "max": 1223,
-        "lo": 262,
-        "hi": 1223
-       },
-       {
-        "name": "Melee (Elder Minderel)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 8.4,
-        "avg": 714,
-        "max": null,
-        "lo": null,
-        "hi": null
+        "pct": 14.1,
+        "avg": 557,
+        "max": 1204,
+        "lo": 201,
+        "hi": 1204
        },
        {
         "name": "Debilitate",
         "school": "nature",
         "icon": "spell_shadow_lifedrain02.jpg",
         "id": 1307882,
-        "pct": 7.3,
-        "avg": 639,
+        "pct": 14,
+        "avg": 838,
         "max": 1537,
         "lo": 34,
         "hi": 1537
+       },
+       {
+        "name": "Melee (Elder Minderel)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 13.1,
+        "avg": 838,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Thorns Aura",
+        "school": "nature",
+        "icon": "spell_nature_thorns.jpg",
+        "id": 1288548,
+        "pct": 8,
+        "avg": 90,
+        "max": 119,
+        "lo": 48,
+        "hi": 119
        },
        {
         "name": "Melee (Blackthorne Sentinel)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 7,
-        "avg": 705,
+        "pct": 7.2,
+        "avg": 770,
         "max": null,
         "lo": null,
         "hi": null
        },
        {
-        "name": "Melee (Druid of the Talon)",
+        "name": "Melee (Huntress Aelandra)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 4,
-        "avg": 704,
+        "pct": 3.5,
+        "avg": 812,
         "max": null,
         "lo": null,
         "hi": null
-       },
-       {
-        "name": "Bloom",
-        "school": "nature",
-        "icon": "spell_nature_nullifypoison.jpg",
-        "id": 1288559,
-        "pct": 3.7,
-        "avg": 647,
-        "max": 798,
-        "lo": 557,
-        "hi": 798
        },
        {
         "name": "Melee (Huntress Sylandris)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 3.7,
-        "avg": 708,
+        "pct": 3.3,
+        "avg": 782,
         "max": null,
         "lo": null,
         "hi": null
@@ -8564,19 +4938,19 @@
         "school": "arcane",
         "icon": "ability_druid_cresentburn.jpg",
         "id": 1300821,
-        "pct": 3.3,
-        "avg": 1019,
-        "max": 1617,
-        "lo": 773,
-        "hi": 1617
+        "pct": 3,
+        "avg": 997,
+        "max": 1778,
+        "lo": 822,
+        "hi": 1778
        },
        {
-        "name": "Melee (Huntress Aelandra)",
+        "name": "Melee (Druid of the Talon)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 2.4,
-        "avg": 706,
+        "pct": 2.8,
+        "avg": 695,
         "max": null,
         "lo": null,
         "hi": null
@@ -8584,31 +4958,31 @@
        {
         "name": "Lunar Rage",
         "school": "arcane",
-        "icon": "ability_druid_cresentburn.jpg",
-        "id": 1306811,
-        "pct": 2.3,
-        "avg": 2394,
-        "max": 3653,
-        "lo": 1954,
-        "hi": 3653
+        "icon": "inv_ability_eluneschosendruid_boundlessmoonlight.jpg",
+        "id": 1306794,
+        "pct": 1.4,
+        "avg": 2544,
+        "max": 3163,
+        "lo": 2129,
+        "hi": 3163
        },
        {
-        "name": "Thorns Aura",
+        "name": "Bloom",
         "school": "nature",
-        "icon": "spell_nature_thorns.jpg",
-        "id": 1288548,
-        "pct": 0.9,
-        "avg": 91,
-        "max": 118,
-        "lo": 57,
-        "hi": 118
+        "icon": "spell_nature_nullifypoison.jpg",
+        "id": 1288559,
+        "pct": 1,
+        "avg": 616,
+        "max": 812,
+        "lo": 486,
+        "hi": 703
        }
       ],
       "schools": {
-       "arcane": 50.6,
-       "physical": 37.3,
-       "nature": 11.9,
-       "shadow": 0.2
+       "arcane": 32.9,
+       "physical": 44,
+       "nature": 23,
+       "holy": 0
       },
       "tables": 10
      },
@@ -8649,503 +5023,21 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263565900,
-      "packs": 4,
-      "mobs": [
-       {
-        "name": "Frostsaber",
-        "count": 10
-       },
-       {
-        "name": "Stone Giant",
-        "count": 3
-       },
-       {
-        "name": "Elder Shardtooth",
-        "count": 3
-       },
-       {
-        "name": "Elder Frostsaber",
-        "count": 2
-       },
-       {
-        "name": "Priestess of the Moon",
-        "count": 1
-       },
-       {
-        "name": "Snow Giant",
-        "count": 1
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Frost Aura",
-        "school": "frost",
-        "icon": "spell_frost_frostshock.jpg",
-        "id": 1284377,
-        "pct": 19.4,
-        "avg": 142,
-        "max": 199,
-        "lo": 108,
-        "hi": 199
-       },
-       {
-        "name": "Rain of Arrows",
-        "school": "physical",
-        "icon": "inv_ammo_arrow_01.jpg",
-        "id": 1323243,
-        "pct": 15.5,
-        "avg": 532,
-        "max": 685,
-        "lo": 311,
-        "hi": 685
-       },
-       {
-        "name": "Glaive",
-        "school": "physical",
-        "icon": "ability_upgrademoonglaive.jpg",
-        "id": 1289449,
-        "pct": 13.3,
-        "avg": 481,
-        "max": 766,
-        "lo": 288,
-        "hi": 766
-       },
-       {
-        "name": "Melee (Stone Giant)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 9.3,
-        "avg": 460,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Frostbolt Volley",
-        "school": "frost",
-        "icon": "spell_frost_frostbolt02.jpg",
-        "id": 1289448,
-        "pct": 7.5,
-        "avg": 1535,
-        "max": 1738,
-        "lo": 1386,
-        "hi": 1738
-       },
-       {
-        "name": "Melee (Frostsaber)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 7.4,
-        "avg": 463,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Multi-Shot",
-        "school": "arcane",
-        "icon": "ability_upgrademoonglaive.jpg",
-        "id": 21390,
-        "pct": 5.4,
-        "avg": 460,
-        "max": 585,
-        "lo": 448,
-        "hi": 585
-       },
-       {
-        "name": "Shoot",
-        "school": "physical",
-        "icon": "ability_marksmanship.jpg",
-        "id": 1323246,
-        "pct": 5,
-        "avg": 494,
-        "max": 961,
-        "lo": 333,
-        "hi": 961
-       },
-       {
-        "name": "Cleave",
-        "school": "physical",
-        "icon": "ability_warrior_cleave.jpg",
-        "id": 19632,
-        "pct": 4.3,
-        "avg": 1640,
-        "max": 2212,
-        "lo": 951,
-        "hi": 2212
-       },
-       {
-        "name": "Melee (Blackthorne Huntress)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 4,
-        "avg": 460,
-        "max": null,
-        "lo": null,
-        "hi": null
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272032688,
-      "from": [
-       "khybJGWC69LtK8D3",
-       10
-      ],
-      "len": 294,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Strength of the Moon",
-        "id": 1307848,
-        "icon": "inv_staff_01.jpg",
-        "school": "nature",
-        "src": "Blackthorne Sentinel",
-        "times": [
-         0,
-         1,
-         20,
-         24,
-         26,
-         32,
-         45,
-         46,
-         54,
-         64,
-         66,
-         69,
-         84
-        ]
-       },
-       {
-        "name": "Glaive",
-        "id": 1288471,
-        "icon": "ability_upgrademoonglaive.jpg",
-        "school": "physical",
-        "src": "Huntress Aelandra",
-        "times": [
-         7,
-         8,
-         9,
-         10,
-         11,
-         12,
-         13,
-         15,
-         17,
-         18,
-         19,
-         21,
-         22,
-         23,
-         25,
-         26,
-         27,
-         29,
-         30,
-         33,
-         34,
-         37,
-         39,
-         41,
-         44,
-         46,
-         49,
-         52,
-         54,
-         55,
-         56,
-         59,
-         61,
-         69,
-         72,
-         74,
-         77,
-         79,
-         80,
-         81,
-         83,
-         85,
-         88
-        ]
-       },
-       {
-        "name": "Lucent Beam",
-        "id": 1288490,
-        "icon": "ability_druid_cresentburn.jpg",
-        "school": "arcane",
-        "src": "Huntress Aelandra",
-        "times": [
-         17,
-         49,
-         69
-        ]
-       },
-       {
-        "name": "Lunar Rage",
-        "id": 1306794,
-        "icon": "inv_ability_eluneschosendruid_boundlessmoonlight.jpg",
-        "school": "arcane",
-        "src": "Huntress Sylandris",
-        "times": [
-         32,
-         52
-        ]
-       },
-       {
-        "name": "Debilitate",
-        "id": 1307882,
-        "icon": "spell_shadow_lifedrain02.jpg",
-        "school": "nature",
-        "src": "Druid of the Talon",
-        "times": [
-         36,
-         37,
-         67,
-         68,
-         97,
-         98,
-         127,
-         128
-        ]
-       },
-       {
-        "name": "Crystallize",
-        "id": 1315286,
-        "icon": "spell_frost_ice-shards.jpg",
-        "school": "frost",
-        "src": "Blackthorne Sentinel",
-        "times": [
-         152,
-         193,
-         238,
-         283
-        ]
-       },
-       {
-        "name": "Moonfire",
-        "id": 1331079,
-        "icon": "spell_nature_starfall.jpg",
-        "school": "arcane",
-        "src": "Elder Minderel",
-        "times": [
-         162,
-         189,
-         212,
-         237,
-         260,
-         283
-        ]
-       },
-       {
-        "name": "Cyclone",
-        "id": 1289916,
-        "icon": "ability_druid_cyclone.jpg",
-        "school": "nature",
-        "src": "Elder Minderel",
-        "times": [
-         164,
-         187,
-         211,
-         234,
-         258,
-         281
-        ]
-       },
-       {
-        "name": "Faerie Fire",
-        "id": 1288561,
-        "icon": "spell_nature_faeriefire.jpg",
-        "school": "nature",
-        "src": "Elder Minderel",
-        "times": [
-         166,
-         204,
-         235,
-         266
-        ]
-       },
-       {
-        "name": "Prismatic Affliction",
-        "id": 1286043,
-        "icon": "spell_nature_wispsplodegreen.jpg",
-        "school": "nature",
-        "src": "Elder Minderel",
-        "times": [
-         208,
-         256
-        ]
-       }
-      ]
-     },
-     "typ": {
-      "at": 1797380578452,
-      "kills": 5,
-      "len": 297,
-      "phases": [
-       {
-        "name": "Full fight",
-        "start": 0,
-        "len": 297,
-        "rows": [
-         {
-          "name": "Glaive",
-          "id": 1288471,
-          "icon": "ability_upgrademoonglaive.jpg",
-          "school": "physical",
-          "src": "Huntress Aelandra",
-          "times": [
-           7,
-           9.4,
-           11.4,
-           15,
-           17.1,
-           21.4,
-           24.3,
-           28.7,
-           31.2,
-           33.6,
-           36,
-           38.4,
-           40.5,
-           44.1,
-           46.1,
-           48.6,
-           52.2,
-           54.6,
-           57,
-           69.3,
-           73.2,
-           75.5,
-           76.6,
-           79,
-           85.1,
-           87.5
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Lucent Beam",
-          "id": 1288490,
-          "icon": "ability_druid_cresentburn.jpg",
-          "school": "arcane",
-          "src": "Huntress Aelandra",
-          "times": [
-           16.9,
-           26.3,
-           32.3,
-           48.3,
-           52.8,
-           80.3
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Lunar Rage",
-          "id": 1306794,
-          "icon": "inv_ability_eluneschosendruid_boundlessmoonlight.jpg",
-          "school": "arcane",
-          "src": "Huntress Sylandris",
-          "times": [
-           31.2,
-           57.6
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Debilitate",
-          "id": 1307882,
-          "icon": "spell_shadow_lifedrain02.jpg",
-          "school": "nature",
-          "src": "Druid of the Talon",
-          "times": [
-           36.4,
-           67,
-           97.1,
-           127.2
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Moonfire",
-          "id": 1331079,
-          "icon": "spell_nature_starfall.jpg",
-          "school": "arcane",
-          "src": "Elder Minderel",
-          "times": [
-           161.9,
-           189.1,
-           211,
-           234.1,
-           257.8,
-           282.7
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Cyclone",
-          "id": 1289916,
-          "icon": "ability_druid_cyclone.jpg",
-          "school": "nature",
-          "src": "Elder Minderel",
-          "times": [
-           164.4,
-           187.1,
-           209.4,
-           232.5,
-           255.5,
-           278.6
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Faerie Fire",
-          "id": 1288561,
-          "icon": "spell_nature_faeriefire.jpg",
-          "school": "nature",
-          "src": "Elder Minderel",
-          "times": [
-           166,
-           203.7,
-           235.3,
-           265.6,
-           294.2
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Prismatic Affliction",
-          "id": 1286043,
-          "icon": "spell_nature_wispsplodegreen.jpg",
-          "school": "nature",
-          "src": "Elder Minderel",
-          "times": [
-           200.4,
-           248.2
-          ],
-          "seen": 5
-         }
-        ]
-       }
-      ]
-     }
+     "trash": null,
+     "logtl": null,
+     "typ": null
     },
     "3343": {
      "name": "Tracker Stillwind",
      "kills": {
-      "at": 1797460740201,
-      "count": 590
+      "at": 1797484308167,
+      "count": 775
      },
      "week": {
-      "pulls": 96,
-      "kills": 36,
-      "wipes": 60,
-      "avgKill": 207
+      "pulls": 93,
+      "kills": 39,
+      "wipes": 54,
+      "avgKill": 200
      },
      "guild": {
       "pulls": 0,
@@ -9155,108 +5047,99 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484384964,
       "comp": {
-       "tanks": 2,
-       "healers": 4.8,
-       "dps": 13.2,
-       "melee": 6.5,
-       "ranged": 6.7
+       "tanks": 1.8,
+       "healers": 4.4,
+       "dps": 13.8,
+       "melee": 7.2,
+       "ranged": 6.6
       },
-      "fastest": 200,
+      "fastest": 123,
       "dmg": [
        {
         "name": "Serrated Barb",
         "school": "physical",
         "icon": "ability_hunter_barbedshot.jpg",
         "id": 1287976,
-        "pct": 38.6,
-        "avg": 1487,
-        "max": 3258,
-        "lo": 424,
-        "hi": 3258
-       },
-       {
-        "name": "Biting Chill",
-        "school": "frost",
-        "icon": "spell_frost_arcticwinds.jpg",
-        "id": 1289375,
-        "pct": 27,
-        "avg": 146,
-        "max": 203,
-        "lo": 52,
-        "hi": 203
-       },
-       {
-        "name": "Melee (Tracker Stillwind)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 10.4,
-        "avg": 1173,
-        "max": null,
-        "lo": null,
-        "hi": null
+        "pct": 44.2,
+        "avg": 1046,
+        "max": 2505,
+        "lo": 296,
+        "hi": 2505
        },
        {
         "name": "Burning Blade",
         "school": "fire",
         "icon": "spell_fire_flametounge.jpg",
         "id": 1294269,
-        "pct": 8.7,
-        "avg": 2703,
-        "max": 3827,
-        "lo": 2872,
-        "hi": 3827
+        "pct": 17.2,
+        "avg": 2808,
+        "max": 4467,
+        "lo": 1255,
+        "hi": 3877
        },
        {
-        "name": "Chilling Blade",
-        "school": "frost",
-        "icon": "spell_frost_frostbrand.jpg",
-        "id": 1294273,
-        "pct": 6.2,
-        "avg": 889,
-        "max": 2947,
-        "lo": 151,
-        "hi": 2947
+        "name": "Melee (Tracker Stillwind)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 12.7,
+        "avg": 879,
+        "max": null,
+        "lo": null,
+        "hi": null
        },
        {
         "name": "Multi-Shot",
         "school": "physical",
         "icon": "inv_111_hunter_ability_doubleknock.jpg",
         "id": 1289053,
-        "pct": 3.4,
-        "avg": 1151,
-        "max": 1562,
-        "lo": 446,
-        "hi": 1562
+        "pct": 7.8,
+        "avg": 806,
+        "max": 1127,
+        "lo": 236,
+        "hi": 1127
+       },
+       {
+        "name": "Chilling Blade",
+        "school": "frost",
+        "icon": "spell_frost_frostbrand.jpg",
+        "id": 1294273,
+        "pct": 7.7,
+        "avg": 777,
+        "max": 3242,
+        "lo": 151,
+        "hi": 3242
        },
        {
         "name": "Freezing Trap",
         "school": "frost",
-        "icon": "spell_frost_frostnova.jpg",
-        "id": 1294444,
-        "pct": 3.3,
-        "avg": 256,
-        "max": 2308,
+        "icon": "spell_frost_glacier.jpg",
+        "id": 1294353,
+        "pct": 6.8,
+        "avg": 231,
+        "max": 2197,
         "lo": 169,
-        "hi": 2308
+        "hi": 2197
        },
        {
         "name": "Freezing Arrow",
         "school": "frost",
         "icon": "spell_frost_frostblast.jpg",
         "id": 1288847,
-        "pct": 2.4,
-        "avg": 978,
+        "pct": 3.6,
+        "avg": 999,
         "max": 1302,
-        "lo": 862,
+        "lo": 864,
         "hi": 1302
        }
       ],
       "schools": {
-       "physical": 52.5,
-       "frost": 38.9,
-       "fire": 8.7
+       "physical": 64.9,
+       "fire": 17.2,
+       "frost": 18.1
       },
       "tables": 10
      },
@@ -9297,531 +5180,9 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263566356,
-      "packs": 3,
-      "mobs": [
-       {
-        "name": "Stone Giant",
-        "count": 2
-       },
-       {
-        "name": "Blackthorne Huntress",
-        "count": 2
-       },
-       {
-        "name": "Priestess of the Moon",
-        "count": 2
-       },
-       {
-        "name": "Blackthorne Sentinel",
-        "count": 1
-       },
-       {
-        "name": "Blackthorne Ranger",
-        "count": 1
-       },
-       {
-        "name": "Snow Giant",
-        "count": 1
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Frost Aura",
-        "school": "frost",
-        "icon": "spell_frost_frostshock.jpg",
-        "id": 1284377,
-        "pct": 24,
-        "avg": 142,
-        "max": 199,
-        "lo": 5,
-        "hi": 199
-       },
-       {
-        "name": "Starfall",
-        "school": "arcane",
-        "icon": "ability_druid_starfall.jpg",
-        "id": 1300361,
-        "pct": 14.6,
-        "avg": 1117,
-        "max": 1312,
-        "lo": 1150,
-        "hi": 1312
-       },
-       {
-        "name": "Glaive",
-        "school": "physical",
-        "icon": "ability_upgrademoonglaive.jpg",
-        "id": 1289449,
-        "pct": 14.4,
-        "avg": 590,
-        "max": 924,
-        "lo": 322,
-        "hi": 924
-       },
-       {
-        "name": "Frostbolt Volley",
-        "school": "frost",
-        "icon": "spell_frost_frostbolt02.jpg",
-        "id": 1289448,
-        "pct": 10.2,
-        "avg": 1519,
-        "max": 1702,
-        "lo": 1295,
-        "hi": 1702
-       },
-       {
-        "name": "Melee (Blackthorne Huntress)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 7.2,
-        "avg": 821,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Stone Giant)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 6.7,
-        "avg": 812,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Rain of Arrows",
-        "school": "physical",
-        "icon": "inv_ammo_arrow_01.jpg",
-        "id": 1323243,
-        "pct": 5.7,
-        "avg": 553,
-        "max": 722,
-        "lo": 275,
-        "hi": 722
-       },
-       {
-        "name": "Melee (Priestess of the Moon)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 4.4,
-        "avg": 800,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Blackthorne Sentinel)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 4.4,
-        "avg": 799,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Multi-Shot",
-        "school": "arcane",
-        "icon": "ability_upgrademoonglaive.jpg",
-        "id": 21390,
-        "pct": 3.2,
-        "avg": 443,
-        "max": 543,
-        "lo": 454,
-        "hi": 543
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272033264,
-      "from": [
-       "JD9YPjAzd7g24kcH",
-       5
-      ],
-      "len": 229,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Biting Chill",
-        "id": 1289375,
-        "icon": "spell_frost_arcticwinds.jpg",
-        "school": "frost",
-        "src": "Tracker Stillwind",
-        "times": [
-         0,
-         1,
-         2,
-         3,
-         7,
-         187,
-         188,
-         193,
-         199,
-         206,
-         208
-        ]
-       },
-       {
-        "name": "Serrated Barb",
-        "id": 1287976,
-        "icon": "ability_hunter_barbedshot.jpg",
-        "school": "physical",
-        "src": "Tracker Stillwind",
-        "times": [
-         9,
-         40,
-         73,
-         109,
-         155,
-         175,
-         201
-        ]
-       },
-       {
-        "name": "Multi-Shot",
-        "id": 1293958,
-        "icon": "inv_111_hunter_ability_doubleknock.jpg",
-        "school": "nature",
-        "src": "Tracker Stillwind",
-        "times": [
-         11,
-         12,
-         32,
-         33,
-         104,
-         124,
-         125,
-         195,
-         215,
-         216
-        ]
-       },
-       {
-        "name": "Frosted Armaments",
-        "id": 1294274,
-        "icon": "spell_shaman_unleashweapon_frost.jpg",
-        "school": "frost",
-        "src": "Tracker Stillwind",
-        "times": [
-         46,
-         138,
-         229
-        ]
-       },
-       {
-        "name": "Freezing Arrow",
-        "id": 1288850,
-        "icon": "spell_hunter_exoticmunitions_frozen.jpg",
-        "school": "frost",
-        "src": "Tracker Stillwind",
-        "times": [
-         56,
-         73,
-         91,
-         147,
-         164,
-         183
-        ]
-       },
-       {
-        "name": "Howling Wind",
-        "id": 1285990,
-        "icon": "spell_nature_cyclone.jpg",
-        "school": "physical",
-        "src": "Tracker Stillwind",
-        "times": [
-         60,
-         88,
-         152,
-         181
-        ]
-       },
-       {
-        "name": "[DNT] Gusting Wind",
-        "id": 1335354,
-        "icon": "trade_engineering.jpg",
-        "school": "physical",
-        "src": "Wind",
-        "times": [
-         60,
-         89,
-         152
-        ]
-       },
-       {
-        "name": "Pierce Armor",
-        "id": 1288908,
-        "icon": "ability_warrior_riposte.jpg",
-        "school": "physical",
-        "src": "Tracker Stillwind",
-        "times": [
-         62,
-         84,
-         154,
-         175
-        ]
-       },
-       {
-        "name": "Freezing Trap",
-        "id": 1294444,
-        "icon": "spell_frost_frostnova.jpg",
-        "school": "frost",
-        "src": "Freezing Trap",
-        "times": [
-         62,
-         63,
-         64,
-         65,
-         66,
-         67,
-         87,
-         89,
-         91,
-         92,
-         93,
-         94,
-         95,
-         96,
-         98,
-         99,
-         105,
-         109,
-         122,
-         136,
-         149,
-         151,
-         152,
-         153,
-         154,
-         155,
-         156,
-         157,
-         160,
-         161,
-         162,
-         164,
-         166,
-         167,
-         168,
-         169,
-         170,
-         171,
-         172,
-         173,
-         177,
-         178,
-         180,
-         181,
-         182,
-         183,
-         184,
-         185,
-         186,
-         187,
-         188,
-         189,
-         190,
-         191,
-         193,
-         216,
-         217
-        ]
-       },
-       {
-        "name": "Fiery Armaments",
-        "id": 1294270,
-        "icon": "spell_shaman_unleashweapon_flame.jpg",
-        "school": "fire",
-        "src": "Tracker Stillwind",
-        "times": [
-         92,
-         183
-        ]
-       },
-       {
-        "name": "Enrage",
-        "id": 1288972,
-        "icon": "spell_shadow_unholyfrenzy.jpg",
-        "school": "physical",
-        "src": "Tracker Stillwind",
-        "times": [
-         201
-        ]
-       }
-      ]
-     },
-     "typ": {
-      "at": 1797380580820,
-      "kills": 5,
-      "len": 243,
-      "phases": [
-       {
-        "name": "Full fight",
-        "start": 0,
-        "len": 243,
-        "rows": [
-         {
-          "name": "Biting Chill",
-          "id": 1289375,
-          "icon": "spell_frost_arcticwinds.jpg",
-          "school": "frost",
-          "src": "Tracker Stillwind",
-          "times": [
-           0,
-           6.5,
-           186.6,
-           190.7,
-           196.5,
-           201.5,
-           208.3
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Serrated Barb",
-          "id": 1287976,
-          "icon": "ability_hunter_barbedshot.jpg",
-          "school": "physical",
-          "src": "Tracker Stillwind",
-          "times": [
-           9.8,
-           40.6,
-           73.2,
-           108.4,
-           153.6,
-           174.7,
-           200.5,
-           226.3
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Multi-Shot",
-          "id": 1293958,
-          "icon": "inv_111_hunter_ability_doubleknock.jpg",
-          "school": "nature",
-          "src": "Tracker Stillwind",
-          "times": [
-           11.4,
-           32.1,
-           103.5,
-           124.1,
-           195.6,
-           216.1
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Frosted Armaments",
-          "id": 1294274,
-          "icon": "spell_shaman_unleashweapon_frost.jpg",
-          "school": "frost",
-          "src": "Tracker Stillwind",
-          "times": [
-           46,
-           138.1,
-           230.2
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Freezing Arrow",
-          "id": 1288850,
-          "icon": "spell_hunter_exoticmunitions_frozen.jpg",
-          "school": "frost",
-          "src": "Tracker Stillwind",
-          "times": [
-           56.9,
-           73.9,
-           90.9,
-           146.7,
-           163.7,
-           183.1
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Howling Wind",
-          "id": 1285990,
-          "icon": "spell_nature_cyclone.jpg",
-          "school": "physical",
-          "src": "Tracker Stillwind",
-          "times": [
-           59.9,
-           88.9,
-           152,
-           180.9
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Pierce Armor",
-          "id": 1288908,
-          "icon": "ability_warrior_riposte.jpg",
-          "school": "physical",
-          "src": "Tracker Stillwind",
-          "times": [
-           61.7,
-           83.6,
-           153.8,
-           175.4
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Freezing Trap",
-          "id": 1294444,
-          "icon": "spell_frost_frostnova.jpg",
-          "school": "frost",
-          "src": "Freezing Trap",
-          "times": [
-           66.1,
-           87.2,
-           92.3,
-           125.8,
-           135.3,
-           159.3,
-           182.3,
-           193.7,
-           168,
-           156
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Fiery Armaments",
-          "id": 1294270,
-          "icon": "spell_shaman_unleashweapon_flame.jpg",
-          "school": "fire",
-          "src": "Tracker Stillwind",
-          "times": [
-           92,
-           183.9
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Enrage",
-          "id": 1288972,
-          "icon": "spell_shadow_unholyfrenzy.jpg",
-          "school": "physical",
-          "src": "Tracker Stillwind",
-          "times": [
-           215.5
-          ],
-          "seen": 5
-         }
-        ]
-       }
-      ]
-     }
+     "trash": null,
+     "logtl": null,
+     "typ": null
     },
     "3344": {
      "name": "Ancient of Decay",
@@ -9831,10 +5192,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 430,
-      "kills": 227,
-      "wipes": 203,
-      "avgKill": 213
+      "pulls": 452,
+      "kills": 238,
+      "wipes": 214,
+      "avgKill": 208
      },
      "guild": {
       "pulls": 3,
@@ -9844,22 +5205,24 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484389258,
       "comp": {
-       "tanks": 1.9,
-       "healers": 4.4,
-       "dps": 13.5,
-       "melee": 6.3,
-       "ranged": 7.2
+       "tanks": 1.6,
+       "healers": 4.2,
+       "dps": 14.2,
+       "melee": 7.3,
+       "ranged": 6.9
       },
-      "fastest": 138,
+      "fastest": 77,
       "dmg": [
        {
         "name": "Melee (Ancient of Decay)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 51.6,
-        "avg": 2440,
+        "pct": 40.6,
+        "avg": 1659,
         "max": null,
         "lo": null,
         "hi": null
@@ -9869,49 +5232,38 @@
         "school": "nature",
         "icon": "spell_deathknight_necroticplague.jpg",
         "id": 1258572,
-        "pct": 20.6,
-        "avg": 3440,
-        "max": 5061,
-        "lo": 1367,
-        "hi": 5061
+        "pct": 28.4,
+        "avg": 3075,
+        "max": 4555,
+        "lo": 2616,
+        "hi": 4555
        },
        {
         "name": "Putrid Strike",
         "school": "physical",
         "icon": "ability_smash.jpg",
         "id": 1258277,
-        "pct": 20,
-        "avg": 3663,
-        "max": 4553,
-        "lo": 2406,
-        "hi": 4553
+        "pct": 26,
+        "avg": 3860,
+        "max": 4349,
+        "lo": 3274,
+        "hi": 4346
        },
        {
         "name": "Spore Explosion",
         "school": "nature",
         "icon": "inv_helm_armor_fungarian_d_01_red.jpg",
         "id": 1315458,
-        "pct": 6.9,
-        "avg": 3031,
-        "max": 4110,
-        "lo": 3262,
-        "hi": 3915
-       },
-       {
-        "name": "Wrath",
-        "school": "nature",
-        "icon": "spell_nature_lightning.jpg",
-        "id": 1289530,
-        "pct": 0.7,
-        "avg": 3185,
-        "max": 3254,
-        "lo": null,
-        "hi": null
+        "pct": 4.9,
+        "avg": 1812,
+        "max": 2505,
+        "lo": 1957,
+        "hi": 2349
        }
       ],
       "schools": {
-       "physical": 71.8,
-       "nature": 28.2
+       "physical": 66.6,
+       "nature": 33.3
       },
       "tables": 10
      },
@@ -9940,274 +5292,9 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263566866,
-      "packs": 5,
-      "mobs": [
-       {
-        "name": "Rotting Keeper",
-        "count": 13
-       },
-       {
-        "name": "Druid of the Claw",
-        "count": 11
-       },
-       {
-        "name": "Steelbark Ancient",
-        "count": 4
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Smash",
-        "school": "physical",
-        "icon": "ability_smash.jpg",
-        "id": 1286702,
-        "pct": 35.7,
-        "avg": 2520,
-        "max": 3030,
-        "lo": 2226,
-        "hi": 3030
-       },
-       {
-        "name": "Melee (Druid of the Claw)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 29.7,
-        "avg": 839,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Rotting Keeper)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 14.8,
-        "avg": 838,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Wrath",
-        "school": "nature",
-        "icon": "spell_nature_lightning.jpg",
-        "id": 1289530,
-        "pct": 11.2,
-        "avg": 1919,
-        "max": 2705,
-        "lo": 1697,
-        "hi": 2705
-       },
-       {
-        "name": "Melee (Steelbark Ancient)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 8.5,
-        "avg": 836,
-        "max": null,
-        "lo": null,
-        "hi": null
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272033933,
-      "from": [
-       "tR43grGLWVhqMYTZ",
-       45
-      ],
-      "len": 162,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Putrid Strike",
-        "id": 1258277,
-        "icon": "ability_smash.jpg",
-        "school": "physical",
-        "src": "Ancient of Decay",
-        "times": [
-         8,
-         23,
-         36,
-         50,
-         63,
-         86,
-         97,
-         110,
-         136,
-         150
-        ]
-       },
-       {
-        "name": "Mycosis",
-        "id": 1258747,
-        "icon": "inv_mushroom_09.jpg",
-        "school": "physical",
-        "src": "Ancient of Decay",
-        "times": [
-         10,
-         23,
-         37,
-         50,
-         60,
-         74,
-         87,
-         99,
-         110,
-         122,
-         136,
-         147,
-         159
-        ]
-       },
-       {
-        "name": "Rotting Breath",
-        "id": 1258572,
-        "icon": "spell_deathknight_necroticplague.jpg",
-        "school": "nature",
-        "src": "Ancient of Decay",
-        "times": [
-         16,
-         37,
-         54,
-         73,
-         91,
-         108,
-         135,
-         155
-        ]
-       },
-       {
-        "name": "Spore Explosion",
-        "id": 1315458,
-        "icon": "inv_helm_armor_fungarian_d_01_red.jpg",
-        "school": "nature",
-        "src": "Fungus",
-        "times": [
-         34,
-         35,
-         36,
-         37,
-         38,
-         39,
-         40,
-         41,
-         84,
-         85,
-         86,
-         87,
-         88,
-         89,
-         90,
-         91,
-         133,
-         134,
-         135,
-         136,
-         137,
-         138,
-         139,
-         140
-        ]
-       }
-      ]
-     },
-     "typ": {
-      "at": 1797380569390,
-      "kills": 5,
-      "len": 176,
-      "phases": [
-       {
-        "name": "Full fight",
-        "start": 0,
-        "len": 176,
-        "rows": [
-         {
-          "name": "Putrid Strike",
-          "id": 1258277,
-          "icon": "ability_smash.jpg",
-          "school": "physical",
-          "src": "Ancient of Decay",
-          "times": [
-           8.6,
-           31.7,
-           42.6,
-           56.4,
-           68.2,
-           86,
-           97.3,
-           111.9,
-           133.7,
-           148.4,
-           156.6,
-           170
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Mycosis",
-          "id": 1258747,
-          "icon": "inv_mushroom_09.jpg",
-          "school": "physical",
-          "src": "Ancient of Decay",
-          "times": [
-           12.2,
-           32.8,
-           44.7,
-           56,
-           67.9,
-           82.6,
-           94.9,
-           106.8,
-           119.2,
-           133.4,
-           148.2,
-           160.2,
-           170.5
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Rotting Breath",
-          "id": 1258572,
-          "icon": "spell_deathknight_necroticplague.jpg",
-          "school": "nature",
-          "src": "Ancient of Decay",
-          "times": [
-           15.6,
-           36.2,
-           53.4,
-           72.5,
-           90.7,
-           108.1,
-           134.6,
-           152.2,
-           171.2
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Spore Explosion",
-          "id": 1315458,
-          "icon": "inv_helm_armor_fungarian_d_01_red.jpg",
-          "school": "nature",
-          "src": "Fungus",
-          "times": [
-           30.5,
-           79.4,
-           130.7
-          ],
-          "seen": 5
-         }
-        ]
-       }
-      ]
-     }
+     "trash": null,
+     "logtl": null,
+     "typ": null
     },
     "3345": {
      "name": "Gharalis the Abyssal",
@@ -10217,10 +5304,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 291,
-      "kills": 181,
-      "wipes": 110,
-      "avgKill": 190
+      "pulls": 332,
+      "kills": 195,
+      "wipes": 137,
+      "avgKill": 194
      },
      "guild": {
       "pulls": 2,
@@ -10230,33 +5317,46 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484370406,
       "comp": {
-       "tanks": 1.3,
-       "healers": 4.1,
-       "dps": 14.6,
-       "melee": 7.8,
-       "ranged": 6.8
+       "tanks": 1.7,
+       "healers": 4,
+       "dps": 14.3,
+       "melee": 7.4,
+       "ranged": 6.9
       },
-      "fastest": 92,
+      "fastest": 84,
       "dmg": [
        {
         "name": "Boiling Scream",
         "school": "physical",
         "icon": "ability_ironmaidens_corruptedblood.jpg",
         "id": 1263086,
-        "pct": 67.5,
-        "avg": 238,
-        "max": 1313,
-        "lo": 37,
-        "hi": 1313
+        "pct": 59.5,
+        "avg": 154,
+        "max": 1119,
+        "lo": 36,
+        "hi": 1119
        },
        {
         "name": "Melee (Gharalis the Abyssal)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 11.4,
-        "avg": 1895,
+        "pct": 12.7,
+        "avg": 1516,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Melee (Kathris)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 11.7,
+        "avg": 1630,
         "max": null,
         "lo": null,
         "hi": null
@@ -10266,38 +5366,27 @@
         "school": "shadow",
         "icon": "spell_yorsahj_bloodboil_purple.jpg",
         "id": 1263733,
-        "pct": 8.9,
-        "avg": 1523,
+        "pct": 10.5,
+        "avg": 1363,
         "max": 2047,
-        "lo": 670,
+        "lo": 840,
         "hi": 2047
-       },
-       {
-        "name": "Melee (Kathris)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 7.4,
-        "avg": 1943,
-        "max": null,
-        "lo": null,
-        "hi": null
        },
        {
         "name": "Vicious Bite",
         "school": "physical",
         "icon": "ability_racial_cannibalize.jpg",
         "id": 1263129,
-        "pct": 4.8,
-        "avg": 609,
-        "max": 4670,
-        "lo": 200,
-        "hi": 3661
+        "pct": 5.6,
+        "avg": 374,
+        "max": 3834,
+        "lo": 195,
+        "hi": 3097
        }
       ],
       "schools": {
-       "physical": 91.1,
-       "shadow": 8.9
+       "physical": 89.5,
+       "shadow": 10.5
       },
       "tables": 10
      },
@@ -10338,189 +5427,22 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263564483,
-      "packs": 2,
-      "mobs": [
-       {
-        "name": "Underdusk Frenzy",
-        "count": 5
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Melee (Underdusk Frenzy)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 100,
-        "avg": 3960,
-        "max": null,
-        "lo": null,
-        "hi": null
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272030951,
-      "from": [
-       "mGcAzfN4DRJZTwbx",
-       42
-      ],
-      "len": 95,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Rotting Spit",
-        "id": 1263726,
-        "icon": "spell_shadow_demonicempathy.jpg",
-        "school": "physical",
-        "src": "Gharalis the Abyssal",
-        "times": [
-         11,
-         29,
-         45,
-         46
-        ]
-       },
-       {
-        "name": "Boiling Scream",
-        "id": 1263086,
-        "icon": "ability_ironmaidens_corruptedblood.jpg",
-        "school": "physical",
-        "src": "Gharalis the Abyssal",
-        "times": [
-         14,
-         34
-        ]
-       },
-       {
-        "name": "Reeking Miasma",
-        "id": 1298627,
-        "icon": "ability_creature_poison_01.jpg",
-        "school": "nature",
-        "src": "Gharalis the Abyssal",
-        "times": [
-         14,
-         31,
-         49
-        ]
-       },
-       {
-        "name": "Vicious Bite",
-        "id": 1263129,
-        "icon": "ability_racial_cannibalize.jpg",
-        "school": "physical",
-        "src": "Gharalis the Abyssal",
-        "times": [
-         20,
-         42
-        ]
-       },
-       {
-        "name": "Piercing Wail",
-        "id": 1287735,
-        "icon": "spell_shadow_psychicscream.jpg",
-        "school": "physical",
-        "src": "Kathris",
-        "times": [
-         84
-        ]
-       }
-      ]
-     },
-     "typ": {
-      "at": 1797380564798,
-      "kills": 5,
-      "len": 104,
-      "phases": [
-       {
-        "name": "Full fight",
-        "start": 0,
-        "len": 104,
-        "rows": [
-         {
-          "name": "Rotting Spit",
-          "id": 1263726,
-          "icon": "spell_shadow_demonicempathy.jpg",
-          "school": "physical",
-          "src": "Gharalis the Abyssal",
-          "times": [
-           11.3,
-           20.5,
-           31.1,
-           36.7,
-           40.3,
-           49.3,
-           54.2
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Boiling Scream",
-          "id": 1263086,
-          "icon": "ability_ironmaidens_corruptedblood.jpg",
-          "school": "physical",
-          "src": "Gharalis the Abyssal",
-          "times": [
-           13.9,
-           46.7
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Reeking Miasma",
-          "id": 1298627,
-          "icon": "ability_creature_poison_01.jpg",
-          "school": "nature",
-          "src": "Gharalis the Abyssal",
-          "times": [
-           14.6,
-           34.9,
-           52
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Vicious Bite",
-          "id": 1263129,
-          "icon": "ability_racial_cannibalize.jpg",
-          "school": "physical",
-          "src": "Gharalis the Abyssal",
-          "times": [
-           20.4,
-           41
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Piercing Wail",
-          "id": 1287735,
-          "icon": "spell_shadow_psychicscream.jpg",
-          "school": "physical",
-          "src": "Kathris",
-          "times": [
-           93.2
-          ],
-          "seen": 5
-         }
-        ]
-       }
-      ]
-     }
+     "trash": null,
+     "logtl": null,
+     "typ": null
     },
     "3346": {
      "name": "Kathris the Haunted",
      "kills": {
-      "at": 1797460729247,
-      "count": 1859,
+      "at": 1797484295864,
+      "count": 2238,
       "capped": false
      },
      "week": {
-      "pulls": 556,
-      "kills": 138,
-      "wipes": 418,
-      "avgKill": 232
+      "pulls": 588,
+      "kills": 155,
+      "wipes": 433,
+      "avgKill": 228
      },
      "guild": {
       "pulls": 5,
@@ -10530,96 +5452,87 @@
      },
      "top": {
       "fights": 10,
+      "pre": false,
+      "at": 1797484374022,
       "comp": {
        "tanks": 1.5,
-       "healers": 2.7,
-       "dps": 15.8,
-       "melee": 7.9,
-       "ranged": 7.9
+       "healers": 3.3,
+       "dps": 15.2,
+       "melee": 8.6,
+       "ranged": 6.6
       },
-      "fastest": 148,
+      "fastest": 101,
       "dmg": [
        {
         "name": "Haunt",
         "school": "shadow",
         "icon": "ability_warlock_haunt.jpg",
         "id": 1269554,
-        "pct": 45,
-        "avg": 533,
-        "max": 902,
-        "lo": 241,
-        "hi": 790
-       },
-       {
-        "name": "Tortured Mind",
-        "school": "shadow",
-        "icon": "spell_shadow_possession.jpg",
-        "id": 1289435,
-        "pct": 16.7,
-        "avg": 1733,
-        "max": 2971,
-        "lo": 2667,
-        "hi": 2667
-       },
-       {
-        "name": "Melee (Kathris)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 13.9,
-        "avg": 1769,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Shrouding Bolt",
-        "school": "shadow",
-        "icon": "spell_shadow_shadowbolt.jpg",
-        "id": 1269404,
-        "pct": 12.1,
-        "avg": 3112,
-        "max": 7605,
-        "lo": 978,
-        "hi": 7605
+        "pct": 36.9,
+        "avg": 522,
+        "max": 892,
+        "lo": 235,
+        "hi": 892
        },
        {
         "name": "Shadow Vent",
         "school": "shadow",
         "icon": "ability_rogue_envelopingshadows.jpg",
         "id": 1289433,
-        "pct": 8.5,
-        "avg": 648,
-        "max": 828,
+        "pct": 21.9,
+        "avg": 647,
+        "max": 869,
         "lo": 468,
-        "hi": 828
+        "hi": 869
+       },
+       {
+        "name": "Melee (Kathris)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 14.3,
+        "avg": 1826,
+        "max": null,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Tortured Mind",
+        "school": "shadow",
+        "icon": "spell_shadow_possession.jpg",
+        "id": 1289435,
+        "pct": 10.2,
+        "avg": 1218,
+        "max": 1800,
+        "lo": 917,
+        "hi": 1800
+       },
+       {
+        "name": "Shrouding Bolt",
+        "school": "shadow",
+        "icon": "spell_shadow_shadowbolt.jpg",
+        "id": 1269404,
+        "pct": 8.6,
+        "avg": 2723,
+        "max": 8125,
+        "lo": 968,
+        "hi": 8125
        },
        {
         "name": "Aura of Fear",
         "school": "shadow",
         "icon": "spell_shadow_possession.jpg",
         "id": 1294620,
-        "pct": 2.7,
-        "avg": 672,
+        "pct": 8.1,
+        "avg": 597,
         "max": 827,
-        "lo": 515,
+        "lo": 233,
         "hi": 827
-       },
-       {
-        "name": "Malady",
-        "school": "shadow",
-        "icon": "ability_rogue_envelopingshadows.jpg",
-        "id": 1270427,
-        "pct": 1.1,
-        "avg": 485,
-        "max": 726,
-        "lo": 412,
-        "hi": 550
        }
       ],
       "schools": {
-       "shadow": 86.1,
-       "physical": 13.9
+       "shadow": 85.7,
+       "physical": 14.3
       },
       "tables": 10
      },
@@ -10660,380 +5573,15 @@
        }
       ]
      },
-     "trash": {
-      "at": 1797263564950,
-      "packs": 6,
-      "mobs": [
-       {
-        "name": "Blackthorne Sentinel",
-        "count": 6
-       },
-       {
-        "name": "Blackthorne Ranger",
-        "count": 4
-       },
-       {
-        "name": "Druid of the Talon",
-        "count": 3
-       },
-       {
-        "name": "Priestess of the Moon",
-        "count": 2
-       },
-       {
-        "name": "Stone Giant",
-        "count": 2
-       },
-       {
-        "name": "Blackthorne Huntress",
-        "count": 2
-       },
-       {
-        "name": "Elder Nightsaber",
-        "count": 1
-       },
-       {
-        "name": "Ancient Protector",
-        "count": 1
-       }
-      ],
-      "dmg": [
-       {
-        "name": "Melee (Druid of the Claw)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 23.4,
-        "avg": 895,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Blackthorne Sentinel)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 16.1,
-        "avg": 902,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Rain of Arrows",
-        "school": "physical",
-        "icon": "inv_ammo_arrow_01.jpg",
-        "id": 1323243,
-        "pct": 14.5,
-        "avg": 615,
-        "max": 701,
-        "lo": 477,
-        "hi": 701
-       },
-       {
-        "name": "Glaive",
-        "school": "physical",
-        "icon": "ability_upgrademoonglaive.jpg",
-        "id": 1289449,
-        "pct": 10.9,
-        "avg": 546,
-        "max": 917,
-        "lo": 265,
-        "hi": 917
-       },
-       {
-        "name": "Melee (Stone Giant)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 7.4,
-        "avg": 898,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Starfall",
-        "school": "arcane",
-        "icon": "ability_druid_starfall.jpg",
-        "id": 1300361,
-        "pct": 5.9,
-        "avg": 1126,
-        "max": 1277,
-        "lo": 1182,
-        "hi": 1277
-       },
-       {
-        "name": "Melee (Dryad)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 5.9,
-        "avg": 905,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Blackthorne Huntress)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
-        "pct": 4.6,
-        "avg": 881,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Shoot",
-        "school": "physical",
-        "icon": "ability_marksmanship.jpg",
-        "id": 1323246,
-        "pct": 3.7,
-        "avg": 399,
-        "max": 720,
-        "lo": 307,
-        "hi": 720
-       },
-       {
-        "name": "Wrath",
-        "school": "nature",
-        "icon": "spell_nature_lightning.jpg",
-        "id": 1331071,
-        "pct": 3.4,
-        "avg": 1542,
-        "max": 1884,
-        "lo": 1531,
-        "hi": 1884
-       }
-      ]
-     },
-     "logtl": {
-      "at": 1797272031455,
-      "from": [
-       "jCnXpDbV3LMGqhx6",
-       51
-      ],
-      "len": 155,
-      "phases": [],
-      "rows": [
-       {
-        "name": "Shrouding Bolt",
-        "id": 1269404,
-        "icon": "spell_shadow_shadowbolt.jpg",
-        "school": "shadow",
-        "src": "Kathris",
-        "times": [
-         7
-        ]
-       },
-       {
-        "name": "Shriek",
-        "id": 1269546,
-        "icon": "spell_shadow_deathsembrace.jpg",
-        "school": "shadow",
-        "src": "Kathris",
-        "times": [
-         7,
-         16,
-         28,
-         68,
-         117
-        ]
-       },
-       {
-        "name": "Tortured Mind",
-        "id": 1289435,
-        "icon": "spell_shadow_possession.jpg",
-        "school": "shadow",
-        "src": "Kathris",
-        "times": [
-         18
-        ]
-       },
-       {
-        "name": "Haunt",
-        "id": 1269872,
-        "icon": "ability_warlock_haunt.jpg",
-        "school": "shadow",
-        "src": "Kathris",
-        "times": [
-         22,
-         76,
-         125
-        ]
-       },
-       {
-        "name": "Soul Tether",
-        "id": 1270498,
-        "icon": "inv_shadowflame_orb.jpg",
-        "school": "shadow",
-        "src": "Kathris",
-        "times": [
-         38,
-         87,
-         137
-        ]
-       },
-       {
-        "name": "Birth",
-        "id": 26586,
-        "icon": "temp.jpg",
-        "school": "physical",
-        "src": "Fragmented Soul",
-        "times": [
-         43,
-         92,
-         143
-        ]
-       },
-       {
-        "name": "Soul Vigor",
-        "id": 1270187,
-        "icon": "inv_shadowflame_nova.jpg",
-        "school": "physical",
-        "src": "Kathris",
-        "times": [
-         45,
-         94,
-         144,
-         145
-        ]
-       },
-       {
-        "name": "Shadow Vent",
-        "id": 1289433,
-        "icon": "ability_rogue_envelopingshadows.jpg",
-        "school": "shadow",
-        "src": "Kathris",
-        "times": [
-         46,
-         47,
-         95,
-         96,
-         97,
-         98,
-         142,
-         146,
-         148
-        ]
-       }
-      ]
-     },
-     "typ": {
-      "at": 1797380566974,
-      "kills": 5,
-      "len": 183,
-      "phases": [
-       {
-        "name": "Full fight",
-        "start": 0,
-        "len": 183,
-        "rows": [
-         {
-          "name": "Shrouding Bolt",
-          "id": 1269404,
-          "icon": "spell_shadow_shadowbolt.jpg",
-          "school": "shadow",
-          "src": "Kathris",
-          "times": [
-           6.5,
-           33.5,
-           116.9
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Tortured Mind",
-          "id": 1289435,
-          "icon": "spell_shadow_possession.jpg",
-          "school": "shadow",
-          "src": "Kathris",
-          "times": [
-           16,
-           112.4
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Haunt",
-          "id": 1269872,
-          "icon": "ability_warlock_haunt.jpg",
-          "school": "shadow",
-          "src": "Kathris",
-          "times": [
-           22.3,
-           81.5,
-           132.5
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Soul Tether",
-          "id": 1270498,
-          "icon": "inv_shadowflame_orb.jpg",
-          "school": "shadow",
-          "src": "Kathris",
-          "times": [
-           44.1,
-           96.4,
-           155.1
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Birth",
-          "id": 26586,
-          "icon": "temp.jpg",
-          "school": "physical",
-          "src": "Fragmented Soul",
-          "times": [
-           47.5,
-           106.8,
-           163.9
-          ],
-          "seen": 4
-         },
-         {
-          "name": "Soul Vigor",
-          "id": 1270187,
-          "icon": "inv_shadowflame_nova.jpg",
-          "school": "physical",
-          "src": "Kathris",
-          "times": [
-           51.3,
-           103.8,
-           161.9
-          ],
-          "seen": 5
-         },
-         {
-          "name": "Shadow Vent",
-          "id": 1289433,
-          "icon": "ability_rogue_envelopingshadows.jpg",
-          "school": "shadow",
-          "src": "Kathris",
-          "times": [
-           52.1,
-           94.9,
-           142,
-           145.5,
-           153.5
-          ],
-          "seen": 5
-         }
-        ]
-       }
-      ]
-     }
+     "trash": null,
+     "logtl": null,
+     "typ": null
     },
     "3347": {
      "name": "Council of Thorns",
      "kills": {
-      "at": 1797460746773,
-      "count": 247
+      "at": 1797484316699,
+      "count": 372
      },
      "week": {
       "pulls": 120,
@@ -11049,6 +5597,8 @@
      },
      "top": {
       "fights": 10,
+      "pre": true,
+      "at": 1797471416584,
       "comp": {
        "tanks": 3.7,
        "healers": 4.7,
@@ -12053,8 +6603,8 @@
     "3348": {
      "name": "Nythus the Dreambound",
      "kills": {
-      "at": 1797460747566,
-      "count": 219
+      "at": 1797484317719,
+      "count": 309
      },
      "week": {
       "pulls": 23,
@@ -12070,6 +6620,8 @@
      },
      "top": {
       "fights": 10,
+      "pre": true,
+      "at": 1797471420362,
       "comp": {
        "tanks": 2,
        "healers": 4.9,
@@ -12399,14 +6951,14 @@
     "3349": {
      "name": "The Wild King",
      "kills": {
-      "at": 1797460748732,
-      "count": 71
+      "at": 1797484318920,
+      "count": 169
      },
      "week": {
-      "pulls": 12,
-      "kills": 5,
+      "pulls": 13,
+      "kills": 6,
       "wipes": 7,
-      "avgKill": 322
+      "avgKill": 300
      },
      "guild": {
       "pulls": 0,
@@ -12416,6 +6968,8 @@
      },
      "top": {
       "fights": 10,
+      "pre": true,
+      "at": 1797471430607,
       "comp": {
        "tanks": 2.1,
        "healers": 5.2,
@@ -12953,10 +7507,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 630,
-      "kills": 350,
-      "wipes": 280,
-      "avgKill": 636
+      "pulls": 639,
+      "kills": 356,
+      "wipes": 283,
+      "avgKill": 623
      },
      "guild": {
       "pulls": 1,
@@ -12966,6 +7520,8 @@
      },
      "top": {
       "fights": 10,
+      "pre": true,
+      "at": 1797471436681,
       "comp": {
        "tanks": 2.8,
        "healers": 7.4,
@@ -13704,7 +8260,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 867
+  "left": 193.98000000000002
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
