@@ -1,5 +1,5 @@
 {
- "updated": 1797484851,
+ "updated": 1797488345,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -4220,33 +4220,39 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797399917797,
-      "wipes": 3,
+      "at": 1797488349397,
+      "wipes": 10,
       "cut": 2,
       "spells": [
-       {
-        "name": "Deepening Shadows",
-        "icon": "spell_shadow_auraofdarkness.jpg",
-        "school": "shadow",
-        "deaths": 2
-       },
        {
         "name": "Shadow Barrage",
         "icon": "spell_holy_circleofrenewal_shadow.jpg",
         "school": "shadow",
-        "deaths": 2
+        "deaths": 7
        },
        {
-        "name": "Shadow Strike",
-        "icon": "ability_rogue_shadowstrike.jpg",
+        "name": "Shadow Sphere",
+        "icon": "inv_nullstone_shadow.jpg",
         "school": "shadow",
-        "deaths": 1
+        "deaths": 4
        },
        {
-        "name": "Fan of Knives",
-        "icon": "ability_rogue_fanofknives.jpg",
-        "school": "physical",
-        "deaths": 1
+        "name": "Shadow Pool",
+        "icon": "ability_rogue_envelopingshadows.jpg",
+        "school": "shadow",
+        "deaths": 3
+       },
+       {
+        "name": "Deepening Shadows",
+        "icon": "spell_shadow_auraofdarkness.jpg",
+        "school": "shadow",
+        "deaths": 3
+       },
+       {
+        "name": "Mark of the Raven",
+        "icon": "inv_pet_wardenowl.jpg",
+        "school": "arcane",
+        "deaths": 2
        }
       ]
      },
@@ -13413,7 +13419,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 347.57000000000005
+  "left": 335.57000000000005
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
