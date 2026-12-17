@@ -1,5 +1,5 @@
 {
- "updated": 1797534330,
+ "updated": 1797534538,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,8 +13,8 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797534331743,
-    "reports": 6,
+    "at": 1797534539930,
+    "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
       "count": 4,
@@ -22,16 +22,27 @@
       "encs": [
        3483
       ],
-      "seen": 5,
-      "abilities": []
+      "seen": 7,
+      "abilities": [
+       {
+        "name": "Melee (Forlorn Sentinel)",
+        "id": 1,
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "avg": 483,
+        "max": null,
+        "lo": null,
+        "hi": null
+       }
+      ]
      },
      "Doomed Naturalist": {
-      "count": 2,
+      "count": 3,
       "enc": 3483,
       "encs": [
        3483
       ],
-      "seen": 5,
+      "seen": 7,
       "abilities": [
        {
         "name": "Lunar Cascade",
@@ -45,13 +56,23 @@
        }
       ]
      },
+     "Phantom Druid": {
+      "count": 2,
+      "enc": 3483,
+      "encs": [
+       3483,
+       3485
+      ],
+      "seen": 2,
+      "abilities": []
+     },
      "Fel Pollutant": {
       "count": 4,
       "enc": 3483,
       "encs": [
        3483
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": []
      },
      "Rime Elemental": {
@@ -60,16 +81,17 @@
       "encs": [
        3491
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": []
      },
      "Ice Elemental": {
       "count": 3,
       "enc": 3491,
       "encs": [
-       3491
+       3491,
+       3483
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": []
      },
      "Frost Giant": {
@@ -79,7 +101,7 @@
        3484,
        3483
       ],
-      "seen": 5,
+      "seen": 7,
       "abilities": [
        {
         "name": "Frost Aura",
@@ -119,7 +141,7 @@
       "encs": [
        3491
       ],
-      "seen": 3,
+      "seen": 5,
       "abilities": [
        {
         "name": "Blizzard",
@@ -134,12 +156,12 @@
       ]
      },
      "Deepscar Seer": {
-      "count": 3,
+      "count": 4,
       "enc": 3491,
       "encs": [
        3491
       ],
-      "seen": 5,
+      "seen": 7,
       "abilities": [
        {
         "name": "Fury of the Deep Scar",
@@ -165,9 +187,10 @@
       "count": 2,
       "enc": 3484,
       "encs": [
-       3484
+       3484,
+       3491
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Smash",
@@ -197,9 +220,10 @@
       "encs": [
        3484,
        3491,
-       3486
+       3486,
+       3483
       ],
-      "seen": 6,
+      "seen": 7,
       "abilities": [
        {
         "name": "Melee (Frost Elemental)",
@@ -221,7 +245,7 @@
        3484,
        3489
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Cleave",
@@ -259,9 +283,10 @@
       "enc": 3491,
       "encs": [
        3491,
-       3489
+       3489,
+       3484
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Frost Breath",
@@ -281,7 +306,7 @@
       "encs": [
        3491
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Knock Away",
@@ -311,7 +336,7 @@
       "encs": [
        3489
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Poison Charge",
@@ -329,19 +354,21 @@
       "count": 10,
       "enc": 3489,
       "encs": [
-       3489
+       3489,
+       3483
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": []
      },
      "Deathvenom Crawler": {
       "count": 3,
-      "enc": 3483,
+      "enc": 3484,
       "encs": [
+       3484,
        3483,
-       3484
+       3489
       ],
-      "seen": 6,
+      "seen": 7,
       "abilities": [
        {
         "name": "Poison Charge",
@@ -352,27 +379,18 @@
         "max": 2750,
         "lo": 2250,
         "hi": 2750
-       },
-       {
-        "name": "맹독 돌진",
-        "id": 1336299,
-        "icon": "inv_axe_02.jpg",
-        "school": "nature",
-        "avg": 2440,
-        "max": 2500,
-        "lo": 2250,
-        "hi": 2500
        }
       ]
      },
      "Deathvenom Spider": {
       "count": 2,
-      "enc": 3483,
+      "enc": 3484,
       "encs": [
+       3484,
        3483,
-       3484
+       3489
       ],
-      "seen": 6,
+      "seen": 7,
       "abilities": []
      },
      "Crystal Revenant": {
@@ -382,7 +400,7 @@
        3484,
        3486
       ],
-      "seen": 5,
+      "seen": 7,
       "abilities": [
        {
         "name": "Crystal Shock",
@@ -420,7 +438,7 @@
       "encs": [
        3486
       ],
-      "seen": 5,
+      "seen": 7,
       "abilities": [
        {
         "name": "Mana Burn",
@@ -435,12 +453,12 @@
       ]
      },
      "Legashi Warlock": {
-      "count": 1,
+      "count": 3,
       "enc": 3486,
       "encs": [
        3486
       ],
-      "seen": 5,
+      "seen": 6,
       "abilities": [
        {
         "name": "Shadow Bolt",
@@ -464,12 +482,12 @@
       ]
      },
      "Blackmaw Shaman": {
-      "count": 7,
+      "count": 9,
       "enc": 3486,
       "encs": [
        3486
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Bloodlust",
@@ -492,12 +510,12 @@
       ]
      },
      "Legashi Spiritcaller": {
-      "count": 2,
+      "count": 4,
       "enc": 3486,
       "encs": [
        3486
       ],
-      "seen": 5,
+      "seen": 6,
       "abilities": [
        {
         "name": "Curse of Doom",
@@ -521,12 +539,12 @@
       ]
      },
      "Blackmaw Warrior": {
-      "count": 5,
+      "count": 6,
       "enc": 3486,
       "encs": [
        3486
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Mortal Wound",
@@ -564,7 +582,7 @@
       "encs": [
        3486
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Melee (Blackmaw Ursa)",
@@ -603,7 +621,7 @@
       "encs": [
        3486
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Strike",
@@ -637,12 +655,12 @@
       ]
      },
      "Blackmaw Totemic": {
-      "count": 1,
+      "count": 2,
       "enc": 3486,
       "encs": [
        3486
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Fire Nova Totem",
@@ -670,7 +688,7 @@
       "encs": [
        3486
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Fire Nova",
@@ -689,9 +707,10 @@
       "enc": 3487,
       "encs": [
        3487,
-       3490
+       3490,
+       3485
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Renew",
@@ -714,13 +733,14 @@
       ]
      },
      "Vor'danaar Huntress": {
-      "count": 17,
+      "count": 16,
       "enc": 3487,
       "encs": [
        3487,
-       3490
+       3490,
+       3485
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Melee (Vor'danaar Huntress)",
@@ -749,9 +769,10 @@
       "enc": 3490,
       "encs": [
        3490,
-       3487
+       3487,
+       3485
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Shoot",
@@ -773,7 +794,7 @@
        3487,
        3490
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Mortal Strike",
@@ -798,14 +819,14 @@
       ]
      },
      "Vor'danaar Sentinel": {
-      "count": 20,
+      "count": 21,
       "enc": 3485,
       "encs": [
        3485,
        3487,
        3490
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Poisoned Knife",
@@ -837,7 +858,7 @@
        3490,
        3487
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Rend",
@@ -866,7 +887,7 @@
       "encs": [
        3487
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Arcane Jaunt",
@@ -905,7 +926,7 @@
       "encs": [
        3487
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": []
      },
      "Hungering Felhound": {
@@ -914,7 +935,7 @@
       "encs": [
        3487
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Plague Mind",
@@ -933,7 +954,7 @@
       "encs": [
        3485
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Hurricane",
@@ -962,7 +983,7 @@
       "encs": [
        3489
       ],
-      "seen": 2,
+      "seen": 3,
       "abilities": []
      },
      "Blistering Carbuncle": {
@@ -973,18 +994,18 @@
        3484,
        3489
       ],
-      "seen": 4,
+      "seen": 6,
       "abilities": []
      },
      "Deathvenom Spiderling": {
-      "count": 20,
-      "enc": 3483,
+      "count": 10,
+      "enc": 3484,
       "encs": [
-       3483,
        3484,
+       3483,
        3489
       ],
-      "seen": 4,
+      "seen": 5,
       "abilities": []
      },
      "Blackmaw Avenger": {
@@ -993,7 +1014,7 @@
       "encs": [
        3486
       ],
-      "seen": 3,
+      "seen": 5,
       "abilities": [
        {
         "name": "Charge",
@@ -1017,12 +1038,12 @@
       ]
      },
      "Blackmaw Augur": {
-      "count": 4,
+      "count": 3,
       "enc": 3486,
       "encs": [
        3486
       ],
-      "seen": 3,
+      "seen": 5,
       "abilities": [
        {
         "name": "Shadow Bolt Volley",
@@ -1051,8 +1072,28 @@
       "encs": [
        3486
       ],
-      "seen": 3,
+      "seen": 5,
       "abilities": []
+     },
+     "Fel Imp": {
+      "count": 2,
+      "enc": 3486,
+      "encs": [
+       3486
+      ],
+      "seen": 3,
+      "abilities": [
+       {
+        "name": "Fireball",
+        "id": 9053,
+        "icon": "spell_fire_flamebolt.jpg",
+        "school": "fire",
+        "avg": 232,
+        "max": 232,
+        "lo": null,
+        "hi": null
+       }
+      ]
      }
     }
    },
@@ -3996,48 +4037,6 @@
           "seen": 3
          },
          {
-          "name": "Fel Blast",
-          "id": 1296422,
-          "icon": "spell_fel_firebolt.jpg",
-          "school": "fire",
-          "src": "Fel Imp",
-          "times": [
-           102.6,
-           107.3,
-           111.1,
-           116.7,
-           139.4,
-           152.6,
-           160.7,
-           185.2,
-           188.9,
-           190.9,
-           192.5,
-           194.5,
-           187.7,
-           328.3,
-           469.1
-          ],
-          "seen": 3
-         },
-         {
-          "name": "Phase Explosion",
-          "id": 1296425,
-          "icon": "spell_fel_elementaldevastation.jpg",
-          "school": "fire",
-          "src": "Fel Imp",
-          "times": [
-           138.7,
-           151.2,
-           154,
-           161.4,
-           163.8,
-           178.3,
-           186.6
-          ],
-          "seen": 3
-         },
-         {
           "name": "Stun",
           "id": 9179,
           "icon": "spell_shadow_teleport.jpg",
@@ -5783,8 +5782,8 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797534331743,
-    "reports": 6,
+    "at": 1797534539930,
+    "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
       "count": 4,
@@ -5792,7 +5791,7 @@
       "encs": [
        3344
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Smash",
@@ -5812,7 +5811,7 @@
       "encs": [
        3344
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Melee (Rotting Keeper)",
@@ -5851,16 +5850,16 @@
       "encs": [
        3339
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": []
      },
      "Crypt Scarab": {
-      "count": 81,
+      "count": 75,
       "enc": 3339,
       "encs": [
        3339
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": []
      },
      "Ghoul": {
@@ -5869,7 +5868,7 @@
       "encs": [
        3339
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Frenzy",
@@ -5888,7 +5887,7 @@
       "encs": [
        3339
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Disease Cloud",
@@ -5917,7 +5916,7 @@
       "encs": [
        3339
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Banshee Wail",
@@ -5955,7 +5954,7 @@
       "encs": [
        3339
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Immolation",
@@ -5975,7 +5974,7 @@
       "encs": [
        3340
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Corrosive Breath",
@@ -5995,7 +5994,7 @@
       "encs": [
        3338
       ],
-      "seen": 5,
+      "seen": 7,
       "abilities": [
        {
         "name": "Mistrot",
@@ -6025,7 +6024,7 @@
       "encs": [
        3338
       ],
-      "seen": 5,
+      "seen": 7,
       "abilities": [
        {
         "name": "Ferocious Rush",
@@ -6045,7 +6044,7 @@
       "encs": [
        3338
       ],
-      "seen": 5,
+      "seen": 7,
       "abilities": [
        {
         "name": "Shadow Bolt Volley",
@@ -6065,7 +6064,7 @@
       "encs": [
        3338
       ],
-      "seen": 4,
+      "seen": 6,
       "abilities": [
        {
         "name": "Terrifying Howl",
@@ -6079,12 +6078,12 @@
       ]
      },
      "Underdusk Frenzy": {
-      "count": 3,
+      "count": 10,
       "enc": 3345,
       "encs": [
        3345
       ],
-      "seen": 4,
+      "seen": 6,
       "abilities": [
        {
         "name": "Pierce Armor",
@@ -6094,6 +6093,16 @@
         "avg": null,
         "max": null,
         "cast": true
+       },
+       {
+        "name": "Melee (Underdusk Frenzy)",
+        "id": 1,
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "avg": 683,
+        "max": null,
+        "lo": null,
+        "hi": null
        }
       ]
      },
@@ -6103,7 +6112,7 @@
       "encs": [
        3346
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Rake",
@@ -6144,7 +6153,7 @@
        3341,
        3346
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Cleave",
@@ -6187,14 +6196,15 @@
       ]
      },
      "Stone Giant": {
-      "count": 6,
+      "count": 8,
       "enc": 3342,
       "encs": [
        3342,
        3346,
-       3341
+       3341,
+       3343
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Melee (Stone Giant)",
@@ -6225,7 +6235,7 @@
        3341,
        3342
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Rend",
@@ -6275,7 +6285,7 @@
        3342,
        3341
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Rend",
@@ -6296,7 +6306,7 @@
        3343,
        3342
       ],
-      "seen": 6,
+      "seen": 8,
       "abilities": [
        {
         "name": "Frost Aura",
@@ -6336,7 +6346,7 @@
       "encs": [
        3342
       ],
-      "seen": 5,
+      "seen": 7,
       "abilities": [
        {
         "name": "Demoralizing Roar",
@@ -6350,7 +6360,7 @@
       ]
      },
      "Priestess of the Moon": {
-      "count": 8,
+      "count": 7,
       "enc": 3341,
       "encs": [
        3341,
@@ -6358,7 +6368,7 @@
        3343,
        3346
       ],
-      "seen": 2,
+      "seen": 4,
       "abilities": [
        {
         "name": "Starfall",
@@ -14199,7 +14209,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 331.9
+  "left": 305.17999999999995
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
