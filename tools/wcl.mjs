@@ -396,10 +396,12 @@ const CUES = { 251084: ["Fireball", "Bellowing Roar"], 3349: ["Spider Form", "Dr
 const CUE_FIRST = { 251084: "Phase 1", 3349: "Opening" };
 const CUE_NAMES = { 251084: ["Phase 2 (she flies)", "Phase 3 (she lands)"], 3349: ["Spider Form", "Dread Raven Form", "Thunder Lizard Form"] };
 
-async function killCasts(code, fight) {
+const ADD_WAVES = new Set([3339]);
+
+async function killCasts(code, fight, enc) {
   const r = (await gql(`query($c:String,$f:[Int]){reportData{report(code:$c){
-    fights(fightIDs:$f){id startTime endTime}
-    masterData{abilities{gameID name icon type} actors(type:"NPC"){id name}}}}}`, { c: code, f: [fight] })).reportData.report;
+    fights(fightIDs:$f){id startTime endTime enemyNPCs{id instanceCount}}
+    masterData{abilities{gameID name icon type} actors(type:"NPC"){id name subType}}}}}`, { c: code, f: [fight] })).reportData.report;
   const f = r.fights?.[0];
   if (!f) return null;
   const events = [];
@@ -427,7 +429,31 @@ async function killCasts(code, fight) {
     row.times = t;
     delete row.raw;
   }
-  return { len: (f.endTime - f.startTime) / 1000, rows };
+  let waves = null;
+  if (ADD_WAVES.has(enc)) {
+    const sub = Object.fromEntries((r.masterData.actors ?? []).map((a) => [a.id, a.subType]));
+    const addIds = (f.enemyNPCs ?? []).map((n) => n.id).filter((id) => sub[id] !== "Boss");
+    for (const row of Object.values(rows)) if (row.src && addIds.some((id) => actors[id] === row.src)) delete rows[row.name];
+    if (addIds.length) {
+      const first = {};
+      const seen = (ev) => { if (!addIds.includes(ev.sourceID)) return; const k = `${ev.sourceID}:${ev.sourceInstance ?? 0}`; const t = (ev.timestamp - f.startTime) / 1000; if (first[k] == null || t < first[k][0]) first[k] = [t, actors[ev.sourceID]]; };
+      events.forEach(seen);
+      let st = f.startTime;
+      for (let i = 0; i < 6 && st != null && canSpend(80); i++) {
+        const e = (await gql("query($c:String,$f:[Int],$s:Float,$e:Float,$x:String){reportData{report(code:$c){events(dataType:DamageDone,hostilityType:Enemies,fightIDs:$f,startTime:$s,endTime:$e,filterExpression:$x,limit:5000){data nextPageTimestamp}}}}",
+          { c: code, f: [fight], s: st, e: f.endTime, x: `source.id in (${addIds.join(",")})` })).reportData.report.events;
+        (parse(e.data) ?? []).forEach(seen);
+        st = e.nextPageTimestamp ?? null;
+      }
+      waves = [];
+      for (const [t, name] of Object.values(first).sort((a, b) => a[0] - b[0])) {
+        let w = waves[waves.length - 1];
+        if (!w || t - w.t > 10) waves.push(w = { t, mobs: {} });
+        w.mobs[name] = (w.mobs[name] ?? 0) + 1;
+      }
+    }
+  }
+  return { len: (f.endTime - f.startTime) / 1000, rows, waves };
 }
 
 function splitPhases(enc, k) {
@@ -440,13 +466,14 @@ function splitPhases(enc, k) {
     rows: Object.values(k.rows).map((r) => ({ ...r, times: r.times.filter((t) => t >= bounds[i] && t < bounds[i + 1]).map((t) => t - bounds[i]) })).filter((r) => r.times.length) }));
 }
 
+const fmtT = (s) => `${Math.floor(s / 60)}:${String(Math.round(s % 60)).padStart(2, "0")}`;
 const median = (a) => { const s = [...a].sort((x, y) => x - y); const m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
 
 async function typicalTimeline(enc, refs) {
   const kills = [];
   for (const [code, fight] of refs.slice(0, 5)) {
     if (!canSpend(150)) break;
-    try { const k = await killCasts(code, fight); if (k && Object.keys(k.rows).length) kills.push(k); } catch (e) { if (!quiet(e)) note(`typical ${enc}`, e); }
+    try { const k = await killCasts(code, fight, enc); if (k && Object.keys(k.rows).length) kills.push(k); } catch (e) { if (!quiet(e)) note(`typical ${enc}`, e); }
   }
   if (!kills.length) return null;
   const n = kills.length, need = Math.ceil(n / 2);
@@ -468,6 +495,18 @@ async function typicalTimeline(enc, refs) {
         times.push(Math.round(median(vals) * 10) / 10);
       }
       if (times.length) rows.push({ name: meta.name, id: meta.id, icon: meta.icon, school: meta.school, src: meta.src, times, seen: lists.length });
+    }
+    if (phases.length === 0 && kills.some((k) => k.waves?.length)) {
+      const wl = kills.map((k) => k.waves ?? []);
+      const times = [], comp = [];
+      for (let i = 0; i < 40; i++) {
+        const vals = wl.map((w) => w[i]?.t).filter((v) => v != null);
+        if (vals.length < need) break;
+        times.push(Math.round(median(vals) * 10) / 10);
+        const w = wl.find((x) => x[i])[i];
+        comp.push(`${fmtT(times[i])} ${Object.entries(w.mobs).map(([m, c]) => c > 1 ? `${m} x${c}` : m).join(", ")}`);
+      }
+      if (times.length) rows.push({ name: "Adds", id: null, icon: null, school: "physical", src: null, times, seen: n, note: comp.join(" / ") });
     }
     rows.sort((a, b) => a.times[0] - b.times[0]);
     phases.push({ name, start: Math.round(median(segs.map((x) => x.start))), len: Math.round(median(segs.map((x) => x.len))), rows: rows.slice(0, 16) });
