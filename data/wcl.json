@@ -1,5 +1,5 @@
 {
- "updated": 1797493195,
+ "updated": 1797497657,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -649,9 +649,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 378,
-      "kills": 225,
-      "wipes": 153,
+      "pulls": 307,
+      "kills": 214,
+      "wipes": 93,
       "avgKill": 185
      },
      "guild": {
@@ -1043,10 +1043,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 485,
-      "kills": 287,
-      "wipes": 198,
-      "avgKill": 211
+      "pulls": 453,
+      "kills": 276,
+      "wipes": 177,
+      "avgKill": 207
      },
      "guild": {
       "pulls": 5,
@@ -1451,10 +1451,10 @@
       "count": 613
      },
      "week": {
-      "pulls": 241,
-      "kills": 85,
-      "wipes": 156,
-      "avgKill": 212
+      "pulls": 225,
+      "kills": 93,
+      "wipes": 132,
+      "avgKill": 207
      },
      "guild": {
       "pulls": 0,
@@ -1943,10 +1943,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 516,
-      "kills": 249,
-      "wipes": 267,
-      "avgKill": 216
+      "pulls": 373,
+      "kills": 242,
+      "wipes": 131,
+      "avgKill": 214
      },
      "guild": {
       "pulls": 5,
@@ -2399,10 +2399,10 @@
       "count": 844
      },
      "week": {
-      "pulls": 351,
+      "pulls": 316,
       "kills": 99,
-      "wipes": 252,
-      "avgKill": 231
+      "wipes": 217,
+      "avgKill": 233
      },
      "guild": {
       "pulls": 0,
@@ -2845,9 +2845,9 @@
       "count": 4
      },
      "week": {
-      "pulls": 41,
+      "pulls": 44,
       "kills": 0,
-      "wipes": 41,
+      "wipes": 44,
       "avgKill": null
      },
      "guild": {
@@ -2857,27 +2857,27 @@
       "best": null
      },
      "top": {
-      "fights": 2,
-      "pre": true,
-      "at": 1797484349024,
+      "fights": 3,
+      "pre": false,
+      "at": 1797497669700,
       "comp": {
        "tanks": 1,
        "healers": 3,
        "dps": 6,
-       "melee": 4.5,
-       "ranged": 1.5
+       "melee": 4,
+       "ranged": 2
       },
-      "fastest": 505,
+      "fastest": 488,
       "dmg": [
        {
         "name": "Rain of Chaos",
         "school": "fire",
         "icon": "spell_fire_felrainoffire.jpg",
         "id": 1295722,
-        "pct": 51.9,
+        "pct": 52.9,
         "avg": 350,
         "max": 579,
-        "lo": 278,
+        "lo": 232,
         "hi": 511
        },
        {
@@ -2885,10 +2885,10 @@
         "school": "fire",
         "icon": "spell_fire_felhellfire.jpg",
         "id": 1295687,
-        "pct": 18.8,
-        "avg": 1545,
+        "pct": 19.3,
+        "avg": 1343,
         "max": 8312,
-        "lo": 924,
+        "lo": 831,
         "hi": 8312
        },
        {
@@ -2896,8 +2896,8 @@
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 16.2,
-        "avg": 674,
+        "pct": 15.2,
+        "avg": 683,
         "max": null,
         "lo": null,
         "hi": null
@@ -2907,33 +2907,22 @@
         "school": "fire",
         "icon": "spell_fel_firebolt.jpg",
         "id": 1296422,
-        "pct": 4.9,
-        "avg": 163,
+        "pct": 4.4,
+        "avg": 155,
         "max": 273,
         "lo": 1,
         "hi": 273
-       },
-       {
-        "name": "Phase Explosion",
-        "school": "fire",
-        "icon": "spell_fel_elementaldevastation.jpg",
-        "id": 1296425,
-        "pct": 2.5,
-        "avg": 2204,
-        "max": 2843,
-        "lo": null,
-        "hi": null
        },
        {
         "name": "Mark of Chaos",
         "school": "fire",
         "icon": "spell_fire_felrainoffire.jpg",
         "id": 1295809,
-        "pct": 2.1,
-        "avg": 226,
-        "max": 310,
+        "pct": 2.4,
+        "avg": 230,
+        "max": 341,
         "lo": 170,
-        "hi": 273
+        "hi": 303
        },
        {
         "name": "Mark of Doom",
@@ -2941,40 +2930,51 @@
         "icon": "ability_warlock_shadowfurytga.jpg",
         "id": 1296053,
         "pct": 1.9,
-        "avg": 1982,
+        "avg": 1919,
         "max": 2784,
         "lo": 1768,
         "hi": 2784
+       },
+       {
+        "name": "Phase Explosion",
+        "school": "fire",
+        "icon": "spell_fel_elementaldevastation.jpg",
+        "id": 1296425,
+        "pct": 1.9,
+        "avg": 2217,
+        "max": 2843,
+        "lo": null,
+        "hi": null
+       },
+       {
+        "name": "Melee (Enraged Felguard)",
+        "school": "physical",
+        "icon": "inv_axe_02.jpg",
+        "id": 1,
+        "pct": 0.9,
+        "avg": 674,
+        "max": null,
+        "lo": null,
+        "hi": null
        },
        {
         "name": "Melee (Fel Imp)",
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 0.6,
-        "avg": 692,
-        "max": null,
-        "lo": null,
-        "hi": null
-       },
-       {
-        "name": "Melee (Felhunter)",
-        "school": "physical",
-        "icon": "inv_axe_02.jpg",
-        "id": 1,
         "pct": 0.5,
-        "avg": 652,
+        "avg": 684,
         "max": null,
         "lo": null,
         "hi": null
        }
       ],
       "schools": {
-       "fire": 80.5,
-       "physical": 17.5,
+       "fire": 81.1,
+       "physical": 17.1,
        "shadow": 1.9
       },
-      "tables": 2
+      "tables": 3
      },
      "deadly": {
       "at": 1797484955928,
@@ -3014,7 +3014,7 @@
       ]
      },
      "trash": {
-      "at": 1797466345403,
+      "at": 1797497672574,
       "packs": 3,
       "mobs": [
        {
@@ -3048,12 +3048,12 @@
       ]
      },
      "logtl": {
-      "at": 1797466344919,
+      "at": 1797497671565,
       "from": [
-       "LpvBX6k8rwqnjZFV",
-       59
+       "71nHzpNrGLbtMKkw",
+       71
       ],
-      "len": 505,
+      "len": 488,
       "phases": [],
       "rows": [
        {
@@ -3064,29 +3064,28 @@
         "src": "Umbrinoth",
         "times": [
          12,
-         39,
-         60,
-         81,
-         104,
-         125,
-         147,
-         168,
-         189,
-         210,
-         230,
-         248,
-         268,
-         293,
-         313,
-         331,
-         352,
-         371,
-         394,
-         413,
-         431,
-         456,
-         477,
-         497
+         29,
+         50,
+         72,
+         91,
+         109,
+         134,
+         152,
+         174,
+         197,
+         219,
+         237,
+         260,
+         282,
+         303,
+         327,
+         348,
+         366,
+         392,
+         412,
+         433,
+         453,
+         473
         ]
        },
        {
@@ -3100,14 +3099,14 @@
          56,
          101,
          141,
-         181,
-         228,
-         269,
-         309,
+         184,
+         227,
+         267,
+         307,
          349,
-         391,
-         431,
-         472
+         389,
+         429,
+         469
         ]
        },
        {
@@ -3121,14 +3120,14 @@
          56,
          101,
          141,
-         181,
-         228,
-         269,
-         309,
+         184,
+         227,
+         267,
+         307,
          349,
-         391,
-         431,
-         472
+         389,
+         429,
+         469
         ]
        },
        {
@@ -3142,34 +3141,14 @@
          56,
          101,
          141,
-         181,
-         228,
-         269,
-         309,
+         184,
+         227,
+         267,
+         307,
          349,
-         391,
-         431,
-         472
-        ]
-       },
-       {
-        "name": "Hellfire",
-        "id": 1295874,
-        "icon": "spell_fire_felflamering.jpg",
-        "school": "fire",
-        "src": "Infernal",
-        "times": [
-         24,
-         64,
-         108,
-         147,
-         191,
-         234,
-         277,
-         317,
-         406,
-         438,
-         480
+         389,
+         429,
+         469
         ]
        },
        {
@@ -3182,18 +3161,35 @@
          31,
          62,
          94,
-         127,
-         158,
-         190,
-         222,
-         253,
-         285,
-         320,
-         353,
-         385,
-         416,
-         448,
-         479
+         125,
+         157,
+         189,
+         220,
+         252,
+         287,
+         319,
+         350,
+         382,
+         414,
+         445,
+         477
+        ]
+       },
+       {
+        "name": "Hellfire",
+        "id": 1295874,
+        "icon": "spell_fire_felflamering.jpg",
+        "school": "fire",
+        "src": "Infernal",
+        "times": [
+         65,
+         109,
+         153,
+         196,
+         234,
+         317,
+         356,
+         442
         ]
        },
        {
@@ -3203,10 +3199,10 @@
         "school": "shadow",
         "src": "Umbrinoth",
         "times": [
-         92,
-         203,
-         319,
-         423
+         87,
+         184,
+         286,
+         395
         ]
        },
        {
@@ -3216,27 +3212,34 @@
         "school": "fire",
         "src": "Fel Imp",
         "times": [
+         99,
+         100,
+         101,
+         102,
          103,
          104,
-         105,
-         106,
-         107,
-         108,
+         109,
          110,
          111,
          112,
          113,
+         114,
+         115,
+         116,
          117,
+         118,
          119,
          120,
          121,
          122,
          123,
          124,
-         125,
          126,
          127,
          128,
+         129,
+         130,
+         131,
          132,
          133,
          134,
@@ -3249,35 +3252,32 @@
          141,
          142,
          143,
-         144,
          145,
-         146,
-         147,
          148,
-         149,
-         150,
-         151,
-         153,
-         154,
-         155,
-         156,
-         157,
-         158,
-         159,
-         161,
-         163,
-         164,
-         166,
-         167,
-         168,
-         169,
-         171,
-         172,
-         174,
-         177,
-         179,
+         418,
+         419,
+         420,
+         421,
+         422,
+         423,
+         424,
+         429,
+         430,
+         431,
+         432,
+         433,
+         434,
+         435,
+         437,
+         438,
+         439,
+         440,
+         441,
+         442,
+         443,
          444,
          445,
+         446,
          447,
          448,
          449,
@@ -3288,12 +3288,6 @@
          454,
          455,
          456,
-         457,
-         458,
-         459,
-         460,
-         461,
-         462,
          463,
          464,
          465,
@@ -3304,36 +3298,21 @@
          470,
          471,
          472,
+         473,
          474,
          475,
          476,
          477,
          478,
-         479,
          480,
+         481,
          482,
          483,
          484,
          485,
          486,
-         488,
-         489,
-         490,
-         491,
-         492,
-         493,
-         494,
-         495,
-         496,
-         497,
-         498,
-         499,
-         500,
-         501,
-         502,
-         503,
-         504,
-         505
+         487,
+         488
         ]
        },
        {
@@ -3343,17 +3322,12 @@
         "school": "fire",
         "src": "Fel Imp",
         "times": [
+         131,
+         132,
+         134,
          139,
-         155,
-         156,
-         157,
-         160,
-         161,
-         162,
-         164,
-         172,
-         173,
-         181
+         143,
+         149
         ]
        },
        {
@@ -3363,8 +3337,8 @@
         "school": "physical",
         "src": "Enraged Felguard",
         "times": [
-         209,
-         428
+         189,
+         400
         ]
        },
        {
@@ -3374,11 +3348,10 @@
         "school": "shadow",
         "src": "Felhunter",
         "times": [
-         325,
-         326,
-         327,
-         429,
-         431
+         310,
+         311,
+         420,
+         421
         ]
        },
        {
@@ -3388,7 +3361,7 @@
         "school": "physical",
         "src": "Umbrinoth",
         "times": [
-         423
+         395
         ]
        },
        {
@@ -3398,7 +3371,18 @@
         "school": "physical",
         "src": "Umbrinoth",
         "times": [
-         444
+         424
+        ]
+       },
+       {
+        "name": "Strike",
+        "id": 15580,
+        "icon": "ability_rogue_ambush.jpg",
+        "school": "physical",
+        "src": "Enraged Felguard",
+        "times": [
+         433,
+         453
         ]
        },
        {
@@ -3408,14 +3392,15 @@
         "school": "fire",
         "src": "Umbrinoth",
         "times": [
-         505
+         488
         ]
        }
-      ]
+      ],
+      "pre": false
      },
      "typ": {
-      "at": 1797466344493,
-      "kills": 1,
+      "at": 1797497671145,
+      "kills": 3,
       "len": 505,
       "phases": [
        {
@@ -3430,11 +3415,11 @@
           "school": "fire",
           "src": "Umbrinoth",
           "times": [
-           12.3,
-           39.1,
+           12.1,
+           38.9,
            59.8,
            80.8,
-           103.5,
+           103.4,
            125.4,
            147.2,
            167.8,
@@ -3444,18 +3429,18 @@
            248.1,
            267.6,
            293.1,
-           312.6,
+           312.1,
            330.9,
            351.5,
            370.9,
            393.5,
            413.4,
-           430.5,
+           432.8,
            455.5,
            476.6,
-           497.3
+           500.6
           ],
-          "seen": 1
+          "seen": 3
          },
          {
           "name": "Mark of Chaos",
@@ -3464,10 +3449,10 @@
           "school": "fire",
           "src": "Umbrinoth",
           "times": [
-           15.7,
+           15.6,
            55.9,
-           100.8,
-           140.9,
+           100.6,
+           140.6,
            180.9,
            228.3,
            268.5,
@@ -3477,7 +3462,7 @@
            431.4,
            471.5
           ],
-          "seen": 1
+          "seen": 3
          },
          {
           "name": "Mark of Doom",
@@ -3486,10 +3471,10 @@
           "school": "shadow",
           "src": "Umbrinoth",
           "times": [
-           15.7,
+           15.6,
            55.9,
-           100.8,
-           140.9,
+           100.6,
+           140.6,
            180.9,
            228.3,
            268.5,
@@ -3499,7 +3484,7 @@
            431.4,
            471.5
           ],
-          "seen": 1
+          "seen": 3
          },
          {
           "name": "Marks of the Legion",
@@ -3508,10 +3493,10 @@
           "school": "shadow",
           "src": "Umbrinoth",
           "times": [
-           15.7,
+           15.6,
            55.9,
-           100.8,
-           140.9,
+           100.6,
+           140.6,
            180.9,
            228.3,
            268.5,
@@ -3521,28 +3506,7 @@
            431.4,
            471.5
           ],
-          "seen": 1
-         },
-         {
-          "name": "Hellfire",
-          "id": 1295874,
-          "icon": "spell_fire_felflamering.jpg",
-          "school": "fire",
-          "src": "Infernal",
-          "times": [
-           23.8,
-           64.4,
-           107.7,
-           146.5,
-           190.7,
-           234,
-           277,
-           317.2,
-           405.8,
-           438.3,
-           480
-          ],
-          "seen": 1
+          "seen": 3
          },
          {
           "name": "Rain of Chaos",
@@ -3551,23 +3515,42 @@
           "school": "fire",
           "src": "Umbrinoth",
           "times": [
-           30.8,
-           62.4,
-           94,
-           126.8,
-           158.3,
-           190,
+           30.6,
+           62.2,
+           93.8,
+           125.3,
+           156.9,
+           188.6,
            221.6,
            253.2,
-           284.8,
-           320.1,
-           352.9,
-           384.5,
-           416.1,
-           447.7,
-           479.3
+           285.6,
+           318.8,
+           350.3,
+           381.9,
+           413.6,
+           445.7,
+           477.4
           ],
-          "seen": 1
+          "seen": 3
+         },
+         {
+          "name": "Hellfire",
+          "id": 1295874,
+          "icon": "spell_fire_felflamering.jpg",
+          "school": "fire",
+          "src": "Infernal",
+          "times": [
+           64.5,
+           109.4,
+           152.8,
+           196.2,
+           233.9,
+           316.6,
+           355.9,
+           442.2,
+           446.6
+          ],
+          "seen": 3
          },
          {
           "name": "Nether Tear",
@@ -3576,12 +3559,12 @@
           "school": "shadow",
           "src": "Umbrinoth",
           "times": [
-           91.6,
+           90.4,
            203.4,
            319,
            422.9
           ],
-          "seen": 1
+          "seen": 3
          },
          {
           "name": "Stun",
@@ -3593,7 +3576,7 @@
            209.2,
            428.4
           ],
-          "seen": 1
+          "seen": 3
          },
          {
           "name": "Fel Infusion",
@@ -3603,10 +3586,9 @@
           "src": "Felhunter",
           "times": [
            325.3,
-           428.7,
-           431.4
+           428.7
           ],
-          "seen": 1
+          "seen": 3
          },
          {
           "name": "Might of the Legion",
@@ -3617,7 +3599,7 @@
           "times": [
            422.9
           ],
-          "seen": 1
+          "seen": 3
          },
          {
           "name": "Cave In",
@@ -3628,7 +3610,7 @@
           "times": [
            443.9
           ],
-          "seen": 1
+          "seen": 3
          },
          {
           "name": "Fiery Remains",
@@ -3639,11 +3621,12 @@
           "times": [
            505.4
           ],
-          "seen": 1
+          "seen": 3
          }
         ]
        }
-      ]
+      ],
+      "pre": false
      }
     },
     "3489": {
@@ -3654,9 +3637,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 461,
-      "kills": 277,
-      "wipes": 184,
+      "pulls": 413,
+      "kills": 265,
+      "wipes": 148,
       "avgKill": 221
      },
      "guild": {
@@ -4088,10 +4071,10 @@
       "count": 67
      },
      "week": {
-      "pulls": 283,
-      "kills": 10,
-      "wipes": 273,
-      "avgKill": 306
+      "pulls": 339,
+      "kills": 13,
+      "wipes": 326,
+      "avgKill": 305
      },
      "guild": {
       "pulls": 0,
@@ -4803,10 +4786,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 412,
-      "kills": 345,
-      "wipes": 67,
-      "avgKill": 165
+      "pulls": 393,
+      "kills": 337,
+      "wipes": 56,
+      "avgKill": 162
      },
      "guild": {
       "pulls": 14,
@@ -5582,10 +5565,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 353,
-      "kills": 302,
-      "wipes": 51,
-      "avgKill": 184
+      "pulls": 348,
+      "kills": 298,
+      "wipes": 50,
+      "avgKill": 183
      },
      "guild": {
       "pulls": 1,
@@ -5929,10 +5912,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 394,
-      "kills": 244,
-      "wipes": 150,
-      "avgKill": 215
+      "pulls": 355,
+      "kills": 225,
+      "wipes": 130,
+      "avgKill": 212
      },
      "guild": {
       "pulls": 2,
@@ -6307,10 +6290,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 425,
-      "kills": 213,
-      "wipes": 212,
-      "avgKill": 319
+      "pulls": 371,
+      "kills": 205,
+      "wipes": 166,
+      "avgKill": 304
      },
      "guild": {
       "pulls": 4,
@@ -7015,10 +6998,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 233,
-      "kills": 167,
-      "wipes": 66,
-      "avgKill": 276
+      "pulls": 205,
+      "kills": 163,
+      "wipes": 42,
+      "avgKill": 271
      },
      "guild": {
       "pulls": 0,
@@ -7592,10 +7575,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 364,
-      "kills": 146,
-      "wipes": 218,
-      "avgKill": 163
+      "pulls": 412,
+      "kills": 144,
+      "wipes": 268,
+      "avgKill": 162
      },
      "guild": {
       "pulls": 0,
@@ -8250,10 +8233,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 449,
+      "pulls": 623,
       "kills": 51,
-      "wipes": 398,
-      "avgKill": 400
+      "wipes": 572,
+      "avgKill": 410
      },
      "guild": {
       "pulls": 0,
@@ -8990,10 +8973,10 @@
       "count": 775
      },
      "week": {
-      "pulls": 94,
-      "kills": 48,
-      "wipes": 46,
-      "avgKill": 190
+      "pulls": 99,
+      "kills": 50,
+      "wipes": 49,
+      "avgKill": 187
      },
      "guild": {
       "pulls": 0,
@@ -9567,10 +9550,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 416,
-      "kills": 247,
-      "wipes": 169,
-      "avgKill": 201
+      "pulls": 371,
+      "kills": 237,
+      "wipes": 134,
+      "avgKill": 190
      },
      "guild": {
       "pulls": 3,
@@ -9891,10 +9874,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 328,
-      "kills": 209,
-      "wipes": 119,
-      "avgKill": 201
+      "pulls": 297,
+      "kills": 197,
+      "wipes": 100,
+      "avgKill": 199
      },
      "guild": {
       "pulls": 2,
@@ -10190,10 +10173,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 524,
-      "kills": 178,
-      "wipes": 346,
-      "avgKill": 226
+      "pulls": 443,
+      "kills": 170,
+      "wipes": 273,
+      "avgKill": 225
      },
      "guild": {
       "pulls": 5,
@@ -10690,10 +10673,10 @@
       "count": 372
      },
      "week": {
-      "pulls": 131,
-      "kills": 20,
-      "wipes": 111,
-      "avgKill": 288
+      "pulls": 143,
+      "kills": 22,
+      "wipes": 121,
+      "avgKill": 282
      },
      "guild": {
       "pulls": 0,
@@ -11750,10 +11733,10 @@
       "count": 309
      },
      "week": {
-      "pulls": 47,
-      "kills": 14,
-      "wipes": 33,
-      "avgKill": 268
+      "pulls": 58,
+      "kills": 17,
+      "wipes": 41,
+      "avgKill": 264
      },
      "guild": {
       "pulls": 0,
@@ -12120,10 +12103,10 @@
       "count": 169
      },
      "week": {
-      "pulls": 35,
-      "kills": 14,
-      "wipes": 21,
-      "avgKill": 307
+      "pulls": 56,
+      "kills": 16,
+      "wipes": 40,
+      "avgKill": 303
      },
      "guild": {
       "pulls": 0,
@@ -12694,10 +12677,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 659,
-      "kills": 361,
-      "wipes": 298,
-      "avgKill": 602
+      "pulls": 663,
+      "kills": 354,
+      "wipes": 309,
+      "avgKill": 595
      },
      "guild": {
       "pulls": 1,
@@ -13419,7 +13402,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 686.21
+  "left": 817.98
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
