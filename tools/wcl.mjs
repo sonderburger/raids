@@ -155,10 +155,22 @@ async function retable(prev) {
   return { ...prev, at: Date.now(), ...shareTable(tables), tables: tables.length, from };
 }
 
+const CUT = Date.UTC(2026, 11, 16, 15);
+const killAt = (r) => r.startTime ?? r.report?.startTime ?? 0;
+const isPre = (t) => !t || t.pre !== false;
+
 async function topKills(enc) {
   const rank = async (metric) => parse((await gql(`query($id:Int){worldData{encounter(id:$id){fightRankings(metric:${metric})}}}`, { id: enc })).worldData.encounter?.fightRankings) ?? {};
   const ex = await rank("execution"), sp = await rank("speed");
-  const ranks = (ex.rankings ?? []).slice(0, TOP);
+  const seen = new Set();
+  const post = [...(ex.rankings ?? []), ...(sp.rankings ?? [])].filter((r) => {
+    const k = `${r.report?.code}:${r.report?.fightID}`;
+    if (killAt(r) < CUT || seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+  const pre = post.length < 3;
+  const ranks = pre ? (ex.rankings ?? []).slice(0, TOP) : post.slice(0, TOP);
   if (!ranks.length) return null;
   const tables = [], from = [];
   for (const r of ranks) {
@@ -176,6 +188,7 @@ async function topKills(enc) {
   return {
     at: Date.now(),
     fights: ranks.length,
+    pre,
     comp: { tanks: avg((r) => r.tanks ?? 0), healers: avg((r) => r.healers ?? 0), dps: avg((r) => (r.melee ?? 0) + (r.ranged ?? 0)), melee: avg((r) => r.melee ?? 0), ranged: avg((r) => r.ranged ?? 0) },
     fastest: sp.rankings?.[0]?.duration ? Math.round(sp.rankings[0].duration / 1000) : null,
     ...shareTable(tables),
@@ -601,24 +614,27 @@ async function main() {
 
   const wipeRefs = (zid, enc) => Object.entries(state.sample[zid] ?? {}).flatMap(([code, v]) => v.f.filter((f) => f[0] === enc && !f[1]).map((f) => [code, f[2], f[3]])).sort((a, b) => b[2] - a[2]);
 
-  for (const c of encs.filter((c) => stale(state.top, c.enc, state.top[c.enc]?.fights ? DAY : 3 * 3600e3)).sort(oldest(state.top))) {
+  for (const c of encs.filter((c) => stale(state.top, c.enc, state.top[c.enc]?.fights && !isPre(state.top[c.enc]) ? DAY : 3 * 3600e3)).sort(oldest(state.top))) {
     if (!canSpend(budget.limit * 0.3)) break;
     const prev = state.top[c.enc];
     try {
-      if (prev?.from?.length && prev.comp) { const r = await retable(prev); if (r) state.top[c.enc] = r; }
-      else state.top[c.enc] = (await topKills(c.enc)) ?? { at: now, fights: 0 };
+      if (prev?.from?.length && prev.comp && !isPre(prev)) { const r = await retable(prev); if (r) state.top[c.enc] = { ...r, pre: false }; }
+      else {
+        state.top[c.enc] = (await topKills(c.enc)) ?? { at: now, fights: 0 };
+        if (!isPre(state.top[c.enc])) { delete state.typ?.[c.enc]; delete state.logtl?.[c.enc]; delete state.trash?.[c.enc]; }
+      }
     } catch (e) { note(`top ${c.enc}`, e); if (String(e.message).includes("database points")) break; }
   }
   state.typ ??= {};
   for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.typ, c.enc, 3 * DAY)).sort(oldest(state.typ))) {
     if (!canSpend(200)) break;
-    try { const t = await typicalTimeline(c.enc, state.top[c.enc].from); state.typ[c.enc] = t ?? { at: now }; } catch (e) { note(`typical ${c.enc}`, e); }
+    try { const t = await typicalTimeline(c.enc, state.top[c.enc].from); state.typ[c.enc] = t ? { ...t, pre: isPre(state.top[c.enc]) } : { at: now }; } catch (e) { note(`typical ${c.enc}`, e); }
   }
   state.logtl ??= {};
   for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.logtl, c.enc, 3 * DAY)).sort(oldest(state.logtl))) {
     if (!canSpend(budget.limit * 0.3)) break;
     const kills = Object.entries(state.sample[c.z.id] ?? {}).flatMap(([code, v]) => v.f.filter((f) => f[0] === c.enc && f[1]).map((f) => [code, f[2]]));
-    try { const t = await logTimeline(c.enc, state.top[c.enc].from, state.top[c.enc].dmg, kills); state.logtl[c.enc] = t ?? { at: now }; } catch (e) { note(`timeline ${c.enc}`, e); }
+    try { const t = await logTimeline(c.enc, state.top[c.enc].from, state.top[c.enc].dmg, kills); state.logtl[c.enc] = t ? { ...t, pre: isPre(state.top[c.enc]) } : { at: now }; } catch (e) { note(`timeline ${c.enc}`, e); }
   }
   state.raidTrash ??= {};
   for (const c of Object.values(ctx)) {
@@ -662,7 +678,7 @@ async function main() {
           kills: state.kills[e.id] ?? null,
           week: week[e.id],
           guild: state.guild.enc?.[e.id] ?? null,
-          top: t?.fights ? { fights: t.fights, comp: t.comp, fastest: t.fastest, dmg: t.dmg, schools: t.schools, tables: t.tables } : null,
+          top: t?.fights ? { fights: t.fights, pre: isPre(t), at: t.at, comp: t.comp, fastest: t.fastest, dmg: t.dmg, schools: t.schools, tables: t.tables } : null,
           deadly: state.deadly[e.id]?.spells?.length ? state.deadly[e.id] : null,
           trash: state.trash[e.id]?.packs ? state.trash[e.id] : null,
           logtl: state.logtl[e.id]?.rows ? state.logtl[e.id] : null,
