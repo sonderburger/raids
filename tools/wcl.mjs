@@ -276,7 +276,7 @@ function inRaid(fights, encIds) {
   const raid = fights.filter((f) => encIds.has(f.encounterID));
   if (!raid.length) return () => false;
   const zones = new Set(raid.map((f) => f.gameZone?.id).filter(Boolean));
-  const from = Math.min(...raid.map((f) => f.startTime)) - 45 * 60e3, to = Math.max(...raid.map((f) => f.endTime));
+  const from = Math.min(...raid.map((f) => f.startTime)) - 90 * 60e3, to = Math.max(...raid.map((f) => f.endTime));
   return (f) => f.startTime >= from && f.endTime <= to && (!zones.size || !f.gameZone || zones.has(f.gameZone.id));
 }
 
@@ -320,40 +320,29 @@ async function trash(enc, reports, encIds) {
   return { at: Date.now(), packs: 0, mobs: [], dmg: [] };
 }
 
-async function raidTrash(c, candidates) {
-  let best = null;
-  for (const code of candidates.slice(0, 4)) {
-    if (!canSpend(200)) break;
-    try {
-      const rep = (await gql(`query($c:String){reportData{report(code:$c){fights{id encounterID kill startTime endTime name gameZone{id} enemyNPCs{gameID instanceCount}} masterData{actors(type:"NPC"){gameID name}}}}}`, { c: code })).reportData.report;
-      const kills = new Set(rep.fights.filter((f) => f.encounterID && f.kill).map((f) => f.encounterID));
-      if (!best || kills.size > best.kills) best = { code, rep, kills: kills.size };
-    } catch (e) { if (!quiet(e)) note(`raid trash ${c.key}`, e); }
-  }
-  if (!best) return null;
-  const fights = [...best.rep.fights].sort((a, b) => a.startTime - b.startTime);
-  const names = Object.fromEntries(best.rep.masterData.actors.map((a) => [a.gameID, a.name]));
+async function trashReport(c, code) {
+  const rep = (await gql(`query($c:String){reportData{report(code:$c){fights{id encounterID kill startTime endTime name gameZone{id} enemyNPCs{gameID instanceCount}} masterData{actors(type:"NPC"){gameID name}}}}}`, { c: code })).reportData.report;
+  const fights = [...rep.fights].sort((a, b) => a.startTime - b.startTime);
+  const names = Object.fromEntries(rep.masterData.actors.map((a) => [a.gameID, a.name]));
   const bossNames = new Set(fights.filter((f) => f.encounterID).map((f) => f.name));
-  const mobs = {};
-  const packs = [];
   const ok = inRaid(fights, c.encIds);
   const adds = encounterNPCs(fights, c.encIds, names);
+  const mobs = {}, packs = [];
   fights.forEach((f, i) => {
     if (f.encounterID || f.endTime <= f.startTime || bossNames.has(f.name) || !ok(f)) return;
-    const next = fights.slice(i + 1).find((x) => x.encounterID && c.encIds.has(x.encounterID));
+    const next = fights.slice(i + 1).find((x) => c.encIds.has(x.encounterID) && x.kill);
     if (!next) return;
     packs.push(f.id);
     for (const n of f.enemyNPCs ?? []) {
       const nm = names[n.gameID] ?? String(n.gameID);
       if (adds.has(nm) || CRITTERS.test(nm) || /^\d+$/.test(nm)) continue;
-      const m = (mobs[nm] ??= { count: 0, enc: next?.encounterID ?? null, abilities: {} });
-      m.count += n.instanceCount ?? 1;
-      if (!m.enc && next) m.enc = next.encounterID;
+      const m = (mobs[nm] ??= {});
+      m[next.encounterID] = (m[next.encounterID] ?? 0) + (n.instanceCount ?? 1);
     }
   });
-  if (!packs.length) return null;
-  const tbl = async (q) => parse((await gql(q, { c: best.code, f: packs })).reportData.report.table);
-  if (canSpend(100)) {
+  const ab = {};
+  if (packs.length && canSpend(120)) {
+    const tbl = async (q) => parse((await gql(q, { c: code, f: packs })).reportData.report.table);
     try {
       const t = await tbl("query($c:String,$f:[Int]){reportData{report(code:$c){table(dataType:DamageTaken,viewBy:Ability,fightIDs:$f)}}}");
       for (const x of abilityRows((t.data ?? t).entries)) {
@@ -362,27 +351,45 @@ async function raidTrash(c, candidates) {
         const plain = (x.hitdetails ?? []).filter((h) => h.type === "Hit" || h.type === "Tick");
         const lo = plain.length ? Math.min(...plain.map((h) => h.min || Infinity)) : null, hi = plain.length ? Math.max(...plain.map((h) => h.max || 0)) : null;
         for (const src of x.sources ?? []) {
-          const m = mobs[src.name];
-          if (!m) continue;
-          m.abilities[x.name] = { name: x.name, id: x.guid ?? null, icon: x.abilityIcon ?? null, school: SCHOOLS[x.type] ?? "chaos", avg: hits ? Math.round(x.total / hits) : null, max: max || null, lo: Number.isFinite(lo) ? lo : null, hi: hi || null };
+          if (!mobs[src.name]) continue;
+          (ab[src.name] ??= {})[x.name] = { name: x.name, id: x.guid ?? null, icon: x.abilityIcon ?? null, school: SCHOOLS[x.type] ?? "chaos", avg: hits ? Math.round(x.total / hits) : null, max: max || null, lo: Number.isFinite(lo) ? lo : null, hi: hi || null };
         }
       }
-    } catch (e) { note(`trash dmg ${c.key}`, e); }
-  }
-  if (canSpend(100)) {
-    try {
+    } catch (e) { if (!quiet(e)) note(`trash dmg ${code}`, e); }
+    if (canSpend(80)) try {
       const t = await tbl("query($c:String,$f:[Int]){reportData{report(code:$c){table(dataType:Casts,hostilityType:Enemies,viewBy:Source,fightIDs:$f)}}}");
       for (const src of (t.data ?? t).entries ?? []) {
-        const m = mobs[src.name];
-        if (!m) continue;
+        if (!mobs[src.name]) continue;
         for (const a of src.abilities ?? src.entries ?? []) {
-          if (!a.name || m.abilities[a.name] || /^(melee|attack|auto shot|shoot)$/i.test(a.name)) continue;
-          m.abilities[a.name] = { name: a.name, id: a.guid ?? null, icon: a.abilityIcon ?? null, school: SCHOOLS[a.type] ?? "chaos", avg: null, max: null, cast: true };
+          const m = (ab[src.name] ??= {});
+          if (!a.name || m[a.name] || /^(melee|attack|auto shot|shoot)$/i.test(a.name)) continue;
+          m[a.name] = { name: a.name, id: a.guid ?? null, icon: a.abilityIcon ?? null, school: SCHOOLS[a.type] ?? "chaos", avg: null, max: null, cast: true };
         }
       }
-    } catch (e) { note(`trash casts ${c.key}`, e); }
+    } catch (e) { if (!quiet(e)) note(`trash casts ${code}`, e); }
   }
-  return { at: Date.now(), from: best.code, mobs: Object.fromEntries(Object.entries(mobs).map(([k, v]) => [k, { ...v, abilities: Object.values(v.abilities) }])) };
+  return { mobs, ab, packs: packs.length };
+}
+
+function mergeTrash(reps) {
+  const list = Object.values(reps).filter((r) => r.packs);
+  const n = list.length, out = {};
+  for (const r of list) for (const [nm, encs] of Object.entries(r.mobs)) {
+    const m = (out[nm] ??= { seen: 0, by: {}, counts: [], abilities: {} });
+    m.seen++;
+    m.counts.push(Object.values(encs).reduce((a, b) => a + b, 0));
+    for (const e of Object.keys(encs)) m.by[e] = (m.by[e] ?? 0) + 1;
+    for (const [an, a] of Object.entries(r.ab?.[nm] ?? {})) if (!m.abilities[an] || (a.avg && !m.abilities[an].avg)) m.abilities[an] = a;
+  }
+  const mobs = {};
+  for (const [nm, m] of Object.entries(out)) {
+    if (n >= 4 && m.seen < 2) continue;
+    const ranked = Object.entries(m.by).sort((a, b) => b[1] - a[1]);
+    const encs = ranked.filter(([, k]) => k >= Math.max(1, m.seen * 0.34)).map(([e]) => +e);
+    const cs = m.counts.sort((a, b) => a - b);
+    mobs[nm] = { count: cs[cs.length >> 1], enc: +ranked[0][0], encs, seen: m.seen, abilities: Object.values(m.abilities) };
+  }
+  return { reports: n, mobs };
 }
 
 const CUES = { 251084: ["Fireball", "Bellowing Roar"], 3349: ["Spider Form", "Dread Raven Form", "Thunder Lizard Form"] };
@@ -641,11 +648,21 @@ async function main() {
     try { const t = await logTimeline(c.enc, state.top[c.enc].from, state.top[c.enc].dmg, kills); state.logtl[c.enc] = t ? { ...t, pre: isPre(state.top[c.enc]) } : { at: now }; } catch (e) { note(`timeline ${c.enc}`, e); }
   }
   state.raidTrash ??= {};
+  state.trashRep ??= {};
   for (const c of Object.values(ctx)) {
-    if (!canSpend(budget.limit * 0.25) || !stale(state.raidTrash, c.key, 7 * DAY)) continue;
-    const cand = [...new Set(c.z.encounters.slice().reverse().flatMap((e) => (state.top[e.id]?.from ?? []).slice(0, 2).map((f) => f[0])))];
-    if (!cand.length) continue;
-    try { const t = await raidTrash(c, cand); if (t) state.raidTrash[c.key] = t; } catch (e) { note(`raid trash ${c.key}`, e); }
+    let tr = state.trashRep[c.key];
+    if (!tr || now - tr.at > 3 * DAY) {
+      const sm = state.sample[c.z.id] ?? {};
+      const full = Object.entries(sm).map(([code, v]) => [code, new Set(v.f.filter((f) => f[1]).map((f) => f[0])).size]).filter(([, k]) => k >= 2).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([code]) => code);
+      if (!full.length) continue;
+      tr = state.trashRep[c.key] = { at: now, codes: full, reps: {} };
+    }
+    for (const code of tr.codes.filter((x) => !tr.reps[x]).slice(0, 3)) {
+      if (!canSpend(budget.limit * 0.15)) break;
+      try { tr.reps[code] = await trashReport(c, code); } catch (e) { if (!quiet(e)) note(`raid trash ${c.key}`, e); tr.reps[code] = { mobs: {}, ab: {}, packs: 0 }; }
+    }
+    const merged = mergeTrash(tr.reps);
+    if (merged.reports) state.raidTrash[c.key] = { at: now, ...merged };
   }
   for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.trash, c.enc, 7 * DAY)).sort(oldest(state.trash))) {
     if (!canSpend(budget.limit * 0.25)) break;
