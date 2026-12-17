@@ -600,15 +600,19 @@ async function main() {
     state.sample[c.z.id] = Object.fromEntries(keep);
   }
 
-  if (guild && (now - (state.guild.at ?? 0) > 6 * 3600e3) && canSpend(budget.limit * 0.4)) {
-    const res = {};
+  if (guild && (now - (state.guild.at ?? 0) > 50 * 60e3) && canSpend(60)) {
+    const allEnc = new Set(Object.values(ctx).flatMap((c) => [...c.encIds]));
+    const gs = { pulls: {}, codes: [] };
+    let done = false;
     try {
-      for (const c of Object.values(ctx)) {
-        const gs = { pulls: {} };
-        await window(gs, c.z, c.encIds, SINCE, now, { args: ",$g:Int", use: ",guildID:$g", vars: { g: guild.id } });
-        Object.assign(res, summarize(gs.pulls, c.encIds));
+      for (let page = 1; page < 20; page++) {
+        if (!canSpend(20)) break;
+        const r = (await gql(`query($g:Int,$p:Int,$s:Float,$e:Float){reportData{reports(guildID:$g,page:$p,limit:25,startTime:$s,endTime:$e){has_more_pages data{code startTime fights(killType:Encounters){id encounterID kill fightPercentage startTime endTime}}}}}`,
+          { g: guild.id, p: page, s: SINCE, e: now })).reportData.reports;
+        r.data.forEach((rep) => record(gs, rep, allEnc));
+        if (!r.has_more_pages || !r.data.length) { done = true; break; }
       }
-      state.guild = { at: now, enc: res };
+      if (done) state.guild = { at: now, enc: summarize(gs.pulls, allEnc), reports: gs.codes.length };
     } catch (e) { note("guild logs", e); }
   }
 
