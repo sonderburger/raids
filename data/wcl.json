@@ -1,5 +1,5 @@
 {
- "updated": 1797626332,
+ "updated": 1797629937,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797626333872,
+    "at": 1797629938321,
     "reports": 6,
     "mobs": {
      "Deepscar Seer": {
@@ -1954,8 +1954,8 @@
     "3485": {
      "name": "Ravus and Darlissa",
      "kills": {
-      "at": 1797605367590,
-      "count": 2066,
+      "at": 1797629944687,
+      "count": 2442,
       "capped": false
      },
      "week": {
@@ -2903,8 +2903,8 @@
     "3487": {
      "name": "Del'lynar Songwood",
      "kills": {
-      "at": 1797605377300,
-      "count": 2271,
+      "at": 1797629950388,
+      "count": 2620,
       "capped": false
      },
      "week": {
@@ -4556,8 +4556,8 @@
     "3490": {
      "name": "Sonya Darkhallow",
      "kills": {
-      "at": 1797605378710,
-      "count": 369
+      "at": 1797629951329,
+      "count": 540
      },
      "week": {
       "pulls": 336,
@@ -5812,7 +5812,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797626333872,
+    "at": 1797629938321,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -8111,8 +8111,8 @@
     "3340": {
      "name": "Sylvestris Dusksong",
      "kills": {
-      "at": 1797605412440,
-      "count": 3623,
+      "at": 1797629977190,
+      "count": 3683,
       "capped": true
      },
      "week": {
@@ -8688,9 +8688,9 @@
     "3341": {
      "name": "Anara Chillwind",
      "kills": {
-      "at": 1797605397767,
-      "count": 3331,
-      "capped": false
+      "at": 1797629964408,
+      "count": 3425,
+      "capped": true
      },
      "week": {
       "pulls": 259,
@@ -9346,8 +9346,8 @@
     "3342": {
      "name": "Elder Minderel",
      "kills": {
-      "at": 1797605400863,
-      "count": 1893,
+      "at": 1797629968721,
+      "count": 1984,
       "capped": false
      },
      "week": {
@@ -10027,8 +10027,8 @@
     "3343": {
      "name": "Tracker Stillwind",
      "kills": {
-      "at": 1797605404680,
-      "count": 1632,
+      "at": 1797629971416,
+      "count": 1739,
       "capped": false
      },
      "week": {
@@ -11249,9 +11249,9 @@
     "3346": {
      "name": "Kathris the Haunted",
      "kills": {
-      "at": 1797605387831,
-      "count": 3414,
-      "capped": false
+      "at": 1797629957553,
+      "count": 3505,
+      "capped": true
      },
      "week": {
       "pulls": 374,
@@ -14121,10 +14121,16 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "kills 3347: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "guild logs: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 841
+  "left": 735.45
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
