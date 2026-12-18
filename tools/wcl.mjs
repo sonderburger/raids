@@ -336,11 +336,13 @@ async function trashReport(c, code) {
   fights.forEach((f, i) => {
     if (f.encounterID || f.endTime <= f.startTime || bossNames.has(f.name) || !ok(f)) return;
     const next = fights.slice(i + 1).find((x) => c.encIds.has(x.encounterID) && x.kill);
+    const prevBoss = fights.slice(0, i).reverse().find((x) => c.encIds.has(x.encounterID));
+    const leftover = prevBoss && f.startTime - prevBoss.endTime < 60e3;
     if (!next) return;
     packs.push(f.id);
     for (const n of f.enemyNPCs ?? []) {
       const nm = names[n.gameID] ?? String(n.gameID);
-      if (adds.has(nm) || CRITTERS.test(nm) || /^\d+$/.test(nm)) continue;
+      if ((leftover && adds.has(nm)) || CRITTERS.test(nm) || /^\d+$/.test(nm)) continue;
       const m = (mobs[nm] ??= {});
       m[next.encounterID] = (m[next.encounterID] ?? 0) + (n.instanceCount ?? 1);
     }
@@ -705,7 +707,8 @@ async function main() {
       if (!full.length) continue;
       tr = state.trashRep[c.key] = { at: now, codes: full, reps: {} };
     }
-    for (const code of tr.codes.filter((x) => !tr.reps[x]).slice(0, 3)) {
+    if (tr.v !== 2) { tr.v = 2; tr.reps = {}; }
+    for (const code of tr.codes.filter((x) => !tr.reps[x]).slice(0, 4)) {
       if (!canSpend(budget.limit * 0.15)) break;
       try { tr.reps[code] = await trashReport(c, code); } catch (e) { if (!quiet(e)) note(`raid trash ${c.key}`, e); tr.reps[code] = { mobs: {}, ab: {}, packs: 0 }; }
     }
