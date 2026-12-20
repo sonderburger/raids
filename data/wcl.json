@@ -1,5 +1,5 @@
 {
- "updated": 1797741746,
+ "updated": 1797745102,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797741747137,
+    "at": 1797745103479,
     "reports": 6,
     "mobs": {
      "Deepscar Seer": {
@@ -1457,7 +1457,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484401664,
+      "at": 1797745170671,
       "kills": 5,
       "len": 147,
       "phases": [
@@ -1875,7 +1875,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484403986,
+      "at": 1797745173661,
       "kills": 5,
       "len": 135,
       "phases": [
@@ -1948,8 +1948,8 @@
     "3485": {
      "name": "Ravus and Darlissa",
      "kills": {
-      "at": 1797721488572,
-      "count": 3264,
+      "at": 1797745113511,
+      "count": 3444,
       "capped": true
      },
      "week": {
@@ -2330,14 +2330,14 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484408456,
+      "at": 1797745179726,
       "kills": 5,
-      "len": 144,
+      "len": 141,
       "phases": [
        {
         "name": "Full fight",
         "start": 0,
-        "len": 144,
+        "len": 141,
         "rows": [
          {
           "name": "Ravish",
@@ -2346,12 +2346,12 @@
           "school": "physical",
           "src": "Darlissa",
           "times": [
-           11.9,
+           12,
+           14.7,
            24.3,
-           28,
+           29.2,
            39,
-           43.8,
-           51.1,
+           49.9,
            56,
            65.7,
            68.1,
@@ -2360,10 +2360,10 @@
            93.7,
            102.9,
            109.5,
-           118.9,
-           123.9,
-           130,
-           137.9
+           119.8,
+           120.3,
+           130.1,
+           133.7
           ],
           "seen": 5
          },
@@ -2374,11 +2374,11 @@
           "school": "physical",
           "src": "Darlissa",
           "times": [
-           15.6,
-           46.1,
-           76.5,
-           106.9,
-           137.3
+           15.8,
+           46.2,
+           76.7,
+           107.1,
+           137.4
           ],
           "seen": 5
          },
@@ -2389,16 +2389,16 @@
           "school": "shadow",
           "src": "Darlissa",
           "times": [
-           19.1,
-           39.7,
+           19,
+           40,
            43.4,
-           59.2,
-           65.3,
+           60.4,
            79.9,
-           99.3,
-           107.2,
-           113.9,
-           118.8
+           82.3,
+           100.6,
+           110.9,
+           120,
+           125.3
           ],
           "seen": 5
          },
@@ -2409,12 +2409,12 @@
           "school": "shadow",
           "src": "Ravus",
           "times": [
-           22.2,
-           52.4,
-           82.8,
-           109.4,
-           113.5,
-           116.6
+           22.3,
+           52.6,
+           83,
+           113.1,
+           130.4,
+           119.9
           ],
           "seen": 5
          },
@@ -2425,9 +2425,9 @@
           "school": "physical",
           "src": "Ravus",
           "times": [
-           25.4,
-           65.6,
-           105.7
+           25.5,
+           65.7,
+           105.8
           ],
           "seen": 5
          }
@@ -2806,7 +2806,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484397518,
+      "at": 1797745164735,
       "kills": 5,
       "len": 140,
       "phases": [
@@ -2822,7 +2822,7 @@
           "school": "nature",
           "src": "Elder Tangleclaw",
           "times": [
-           8.8,
+           8.9,
            23.5,
            36.7,
            51.5,
@@ -2830,8 +2830,7 @@
            81,
            94.4,
            107.7,
-           122.3,
-           134.5
+           122.3
           ],
           "seen": 5
          },
@@ -2843,7 +2842,7 @@
           "src": "Elder Tangleclaw",
           "times": [
            14.3,
-           59.5
+           60
           ],
           "seen": 5
          },
@@ -2855,7 +2854,7 @@
           "src": "Wind Totem",
           "times": [
            16,
-           78.4
+           78.2
           ],
           "seen": 5
          },
@@ -2891,8 +2890,8 @@
     "3487": {
      "name": "Del'lynar Songwood",
      "kills": {
-      "at": 1797721496933,
-      "count": 3370,
+      "at": 1797745122132,
+      "count": 3549,
       "capped": true
      },
      "week": {
@@ -3271,7 +3270,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484406314,
+      "at": 1797745176821,
       "kills": 5,
       "len": 155,
       "phases": [
@@ -4469,14 +4468,14 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484399557,
+      "at": 1797745167708,
       "kills": 5,
-      "len": 138,
+      "len": 133,
       "phases": [
        {
         "name": "Full fight",
         "start": 0,
-        "len": 138,
+        "len": 133,
         "rows": [
          {
           "name": "Fixate",
@@ -4487,9 +4486,9 @@
           "times": [
            1,
            22.1,
-           43,
-           64,
-           83.3,
+           43.1,
+           64.1,
+           85.1,
            104.4,
            122
           ],
@@ -4509,8 +4508,8 @@
            73.4,
            88,
            105,
-           120.2,
-           136.6
+           119.6,
+           135.5
           ],
           "seen": 5
          },
@@ -4523,9 +4522,9 @@
           "times": [
            20.4,
            45.9,
-           72.8,
-           98.4,
-           123.7
+           71.9,
+           97,
+           122.5
           ],
           "seen": 5
          },
@@ -4536,8 +4535,7 @@
           "school": "physical",
           "src": "Khalith the Dreadspinner",
           "times": [
-           55,
-           35.3
+           86
           ],
           "seen": 4
          }
@@ -4550,8 +4548,9 @@
     "3490": {
      "name": "Sonya Darkhallow",
      "kills": {
-      "at": 1797721498567,
-      "count": 927
+      "at": 1797745125714,
+      "count": 1003,
+      "capped": false
      },
      "week": {
       "pulls": 578,
@@ -5077,7 +5076,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484886568,
+      "at": 1797745182516,
       "kills": 5,
       "len": 278,
       "phases": [
@@ -5695,7 +5694,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484395405,
+      "at": 1797745161496,
       "kills": 5,
       "len": 98,
       "phases": [
@@ -5711,13 +5710,13 @@
           "school": "frost",
           "src": "Chillhowl",
           "times": [
-           9.4,
-           19.2,
+           9.5,
+           19.3,
            28.9,
            39.8,
-           58.1,
-           69.3,
-           80,
+           55.8,
+           66.8,
+           76.5,
            89.2
           ],
           "seen": 5
@@ -5729,13 +5728,13 @@
           "school": "frost",
           "src": "Chillhowl",
           "times": [
-           11.9,
-           21.5,
+           11.8,
+           21,
            31.2,
-           52.2,
-           61.9,
-           71.6,
-           83.4
+           53.1,
+           63.9,
+           73.7,
+           85
           ],
           "seen": 5
          },
@@ -5747,10 +5746,10 @@
           "src": "Chillhowl",
           "times": [
            15.8,
-           36.4,
-           58.3,
-           78.4,
-           82.9,
+           17.3,
+           49.8,
+           75.3,
+           76.8,
            84
           ],
           "seen": 5
@@ -5766,18 +5765,6 @@
            91.2
           ],
           "seen": 5
-         },
-         {
-          "name": "Snowdrift",
-          "id": 1305338,
-          "icon": "spell_frost_chillingblast.jpg",
-          "school": "frost",
-          "src": "Chillhowl",
-          "times": [
-           50.9,
-           53
-          ],
-          "seen": 4
          },
          {
           "name": "Furious Smash",
@@ -5806,7 +5793,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797741747137,
+    "at": 1797745103479,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -6965,7 +6952,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484889067,
+      "at": 1797745185823,
       "kills": 5,
       "len": 132,
       "phases": [
@@ -7322,7 +7309,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484891778,
+      "at": 1797745189386,
       "kills": 5,
       "len": 163,
       "phases": [
@@ -8521,7 +8508,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484903741,
+      "at": 1797745201971,
       "kills": 5,
       "len": 162,
       "phases": [
@@ -8664,8 +8651,8 @@
     "3341": {
      "name": "Anara Chillwind",
      "kills": {
-      "at": 1797721513577,
-      "count": 3700,
+      "at": 1797745140920,
+      "count": 3784,
       "capped": true
      },
      "week": {
@@ -9185,7 +9172,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484906764,
+      "at": 1797745205577,
       "kills": 5,
       "len": 121,
       "phases": [
@@ -9316,8 +9303,8 @@
     "3342": {
      "name": "Elder Minderel",
      "kills": {
-      "at": 1797721522736,
-      "count": 2347,
+      "at": 1797745149476,
+      "count": 2477,
       "capped": false
      },
      "week": {
@@ -9862,7 +9849,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484909573,
+      "at": 1797745208797,
       "kills": 5,
       "len": 264,
       "phases": [
@@ -9943,12 +9930,12 @@
           "school": "frost",
           "src": "Elder Minderel",
           "times": [
-           120.2,
+           118.8,
            158.8,
            203.8,
            248.8
           ],
-          "seen": 5
+          "seen": 4
          },
          {
           "name": "Moonfire",
@@ -10447,7 +10434,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484912783,
+      "at": 1797745212243,
       "kills": 5,
       "len": 139,
       "phases": [
@@ -10833,7 +10820,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484899102,
+      "at": 1797745198753,
       "kills": 5,
       "len": 91,
       "phases": [
@@ -11139,7 +11126,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484894115,
+      "at": 1797745192522,
       "kills": 5,
       "len": 94,
       "phases": [
@@ -11219,8 +11206,8 @@
     "3346": {
      "name": "Kathris the Haunted",
      "kills": {
-      "at": 1797721505933,
-      "count": 3760,
+      "at": 1797745133349,
+      "count": 3844,
       "capped": true
      },
      "week": {
@@ -11613,7 +11600,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484896802,
+      "at": 1797745195655,
       "kills": 5,
       "len": 122,
       "phases": [
@@ -12398,7 +12385,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484915070,
+      "at": 1797745215313,
       "kills": 5,
       "len": 224,
       "phases": [
@@ -12683,7 +12670,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484917625,
+      "at": 1797745218838,
       "kills": 5,
       "len": 217,
       "phases": [
@@ -13167,7 +13154,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484919854,
+      "at": 1797745222411,
       "kills": 5,
       "len": 216,
       "phases": [
@@ -13835,7 +13822,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797484922268,
+      "at": 1797745225800,
       "kills": 5,
       "len": 485,
       "phases": [
@@ -14092,10 +14079,16 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "kills 3343: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "guild logs: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 822.8
+  "left": 260.52
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
