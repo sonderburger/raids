@@ -1,5 +1,5 @@
 {
- "updated": 1797749570,
+ "updated": 1797753100,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797749571787,
+    "at": 1797753101863,
     "reports": 6,
     "mobs": {
      "Deepscar Seer": {
@@ -1181,10 +1181,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 288,
-      "kills": 215,
-      "wipes": 73,
-      "avgKill": 186
+      "pulls": 272,
+      "kills": 206,
+      "wipes": 66,
+      "avgKill": 188
      },
      "guild": {
       "pulls": 7,
@@ -1556,9 +1556,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 338,
-      "kills": 239,
-      "wipes": 99,
+      "pulls": 325,
+      "kills": 227,
+      "wipes": 98,
       "avgKill": 185
      },
      "guild": {
@@ -1953,10 +1953,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 173,
-      "kills": 96,
-      "wipes": 77,
-      "avgKill": 188
+      "pulls": 175,
+      "kills": 94,
+      "wipes": 81,
+      "avgKill": 191
      },
      "guild": {
       "pulls": 1,
@@ -2445,10 +2445,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 274,
-      "kills": 214,
-      "wipes": 60,
-      "avgKill": 204
+      "pulls": 273,
+      "kills": 206,
+      "wipes": 67,
+      "avgKill": 207
      },
      "guild": {
       "pulls": 6,
@@ -2895,9 +2895,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 189,
-      "kills": 93,
-      "wipes": 96,
+      "pulls": 180,
+      "kills": 87,
+      "wipes": 93,
       "avgKill": 219
      },
      "guild": {
@@ -3370,10 +3370,10 @@
       "count": 32
      },
      "week": {
-      "pulls": 44,
-      "kills": 0,
-      "wipes": 44,
-      "avgKill": null
+      "pulls": 66,
+      "kills": 1,
+      "wipes": 65,
+      "avgKill": 501
      },
      "guild": {
       "pulls": 0,
@@ -4162,9 +4162,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 344,
-      "kills": 246,
-      "wipes": 98,
+      "pulls": 337,
+      "kills": 238,
+      "wipes": 99,
       "avgKill": 212
      },
      "guild": {
@@ -4565,10 +4565,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 591,
-      "kills": 16,
-      "wipes": 575,
-      "avgKill": 320
+      "pulls": 558,
+      "kills": 17,
+      "wipes": 541,
+      "avgKill": 328
      },
      "guild": {
       "pulls": 10,
@@ -4697,15 +4697,15 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797666562215,
+      "at": 1797753121152,
       "wipes": 10,
       "cut": 2,
       "spells": [
        {
-        "name": "Deepening Shadows",
-        "icon": "spell_shadow_auraofdarkness.jpg",
-        "school": "shadow",
-        "deaths": 5
+        "name": "Fan of Knives",
+        "icon": "ability_rogue_fanofknives.jpg",
+        "school": "physical",
+        "deaths": 10
        },
        {
         "name": "Shadow Sphere",
@@ -4717,7 +4717,7 @@
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 4
+        "deaths": 2
        },
        {
         "name": "Mark of the Raven",
@@ -4726,10 +4726,10 @@
         "deaths": 2
        },
        {
-        "name": "Fan of Knives",
-        "icon": "ability_rogue_fanofknives.jpg",
-        "school": "physical",
-        "deaths": 2
+        "name": "Shadow Pool",
+        "icon": "ability_rogue_envelopingshadows.jpg",
+        "school": "shadow",
+        "deaths": 1
        }
       ]
      },
@@ -5280,9 +5280,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 300,
-      "kills": 282,
-      "wipes": 18,
+      "pulls": 290,
+      "kills": 271,
+      "wipes": 19,
       "avgKill": 146
      },
      "guild": {
@@ -5805,7 +5805,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797749571787,
+    "at": 1797753101863,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -7427,7 +7427,7 @@
      "top": {
       "fights": 10,
       "pre": false,
-      "at": 1797666551989,
+      "at": 1797753110128,
       "comp": {
        "tanks": 1.9,
        "healers": 3.9,
@@ -12810,7 +12810,7 @@
      "top": {
       "fights": 10,
       "pre": false,
-      "at": 1797666555272,
+      "at": 1797753114288,
       "comp": {
        "tanks": 2,
        "healers": 4.6,
@@ -13384,7 +13384,7 @@
      "top": {
       "fights": 10,
       "pre": false,
-      "at": 1797666560137,
+      "at": 1797753118812,
       "comp": {
        "tanks": 2.7,
        "healers": 7.2,
@@ -13399,8 +13399,8 @@
         "school": "fire",
         "icon": "spell_fire_flamebolt.jpg",
         "id": 18392,
-        "pct": 46.5,
-        "avg": 3349,
+        "pct": 46.2,
+        "avg": 3344,
         "max": 4166,
         "lo": 2632,
         "hi": 4166
@@ -13410,7 +13410,7 @@
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 14.9,
+        "pct": 14.6,
         "avg": 329,
         "max": null,
         "lo": null,
@@ -13421,8 +13421,8 @@
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 12.7,
-        "avg": 354,
+        "pct": 12.8,
+        "avg": 359,
         "max": null,
         "lo": null,
         "hi": null
@@ -13432,8 +13432,8 @@
         "school": "fire",
         "icon": "spell_fire_fire.jpg",
         "id": 18435,
-        "pct": 9.3,
-        "avg": 5942,
+        "pct": 9.5,
+        "avg": 5964,
         "max": 7468,
         "lo": 2418,
         "hi": 7468
@@ -13443,8 +13443,8 @@
         "school": "physical",
         "icon": "ability_warrior_cleave.jpg",
         "id": 19983,
-        "pct": 4.8,
-        "avg": 2114,
+        "pct": 4.9,
+        "avg": 2106,
         "max": 3013,
         "lo": 1037,
         "hi": 3013
@@ -13454,8 +13454,8 @@
         "school": "fire",
         "icon": "spell_fire_flameblades.jpg",
         "id": 1298438,
-        "pct": 3.8,
-        "avg": 1893,
+        "pct": 3.9,
+        "avg": 1921,
         "max": 2475,
         "lo": 1279,
         "hi": 1935
@@ -13465,8 +13465,8 @@
         "school": "physical",
         "icon": "inv_axe_02.jpg",
         "id": 1,
-        "pct": 3.3,
-        "avg": 351,
+        "pct": 3.5,
+        "avg": 353,
         "max": null,
         "lo": null,
         "hi": null
@@ -13476,7 +13476,7 @@
         "school": "fire",
         "icon": "spell_fire_selfdestruct.jpg",
         "id": 1298428,
-        "pct": 1.5,
+        "pct": 1.7,
         "avg": 2649,
         "max": 3177,
         "lo": 2471,
@@ -13488,10 +13488,10 @@
         "icon": "inv_misc_monsterscales_05.jpg",
         "id": 15847,
         "pct": 1,
-        "avg": 627,
-        "max": 892,
+        "avg": 618,
+        "max": 817,
         "lo": 375,
-        "hi": 892
+        "hi": 817
        },
        {
         "name": "Wing Buffet",
@@ -13499,7 +13499,7 @@
         "icon": "inv_misc_monsterscales_14.jpg",
         "id": 18500,
         "pct": 0.9,
-        "avg": 1459,
+        "avg": 1457,
         "max": 1817,
         "lo": 1021,
         "hi": 1817
@@ -13510,7 +13510,7 @@
         "icon": "inv_gauntlets_05.jpg",
         "id": 19633,
         "pct": 0.6,
-        "avg": 1945,
+        "avg": 1963,
         "max": 2519,
         "lo": 2005,
         "hi": 2519
@@ -13520,18 +13520,18 @@
         "school": "fire",
         "icon": "spell_fire_fire.jpg",
         "id": 1297588,
-        "pct": 0.6,
-        "avg": 5645,
+        "pct": 0.5,
+        "avg": 5760,
         "max": 7368,
         "lo": 6698,
         "hi": 7368
        }
       ],
       "schools": {
-       "fire": 61.7,
-       "physical": 38.2
+       "fire": 61.8,
+       "physical": 38.3
       },
-      "tables": 9
+      "tables": 8
      },
      "deadly": {
       "at": 1797728232908,
@@ -14092,10 +14092,12 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "retable yXZ1nVvtxbWrPdLk: [{\"message\":\"You do not have permission to view this report.\",\"locations\":[{\"line\":1,\"column\":86}],\"path\":[\"reportData\",\"report\"]}]"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 463.57000000000005
+  "left": 359.57000000000005
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
