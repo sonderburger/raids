@@ -1,5 +1,5 @@
 {
- "updated": 1797728125,
+ "updated": 1797731350,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797728126946,
+    "at": 1797731351490,
     "reports": 6,
     "mobs": {
      "Deepscar Seer": {
@@ -1181,10 +1181,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 264,
-      "kills": 210,
-      "wipes": 54,
-      "avgKill": 181
+      "pulls": 256,
+      "kills": 204,
+      "wipes": 52,
+      "avgKill": 182
      },
      "guild": {
       "pulls": 7,
@@ -1556,9 +1556,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 326,
-      "kills": 254,
-      "wipes": 72,
+      "pulls": 318,
+      "kills": 248,
+      "wipes": 70,
       "avgKill": 183
      },
      "guild": {
@@ -1953,10 +1953,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 183,
-      "kills": 116,
-      "wipes": 67,
-      "avgKill": 187
+      "pulls": 186,
+      "kills": 111,
+      "wipes": 75,
+      "avgKill": 189
      },
      "guild": {
       "pulls": 1,
@@ -2445,9 +2445,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 271,
-      "kills": 225,
-      "wipes": 46,
+      "pulls": 259,
+      "kills": 216,
+      "wipes": 43,
       "avgKill": 197
      },
      "guild": {
@@ -2896,10 +2896,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 216,
-      "kills": 108,
-      "wipes": 108,
-      "avgKill": 216
+      "pulls": 217,
+      "kills": 100,
+      "wipes": 117,
+      "avgKill": 218
      },
      "guild": {
       "pulls": 1,
@@ -3371,9 +3371,9 @@
       "count": 32
      },
      "week": {
-      "pulls": 55,
+      "pulls": 49,
       "kills": 0,
-      "wipes": 55,
+      "wipes": 49,
       "avgKill": null
      },
      "guild": {
@@ -4151,9 +4151,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 324,
-      "kills": 246,
-      "wipes": 78,
+      "pulls": 304,
+      "kills": 238,
+      "wipes": 66,
       "avgKill": 209
      },
      "guild": {
@@ -4554,10 +4554,10 @@
       "count": 927
      },
      "week": {
-      "pulls": 689,
-      "kills": 25,
-      "wipes": 664,
-      "avgKill": 317
+      "pulls": 675,
+      "kills": 23,
+      "wipes": 652,
+      "avgKill": 319
      },
      "guild": {
       "pulls": 10,
@@ -5269,9 +5269,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 319,
+      "pulls": 317,
       "kills": 303,
-      "wipes": 16,
+      "wipes": 14,
       "avgKill": 144
      },
      "guild": {
@@ -5806,7 +5806,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797728126946,
+    "at": 1797731351490,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -14074,12 +14074,10 @@
    }
   }
  },
- "errors": [
-  "deaths 251084: [{\"message\":\"You do not have permission to view this report.\",\"locations\":[{\"line\":1,\"column\":86}],\"path\":[\"reportData\",\"report\"]}]"
- ],
+ "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 477.78999999999996
+  "left": 422.78999999999996
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
