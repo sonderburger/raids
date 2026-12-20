@@ -1,5 +1,5 @@
 {
- "updated": 1797756312,
+ "updated": 1797759497,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797756313753,
+    "at": 1797759498626,
     "reports": 6,
     "mobs": {
      "Deepscar Seer": {
@@ -3573,7 +3573,7 @@
       ]
      },
      "logtl": {
-      "at": 1797497671565,
+      "at": 1797759501228,
       "from": [
        "71nHzpNrGLbtMKkw",
        71
@@ -3924,7 +3924,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797497671145,
+      "at": 1797759500917,
       "kills": 3,
       "len": 505,
       "phases": [
@@ -5805,7 +5805,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797756313753,
+    "at": 1797759498626,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -14094,12 +14094,14 @@
   }
  },
  "errors": [
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
   "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
   "guild logs: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]"
  ],
  "budget": {
   "limit": 1000,
-  "left": 613.5
+  "left": 595.5
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
