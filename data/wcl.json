@@ -1,5 +1,5 @@
 {
- "updated": 1797935030,
+ "updated": 1797938308,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797935030849,
+    "at": 1797938309171,
     "reports": 8,
     "mobs": {
      "Deepscar Seer": {
@@ -5796,7 +5796,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797935030849,
+    "at": 1797938309171,
     "reports": 8,
     "mobs": {
      "Spectral Mauler": {
@@ -14178,10 +14178,16 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "kills 3346: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "guild logs: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 614.76
+  "left": 567.47
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
