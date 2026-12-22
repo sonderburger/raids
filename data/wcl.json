@@ -1,5 +1,5 @@
 {
- "updated": 1797972414,
+ "updated": 1797972975,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797972414959,
+    "at": 1797972977039,
     "reports": 8,
     "mobs": {
      "Deepscar Seer": {
@@ -1178,10 +1178,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 272,
-      "kills": 179,
-      "wipes": 93,
-      "avgKill": 182
+      "pulls": 267,
+      "kills": 178,
+      "wipes": 89,
+      "avgKill": 183
      },
      "guild": {
       "pulls": 8,
@@ -1547,10 +1547,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 334,
-      "kills": 195,
-      "wipes": 139,
-      "avgKill": 180
+      "pulls": 325,
+      "kills": 192,
+      "wipes": 133,
+      "avgKill": 181
      },
      "guild": {
       "pulls": 16,
@@ -1957,9 +1957,9 @@
      },
      "week": {
       "pulls": 223,
-      "kills": 95,
-      "wipes": 128,
-      "avgKill": 193
+      "kills": 92,
+      "wipes": 131,
+      "avgKill": 192
      },
      "guild": {
       "pulls": 2,
@@ -2448,9 +2448,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 308,
-      "kills": 189,
-      "wipes": 119,
+      "pulls": 298,
+      "kills": 185,
+      "wipes": 113,
       "avgKill": 197
      },
      "guild": {
@@ -2904,9 +2904,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 330,
-      "kills": 83,
-      "wipes": 247,
+      "pulls": 323,
+      "kills": 81,
+      "wipes": 242,
       "avgKill": 209
      },
      "guild": {
@@ -4159,10 +4159,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 328,
-      "kills": 196,
-      "wipes": 132,
-      "avgKill": 197
+      "pulls": 327,
+      "kills": 197,
+      "wipes": 130,
+      "avgKill": 198
      },
      "guild": {
       "pulls": 13,
@@ -4562,10 +4562,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 773,
-      "kills": 36,
-      "wipes": 737,
-      "avgKill": 319
+      "pulls": 724,
+      "kills": 32,
+      "wipes": 692,
+      "avgKill": 313
      },
      "guild": {
       "pulls": 17,
@@ -5796,7 +5796,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797972414959,
+    "at": 1797972977039,
     "reports": 8,
     "mobs": {
      "Spectral Mauler": {
@@ -6818,8 +6818,8 @@
       "capped": true
      },
      "week": {
-      "pulls": 236,
-      "kills": 227,
+      "pulls": 229,
+      "kills": 220,
       "wipes": 9,
       "avgKill": 186
      },
@@ -7126,10 +7126,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 247,
-      "kills": 177,
-      "wipes": 70,
-      "avgKill": 220
+      "pulls": 234,
+      "kills": 170,
+      "wipes": 64,
+      "avgKill": 219
      },
      "guild": {
       "pulls": 5,
@@ -7504,10 +7504,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 210,
-      "kills": 187,
-      "wipes": 23,
-      "avgKill": 236
+      "pulls": 197,
+      "kills": 176,
+      "wipes": 21,
+      "avgKill": 237
      },
      "guild": {
       "pulls": 7,
@@ -8188,10 +8188,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 170,
-      "kills": 162,
+      "pulls": 161,
+      "kills": 153,
       "wipes": 8,
-      "avgKill": 231
+      "avgKill": 229
      },
      "guild": {
       "pulls": 2,
@@ -8765,10 +8765,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 234,
-      "kills": 103,
-      "wipes": 131,
-      "avgKill": 162
+      "pulls": 216,
+      "kills": 94,
+      "wipes": 122,
+      "avgKill": 160
      },
      "guild": {
       "pulls": 7,
@@ -9424,10 +9424,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 263,
-      "kills": 100,
-      "wipes": 163,
-      "avgKill": 364
+      "pulls": 242,
+      "kills": 94,
+      "wipes": 148,
+      "avgKill": 360
      },
      "guild": {
       "pulls": 6,
@@ -10087,9 +10087,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 131,
-      "kills": 82,
-      "wipes": 49,
+      "pulls": 122,
+      "kills": 76,
+      "wipes": 46,
       "avgKill": 203
      },
      "guild": {
@@ -10675,10 +10675,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 227,
-      "kills": 204,
-      "wipes": 23,
-      "avgKill": 138
+      "pulls": 213,
+      "kills": 194,
+      "wipes": 19,
+      "avgKill": 139
      },
      "guild": {
       "pulls": 5,
@@ -10999,10 +10999,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 210,
-      "kills": 175,
-      "wipes": 35,
-      "avgKill": 209
+      "pulls": 196,
+      "kills": 167,
+      "wipes": 29,
+      "avgKill": 207
      },
      "guild": {
       "pulls": 4,
@@ -11309,10 +11309,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 286,
-      "kills": 151,
-      "wipes": 135,
-      "avgKill": 208
+      "pulls": 271,
+      "kills": 142,
+      "wipes": 129,
+      "avgKill": 207
      },
      "guild": {
       "pulls": 8,
@@ -11810,10 +11810,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 596,
-      "kills": 58,
-      "wipes": 538,
-      "avgKill": 299
+      "pulls": 556,
+      "kills": 52,
+      "wipes": 504,
+      "avgKill": 300
      },
      "guild": {
       "pulls": 7,
@@ -12505,10 +12505,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 139,
-      "kills": 44,
-      "wipes": 95,
-      "avgKill": 269
+      "pulls": 128,
+      "kills": 46,
+      "wipes": 82,
+      "avgKill": 267
      },
      "guild": {
       "pulls": 0,
@@ -12882,10 +12882,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 213,
-      "kills": 27,
-      "wipes": 186,
-      "avgKill": 316
+      "pulls": 233,
+      "kills": 26,
+      "wipes": 207,
+      "avgKill": 312
      },
      "guild": {
       "pulls": 0,
@@ -13253,14 +13253,14 @@
       "pre": false
      },
      "typ": {
-      "at": 1797745222411,
+      "at": 1797972990000,
       "kills": 5,
       "len": 216,
       "phases": [
        {
-        "name": "Opening",
+        "name": "Phase 1",
         "start": 0,
-        "len": 25,
+        "len": 118,
         "rows": [
          {
           "name": "Cosmic Wrath",
@@ -13275,26 +13275,36 @@
            10.4,
            14,
            16.6,
-           18.9,
-           21.3
+           19,
+           21.4,
+           57.8,
+           94,
+           96.7,
+           99,
+           101.3
           ],
           "seen": 5
-         }
-        ]
-       },
-       {
-        "name": "Dread Raven Form",
-        "start": 61,
-        "len": 108,
-        "rows": [
+         },
          {
-          "name": "Dread Raven Form",
-          "id": 1268774,
-          "icon": "spell_nature_ravenform.jpg",
+          "name": "Dreamfall",
+          "id": 1269045,
+          "icon": "spell_druid_sunfall.jpg",
           "school": "physical",
           "src": "Valdrus Blackthorne",
           "times": [
-           0
+           27.9,
+           32.6
+          ],
+          "seen": 5
+         },
+         {
+          "name": "Convoke the Spirits",
+          "id": 1269047,
+          "icon": "spell_nature_wispsplode.jpg",
+          "school": "physical",
+          "src": "Valdrus Blackthorne",
+          "times": [
+           67.8
           ],
           "seen": 5
          },
@@ -13305,11 +13315,100 @@
           "school": "physical",
           "src": "Valdrus Blackthorne",
           "times": [
-           12.8,
-           45.5,
-           90.4,
-           108.6,
-           125.5
+           73.9
+          ],
+          "seen": 4
+         },
+         {
+          "name": "Dreadful Screech",
+          "id": 1269585,
+          "icon": "spell_nzinsanity_fearofdeath.jpg",
+          "school": "physical",
+          "src": "Valdrus Blackthorne",
+          "times": [
+           76.1
+          ],
+          "seen": 4
+         },
+         {
+          "name": "Fixate",
+          "id": 1327369,
+          "icon": "ability_fixated_state_blue.jpg",
+          "school": "physical",
+          "src": "Wild Spirit",
+          "times": [
+           78.9,
+           87,
+           95.1,
+           103.6,
+           110.8
+          ],
+          "seen": 5
+         }
+        ],
+        "forms": [
+         {
+          "name": "Thunder Lizard Form",
+          "icon": "inv_minespider2_wetlands.jpg",
+          "t": 24.7,
+          "seen": 2,
+          "of": 5,
+          "alt": "Spider Form 2/5, Dread Raven Form 1/5"
+         },
+         {
+          "name": "Dread Raven Form",
+          "icon": "spell_nature_ravenform.jpg",
+          "t": 61.1,
+          "seen": 3,
+          "of": 5,
+          "alt": "Thunder Lizard Form 1/5, Spider Form 1/5"
+         },
+         {
+          "name": "Thunder Lizard Form",
+          "icon": "inv_minespider2_wetlands.jpg",
+          "t": 105.9,
+          "seen": 3,
+          "of": 4,
+          "alt": "Spider Form 1/4"
+         }
+        ]
+       },
+       {
+        "name": "Phase 2 (45%, Wild Form)",
+        "start": 118,
+        "len": 98,
+        "rows": [
+         {
+          "name": "Fixate",
+          "id": 1327369,
+          "icon": "ability_fixated_state_blue.jpg",
+          "school": "physical",
+          "src": "Wild Spirit",
+          "times": [
+           1.3,
+           9.4,
+           17.9,
+           26,
+           33.4,
+           41.8,
+           49.4,
+           57.7,
+           65.4,
+           73.7,
+           80.7,
+           88.4,
+           95.2
+          ],
+          "seen": 5
+         },
+         {
+          "name": "Wild Form",
+          "id": 1269150,
+          "icon": "achievement_dungeon_unboundabomination.jpg",
+          "school": "physical",
+          "src": "Valdrus Blackthorne",
+          "times": [
+           15
           ],
           "seen": 5
          },
@@ -13320,58 +13419,67 @@
           "school": "physical",
           "src": "Valdrus Blackthorne",
           "times": [
-           15.3
+           15.8
           ],
           "seen": 5
          },
          {
-          "name": "Fixate",
-          "id": 1327369,
-          "icon": "ability_fixated_state_blue.jpg",
+          "name": "Assimilation",
+          "id": 1269048,
+          "icon": "spell_fire_moltenbloodgreen.jpg",
           "school": "physical",
-          "src": "Wild Spirit",
+          "src": "Valdrus Blackthorne",
           "times": [
-           16.8,
-           24.9,
-           32.8,
-           41.1,
-           47.4,
-           55.5,
-           57.1,
-           64.4,
-           71.6,
-           79.7,
-           87.4,
-           95.9,
-           103.5,
-           112,
-           119.7,
-           128.2,
-           135.5
+           15.8
           ],
-          "seen": 4
+          "seen": 5
          },
          {
-          "name": "Cosmic Wrath",
-          "id": 1270178,
-          "icon": "spell_nature_lightning.jpg",
+          "name": "Malignancy",
+          "id": 1269624,
+          "icon": "ability_creature_poison_06.jpg",
           "school": "nature",
           "src": "Valdrus Blackthorne",
           "times": [
-           32.9,
-           35.4,
-           37.8,
-           40.2
+           15.8,
+           36.4,
+           58.2,
+           77.6
           ],
-          "seen": 4
+          "seen": 5
+         },
+         {
+          "name": "Dire Laceration",
+          "id": 1269603,
+          "icon": "ability_ironmaidens_corruptedblood.jpg",
+          "school": "physical",
+          "src": "Valdrus Blackthorne",
+          "times": [
+           17,
+           34,
+           52.2,
+           71.6,
+           91.7
+          ],
+          "seen": 5
+         },
+         {
+          "name": "Chain Lightning",
+          "id": 1269904,
+          "icon": "spell_nature_chainlightning.jpg",
+          "school": "nature",
+          "src": "Valdrus Blackthorne",
+          "times": [
+           29.8,
+           42.4,
+           54.6,
+           67.9,
+           81.9,
+           95.3
+          ],
+          "seen": 5
          }
         ]
-       },
-       {
-        "name": "Spider Form",
-        "start": 25,
-        "len": 36,
-        "rows": []
        }
       ],
       "pre": false
@@ -13456,10 +13564,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 723,
-      "kills": 295,
-      "wipes": 428,
-      "avgKill": 531
+      "pulls": 700,
+      "kills": 297,
+      "wipes": 403,
+      "avgKill": 527
      },
      "guild": {
       "pulls": 2,
@@ -14181,7 +14289,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 628.9
+  "left": 444.80999999999995
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
