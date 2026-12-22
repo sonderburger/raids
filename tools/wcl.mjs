@@ -403,9 +403,11 @@ function mergeTrash(reps) {
   return { reports: n, mobs };
 }
 
-const CUES = { 251084: ["Fireball", "Bellowing Roar"], 3349: ["Spider Form", "Dread Raven Form", "Thunder Lizard Form"] };
-const CUE_FIRST = { 251084: "Phase 1", 3349: "Opening" };
-const CUE_NAMES = { 251084: ["Phase 2 (she flies)", "Phase 3 (she lands)"], 3349: ["Spider Form", "Dread Raven Form", "Thunder Lizard Form"] };
+const CUES = { 251084: ["Fireball", "Bellowing Roar"], 3349: ["Wild Form"] };
+const CUE_FIRST = { 251084: "Phase 1", 3349: "Phase 1" };
+const CUE_NAMES = { 251084: ["Phase 2 (she flies)", "Phase 3 (she lands)"], 3349: ["Phase 2 (45%, Wild Form)"] };
+// bosses that swap forms: shown as a strip of forms instead of separate rows
+const FORMS = { 3349: ["Spider Form", "Dread Raven Form", "Thunder Lizard Form"] };
 
 const ADD_WAVES = new Set([3339]);
 
@@ -426,7 +428,9 @@ async function killCasts(code, fight, enc) {
   const ab = Object.fromEntries((r.masterData.abilities ?? []).map((a) => [a.gameID, a]));
   const actors = Object.fromEntries((r.masterData.actors ?? []).map((a) => [a.id, a.name]));
   const rows = {};
+  const begins = {};
   for (const ev of events) {
+    if (ev.type === "begincast") { const a = ab[ev.abilityGameID]; if (a) (begins[a.name] ??= []).push((ev.timestamp - f.startTime) / 1000); continue; }
     if (ev.type !== "cast") continue;
     const a = ab[ev.abilityGameID];
     if (!a || /^(melee|attack|auto shot|shoot)$/i.test(a.name) || /^\[DNT\]/i.test(a.name)) continue;
@@ -439,6 +443,7 @@ async function killCasts(code, fight, enc) {
     for (const x of row.raw.sort((a, b) => a - b)) { if (x - last > 1.5) t.push(x); last = x; }
     row.times = t;
     delete row.raw;
+    if (begins[row.name]) row.begin = begins[row.name].sort((a, b) => a - b);
   }
   let waves = null;
   if (ADD_WAVES.has(enc)) {
@@ -471,7 +476,7 @@ function splitPhases(enc, k) {
   const cues = CUES[enc];
   const bounds = [0];
   const names = [CUE_FIRST[enc] ?? "Full fight"];
-  if (cues) cues.forEach((c, i) => { const t = k.rows[c]?.times?.[0]; if (t != null && t > bounds[bounds.length - 1] + 2) { bounds.push(t); names.push(CUE_NAMES[enc][i]); } });
+  if (cues) cues.forEach((c, i) => { const r = k.rows[c], t0 = r?.times?.[0], b0 = r?.begin?.find((b) => t0 == null || (b <= t0 && t0 - b < 30)), t = b0 ?? t0; if (t != null && t > bounds[bounds.length - 1] + 2) { bounds.push(t); names.push(CUE_NAMES[enc][i]); } });
   bounds.push(k.len);
   return names.map((name, i) => ({ name, start: bounds[i], len: bounds[i + 1] - bounds[i],
     rows: Object.values(k.rows).map((r) => ({ ...r, times: r.times.filter((t) => t >= bounds[i] && t < bounds[i + 1]).map((t) => t - bounds[i]) })).filter((r) => r.times.length) }));
@@ -519,8 +524,25 @@ async function typicalTimeline(enc, refs) {
       }
       if (times.length) rows.push({ name: "Adds", id: null, icon: null, school: "physical", src: null, times, seen: n, note: comp.join(" / ") });
     }
+    let forms = null;
+    if (FORMS[enc]) {
+      const fset = new Set(FORMS[enc]);
+      const seqs = segs.map((seg) => seg.rows.filter((r) => fset.has(r.name)).flatMap((r) => r.times.map((t) => [r.name, t])).sort((a, b) => a[1] - b[1]));
+      forms = [];
+      for (let i = 0; i < 20; i++) {
+        const at = seqs.map((q) => q[i]).filter(Boolean);
+        if (at.length < need) break;
+        const count = {};
+        at.forEach(([nm]) => { count[nm] = (count[nm] ?? 0) + 1; });
+        const order = Object.entries(count).sort((a, b) => b[1] - a[1]);
+        const r0 = segs.flatMap((s) => s.rows).find((r) => r.name === order[0][0]);
+        forms.push({ name: order[0][0], icon: r0?.icon ?? null, t: Math.round(median(at.map((x) => x[1])) * 10) / 10, seen: order[0][1], of: at.length, alt: order.slice(1).map(([nm, c]) => `${nm} ${c}/${at.length}`).join(", ") });
+      }
+      if (!forms.length) forms = null;
+      for (let i = rows.length - 1; i >= 0; i--) if (fset.has(rows[i].name)) rows.splice(i, 1);
+    }
     rows.sort((a, b) => a.times[0] - b.times[0]);
-    phases.push({ name, start: Math.round(median(segs.map((x) => x.start))), len: Math.round(median(segs.map((x) => x.len))), rows: rows.slice(0, 16) });
+    phases.push({ name, start: Math.round(median(segs.map((x) => x.start))), len: Math.round(median(segs.map((x) => x.len))), rows: rows.slice(0, 16), ...(forms ? { forms } : {}) });
   }
   return { at: Date.now(), kills: n, len: Math.round(median(kills.map((k) => k.len))), phases };
 }
@@ -687,7 +709,7 @@ async function main() {
     } catch (e) { note(`top ${c.enc}`, e); if (String(e.message).includes("database points")) break; }
   }
   state.typ ??= {};
-  for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && stale(state.typ, c.enc, 3 * DAY)).sort(oldest(state.typ))) {
+  for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && (stale(state.typ, c.enc, 3 * DAY) || (FORMS[c.enc] && !state.typ[c.enc]?.phases?.some((p) => p.forms) && now - (state.typ[c.enc]?.at ?? 0) > 3600e3))).sort(oldest(state.typ))) {
     if (!canSpend(200)) break;
     try { const t = await typicalTimeline(c.enc, state.top[c.enc].from); state.typ[c.enc] = t ? { ...t, pre: isPre(state.top[c.enc]) } : { at: now }; } catch (e) { note(`typical ${c.enc}`, e); }
   }
