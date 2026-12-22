@@ -1,5 +1,5 @@
 {
- "updated": 1797901238,
+ "updated": 1797904971,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797901239334,
+    "at": 1797904972001,
     "reports": 8,
     "mobs": {
      "Deepscar Seer": {
@@ -1179,8 +1179,8 @@
      },
      "week": {
       "pulls": 218,
-      "kills": 178,
-      "wipes": 40,
+      "kills": 177,
+      "wipes": 41,
       "avgKill": 179
      },
      "guild": {
@@ -1254,7 +1254,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797816613513,
+      "at": 1797904997867,
       "wipes": 10,
       "cut": 2,
       "spells": [
@@ -1262,25 +1262,19 @@
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 13
+        "deaths": 10
        },
        {
         "name": "Power Overwhelming",
         "icon": "inv_artifact_powerofthedarkside.jpg",
         "school": "frost",
-        "deaths": 5
-       },
-       {
-        "name": "Merciless Flood",
-        "icon": "shaman_pvp_ripplingwaters.jpg",
-        "school": "frost",
-        "deaths": 1
+        "deaths": 6
        },
        {
         "name": "Hydraulic Press",
         "icon": "shaman_pvp_ripplingwaters.jpg",
         "school": "frost",
-        "deaths": 1
+        "deaths": 4
        }
       ]
      },
@@ -1553,10 +1547,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 269,
-      "kills": 209,
-      "wipes": 60,
-      "avgKill": 179
+      "pulls": 255,
+      "kills": 192,
+      "wipes": 63,
+      "avgKill": 177
      },
      "guild": {
       "pulls": 15,
@@ -1618,7 +1612,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797816616517,
+      "at": 1797905000487,
       "wipes": 10,
       "cut": 2,
       "spells": [
@@ -1626,29 +1620,29 @@
         "name": "Crystal Breaker",
         "icon": "inv_weapon_hand_08.jpg",
         "school": "physical",
-        "deaths": 9
+        "deaths": 6
        },
        {
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 6
+        "deaths": 5
        },
        {
         "name": "Frost Aura",
         "icon": "spell_frost_frostshock.jpg",
         "school": "frost",
-        "deaths": 2
-       },
-       {
-        "name": "Divine Intervention",
-        "icon": "spell_nature_timestop.jpg",
-        "school": "holy",
-        "deaths": 2
+        "deaths": 4
        },
        {
         "name": "Geode Pulse",
         "icon": "inv_datacrystal07.jpg",
+        "school": "arcane",
+        "deaths": 3
+       },
+       {
+        "name": "Unstable Amethyst",
+        "icon": "inv_ability_spellslingermage_splinterspurple.jpg",
         "school": "arcane",
         "deaths": 1
        }
@@ -1962,10 +1956,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 155,
-      "kills": 97,
-      "wipes": 58,
-      "avgKill": 198
+      "pulls": 134,
+      "kills": 85,
+      "wipes": 49,
+      "avgKill": 197
      },
      "guild": {
       "pulls": 1,
@@ -2454,10 +2448,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 238,
-      "kills": 181,
-      "wipes": 57,
-      "avgKill": 195
+      "pulls": 212,
+      "kills": 173,
+      "wipes": 39,
+      "avgKill": 193
      },
      "guild": {
       "pulls": 6,
@@ -2543,7 +2537,7 @@
       "tables": 9
      },
      "deadly": {
-      "at": 1797816606169,
+      "at": 1797904991233,
       "wipes": 10,
       "cut": 2,
       "spells": [
@@ -2551,25 +2545,25 @@
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 12
+        "deaths": 9
+       },
+       {
+        "name": "Flame Nova",
+        "icon": "spell_shaman_improvedfirenova.jpg",
+        "school": "fire",
+        "deaths": 6
        },
        {
         "name": "Crushing Waters",
         "icon": "inv_elemental_primal_water.jpg",
         "school": "frost",
-        "deaths": 5
+        "deaths": 3
        },
        {
         "name": "Chain Lightning",
         "icon": "spell_nature_chainlightning.jpg",
         "school": "nature",
         "deaths": 2
-       },
-       {
-        "name": "Flame Nova",
-        "icon": "spell_shaman_improvedfirenova.jpg",
-        "school": "fire",
-        "deaths": 1
        }
       ]
      },
@@ -2910,10 +2904,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 176,
-      "kills": 84,
-      "wipes": 92,
-      "avgKill": 217
+      "pulls": 155,
+      "kills": 76,
+      "wipes": 79,
+      "avgKill": 219
      },
      "guild": {
       "pulls": 1,
@@ -3379,10 +3373,10 @@
       "count": 88
      },
      "week": {
-      "pulls": 105,
-      "kills": 1,
+      "pulls": 106,
+      "kills": 2,
       "wipes": 104,
-      "avgKill": 518
+      "avgKill": 494
      },
      "guild": {
       "pulls": 0,
@@ -4171,10 +4165,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 281,
-      "kills": 207,
-      "wipes": 74,
-      "avgKill": 203
+      "pulls": 263,
+      "kills": 199,
+      "wipes": 64,
+      "avgKill": 198
      },
      "guild": {
       "pulls": 12,
@@ -4236,27 +4230,27 @@
       "tables": 9
      },
      "deadly": {
-      "at": 1797816602798,
+      "at": 1797904987775,
       "wipes": 10,
       "cut": 2,
       "spells": [
        {
-        "name": "Ruinous Blight",
-        "icon": "inv_ability_poison_orb.jpg",
-        "school": "nature",
-        "deaths": 3
-       },
-       {
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
+        "deaths": 10
+       },
+       {
+        "name": "Ruinous Blight",
+        "icon": "inv_ability_poison_orb.jpg",
+        "school": "nature",
         "deaths": 2
        },
        {
         "name": "Dreadful Pierce",
         "icon": "inv_minespider2_blood.jpg",
         "school": "physical",
-        "deaths": 1
+        "deaths": 2
        }
       ]
      },
@@ -4574,10 +4568,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 702,
-      "kills": 25,
-      "wipes": 677,
-      "avgKill": 315
+      "pulls": 663,
+      "kills": 24,
+      "wipes": 639,
+      "avgKill": 320
      },
      "guild": {
       "pulls": 10,
@@ -5289,10 +5283,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 282,
-      "kills": 261,
-      "wipes": 21,
-      "avgKill": 142
+      "pulls": 275,
+      "kills": 255,
+      "wipes": 20,
+      "avgKill": 140
      },
      "guild": {
       "pulls": 17,
@@ -5409,31 +5403,31 @@
       "tables": 9
      },
      "deadly": {
-      "at": 1797816609883,
+      "at": 1797904994693,
       "wipes": 10,
       "cut": 2,
       "spells": [
        {
+        "name": "Snowlder Toss",
+        "icon": "inv_ammo_snowball.jpg",
+        "school": "frost",
+        "deaths": 4
+       },
+       {
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 11
+        "deaths": 2
        },
        {
-        "name": "Rime Slam",
-        "icon": "spell_frost_iceclaw.jpg",
+        "name": "Blizzard",
+        "icon": "spell_frost_icestorm.jpg",
         "school": "frost",
-        "deaths": 3
+        "deaths": 2
        },
        {
-        "name": "Stalagmite Upheaval",
-        "icon": "spell_frost_iceshard.jpg",
-        "school": "frost",
-        "deaths": 3
-       },
-       {
-        "name": "Snowlder Toss",
-        "icon": "inv_ammo_snowball.jpg",
+        "name": "Snowdrift",
+        "icon": "spell_frost_chillingblast.jpg",
         "school": "frost",
         "deaths": 1
        }
@@ -5808,7 +5802,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797901239334,
+    "at": 1797904972001,
     "reports": 8,
     "mobs": {
      "Spectral Mauler": {
@@ -6830,10 +6824,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 254,
-      "kills": 247,
-      "wipes": 7,
-      "avgKill": 176
+      "pulls": 253,
+      "kills": 242,
+      "wipes": 11,
+      "avgKill": 177
      },
      "guild": {
       "pulls": 3,
@@ -6917,15 +6911,21 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797816620478,
+      "at": 1797905005711,
       "wipes": 10,
       "cut": 4,
       "spells": [
        {
+        "name": "Heaven's Wrath",
+        "icon": "ability_vehicle_electrocharge.jpg",
+        "school": "nature",
+        "deaths": 6
+       },
+       {
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 4
+        "deaths": 5
        },
        {
         "name": "Wild Slash",
@@ -7132,10 +7132,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 233,
-      "kills": 182,
-      "wipes": 51,
-      "avgKill": 209
+      "pulls": 229,
+      "kills": 174,
+      "wipes": 55,
+      "avgKill": 214
      },
      "guild": {
       "pulls": 5,
@@ -7219,21 +7219,27 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797816625942,
+      "at": 1797905008636,
       "wipes": 10,
       "cut": 4,
       "spells": [
        {
-        "name": "Writhing Agony",
-        "icon": "spell_warlock_soulburn.jpg",
-        "school": "nature",
-        "deaths": 8
-       },
-       {
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 7
+        "deaths": 14
+       },
+       {
+        "name": "Writhing Agony",
+        "icon": "spell_warlock_soulburn.jpg",
+        "school": "nature",
+        "deaths": 6
+       },
+       {
+        "name": "Gruesome Wail",
+        "icon": "spell_shadow_deathscream.jpg",
+        "school": "physical",
+        "deaths": 3
        }
       ]
      },
@@ -7504,10 +7510,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 213,
-      "kills": 182,
-      "wipes": 31,
-      "avgKill": 218
+      "pulls": 203,
+      "kills": 167,
+      "wipes": 36,
+      "avgKill": 217
      },
      "guild": {
       "pulls": 7,
@@ -7694,21 +7700,39 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797816644065,
+      "at": 1797905023205,
       "wipes": 10,
       "cut": 4,
       "spells": [
        {
+        "name": "Melee",
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "deaths": 11
+       },
+       {
         "name": "Boulder Toss",
         "icon": "inv_stone_14.jpg",
         "school": "physical",
-        "deaths": 12
+        "deaths": 5
        },
        {
         "name": "Chaotic Attack",
         "icon": "creatureportrait_infernal_ball_02.jpg",
         "school": "chaos",
         "deaths": 4
+       },
+       {
+        "name": "Arcane Bloom",
+        "icon": "spell_arcane_invocation.jpg",
+        "school": "arcane",
+        "deaths": 4
+       },
+       {
+        "name": "Prismatic Aegis",
+        "icon": "spell_arcane_arcanetorrent.jpg",
+        "school": "arcane",
+        "deaths": 2
        }
       ]
      },
@@ -8170,9 +8194,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 170,
-      "kills": 165,
-      "wipes": 5,
+      "pulls": 164,
+      "kills": 152,
+      "wipes": 12,
       "avgKill": 219
      },
      "guild": {
@@ -8301,38 +8325,38 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797816640778,
+      "at": 1797905020156,
       "wipes": 10,
       "cut": 4,
       "spells": [
        {
-        "name": "Charged Shot",
-        "icon": "ability_hunter_zenarchery.jpg",
+        "name": "Melee",
+        "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 9
+        "deaths": 5
        },
        {
         "name": "Rain of Arrows",
         "icon": "inv_ammo_arrow_01.jpg",
         "school": "physical",
-        "deaths": 9
+        "deaths": 3
        },
        {
-        "name": "Lightning Aura",
-        "icon": "spell_nature_lightning.jpg",
-        "school": "nature",
-        "deaths": 4
+        "name": "Ruination",
+        "icon": "ability_creature_cursed_03.jpg",
+        "school": "shadow",
+        "deaths": 3
        },
        {
-        "name": "Melee",
-        "icon": "inv_axe_02.jpg",
+        "name": "Rupture",
+        "icon": "ability_druid_ravage.jpg",
         "school": "physical",
-        "deaths": 2
+        "deaths": 1
        },
        {
-        "name": "Storm Leap",
-        "icon": "ability_thunderking_thunderstruck.jpg",
-        "school": "nature",
+        "name": "Shoot",
+        "icon": "ability_marksmanship.jpg",
+        "school": "physical",
         "deaths": 1
        }
       ]
@@ -8748,9 +8772,9 @@
      },
      "week": {
       "pulls": 257,
-      "kills": 124,
-      "wipes": 133,
-      "avgKill": 149
+      "kills": 117,
+      "wipes": 140,
+      "avgKill": 154
      },
      "guild": {
       "pulls": 7,
@@ -8923,39 +8947,39 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797816633869,
+      "at": 1797905014275,
       "wipes": 10,
       "cut": 4,
       "spells": [
        {
+        "name": "Lunar Expulsion",
+        "icon": "spell_mage_arcaneorb_nightborne.jpg",
+        "school": "arcane",
+        "deaths": 8
+       },
+       {
         "name": "Starfall",
         "icon": "ability_druid_starfall.jpg",
         "school": "arcane",
-        "deaths": 11
+        "deaths": 8
        },
        {
         "name": "Lunar Mark",
         "icon": "spell_nature_moonglow.jpg",
         "school": "arcane",
-        "deaths": 11
+        "deaths": 6
        },
        {
         "name": "Lunar Cascade",
         "icon": "spell_arcane_starfire.jpg",
         "school": "arcane",
-        "deaths": 9
+        "deaths": 4
        },
        {
-        "name": "Melee",
-        "icon": "inv_axe_02.jpg",
-        "school": "physical",
-        "deaths": 3
-       },
-       {
-        "name": "Lunar Venting",
-        "icon": "spell_nature_wispsplode.jpg",
-        "school": "arcane",
-        "deaths": 1
+        "name": "Gravity Well",
+        "icon": "spell_priest_shadoworbs.jpg",
+        "school": "shadow",
+        "deaths": 4
        }
       ]
      },
@@ -9406,9 +9430,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 289,
-      "kills": 110,
-      "wipes": 179,
+      "pulls": 307,
+      "kills": 103,
+      "wipes": 204,
       "avgKill": 320
      },
      "guild": {
@@ -10075,10 +10099,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 148,
-      "kills": 103,
-      "wipes": 45,
-      "avgKill": 194
+      "pulls": 136,
+      "kills": 95,
+      "wipes": 41,
+      "avgKill": 195
      },
      "guild": {
       "pulls": 1,
@@ -10663,9 +10687,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 226,
-      "kills": 208,
-      "wipes": 18,
+      "pulls": 209,
+      "kills": 187,
+      "wipes": 22,
       "avgKill": 133
      },
      "guild": {
@@ -10739,15 +10763,27 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797816636899,
+      "at": 1797905017807,
       "wipes": 10,
       "cut": 4,
       "spells": [
        {
-        "name": "Putrid Strike",
-        "icon": "ability_smash.jpg",
+        "name": "Melee",
+        "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 5
+        "deaths": 8
+       },
+       {
+        "name": "Rotting Breath",
+        "icon": "spell_deathknight_necroticplague.jpg",
+        "school": "nature",
+        "deaths": 3
+       },
+       {
+        "name": "Spore Explosion",
+        "icon": "inv_helm_armor_fungarian_d_01_red.jpg",
+        "school": "nature",
+        "deaths": 1
        }
       ]
      },
@@ -10975,10 +11011,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 200,
-      "kills": 171,
-      "wipes": 29,
-      "avgKill": 190
+      "pulls": 192,
+      "kills": 158,
+      "wipes": 34,
+      "avgKill": 192
      },
      "guild": {
       "pulls": 4,
@@ -11279,10 +11315,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 299,
-      "kills": 159,
-      "wipes": 140,
-      "avgKill": 197
+      "pulls": 285,
+      "kills": 146,
+      "wipes": 139,
+      "avgKill": 199
      },
      "guild": {
       "pulls": 8,
@@ -11377,7 +11413,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1797816630103,
+      "at": 1797905011494,
       "wipes": 10,
       "cut": 4,
       "spells": [
@@ -11385,29 +11421,29 @@
         "name": "Malady",
         "icon": "ability_rogue_envelopingshadows.jpg",
         "school": "shadow",
-        "deaths": 12
+        "deaths": 18
        },
        {
         "name": "Shadow Vent",
         "icon": "ability_rogue_envelopingshadows.jpg",
         "school": "shadow",
-        "deaths": 11
+        "deaths": 10
        },
        {
-        "name": "Shrouding Bolt",
-        "icon": "spell_shadow_shadowbolt.jpg",
+        "name": "Sweeping Strikes",
+        "icon": "ability_rogue_slicedice.jpg",
+        "school": "physical",
+        "deaths": 4
+       },
+       {
+        "name": "Haunt",
+        "icon": "ability_warlock_haunt.jpg",
         "school": "shadow",
-        "deaths": 3
+        "deaths": 4
        },
        {
-        "name": "Moonfire",
-        "icon": "spell_nature_starfall.jpg",
-        "school": "arcane",
-        "deaths": 2
-       },
-       {
-        "name": "Fractured Soul",
-        "icon": "inv_shadowflame_debuff.jpg",
+        "name": "Aura of Fear",
+        "icon": "spell_shadow_possession.jpg",
         "school": "shadow",
         "deaths": 2
        }
@@ -11780,10 +11816,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 605,
-      "kills": 59,
-      "wipes": 546,
-      "avgKill": 275
+      "pulls": 553,
+      "kills": 48,
+      "wipes": 505,
+      "avgKill": 271
      },
      "guild": {
       "pulls": 7,
@@ -12475,10 +12511,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 134,
-      "kills": 57,
-      "wipes": 77,
-      "avgKill": 247
+      "pulls": 103,
+      "kills": 48,
+      "wipes": 55,
+      "avgKill": 249
      },
      "guild": {
       "pulls": 0,
@@ -12852,10 +12888,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 215,
-      "kills": 44,
-      "wipes": 171,
-      "avgKill": 297
+      "pulls": 192,
+      "kills": 39,
+      "wipes": 153,
+      "avgKill": 298
      },
      "guild": {
       "pulls": 0,
@@ -13426,10 +13462,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 659,
-      "kills": 337,
-      "wipes": 322,
-      "avgKill": 518
+      "pulls": 662,
+      "kills": 338,
+      "wipes": 324,
+      "avgKill": 510
      },
      "guild": {
       "pulls": 2,
@@ -13590,7 +13626,7 @@
       "tables": 8
      },
      "deadly": {
-      "at": 1797816648424,
+      "at": 1797905026806,
       "wipes": 10,
       "cut": 8,
       "spells": [
@@ -13598,31 +13634,31 @@
         "name": "Fireball",
         "icon": "spell_fire_flamebolt.jpg",
         "school": "fire",
-        "deaths": 29
-       },
-       {
-        "name": "Breath",
-        "icon": "spell_fire_fire.jpg",
-        "school": "fire",
-        "deaths": 25
+        "deaths": 36
        },
        {
         "name": "Flame Breath",
         "icon": "spell_fire_fire.jpg",
         "school": "fire",
-        "deaths": 12
+        "deaths": 24
+       },
+       {
+        "name": "Breath",
+        "icon": "spell_fire_fire.jpg",
+        "school": "fire",
+        "deaths": 5
+       },
+       {
+        "name": "Cleave",
+        "icon": "ability_warrior_cleave.jpg",
+        "school": "physical",
+        "deaths": 2
        },
        {
         "name": "Ignite Weapon",
         "icon": "spell_fire_flameblades.jpg",
         "school": "fire",
-        "deaths": 4
-       },
-       {
-        "name": "Melee",
-        "icon": "inv_axe_02.jpg",
-        "school": "physical",
-        "deaths": 3
+        "deaths": 1
        }
       ]
      },
@@ -14151,7 +14187,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 627.89
+  "left": 700.27
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
