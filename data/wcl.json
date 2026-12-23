@@ -1,5 +1,5 @@
 {
- "updated": 1798005081,
+ "updated": 1798009330,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1798005082382,
+    "at": 1798009331604,
     "reports": 8,
     "mobs": {
      "Deepscar Seer": {
@@ -1178,9 +1178,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 243,
-      "kills": 212,
-      "wipes": 31,
+      "pulls": 265,
+      "kills": 224,
+      "wipes": 41,
       "avgKill": 178
      },
      "guild": {
@@ -1349,7 +1349,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749670586,
+      "at": 1798009388406,
       "from": [
        "trP97vwZdGaKWXb6",
        10
@@ -1553,9 +1553,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 288,
-      "kills": 220,
-      "wipes": 68,
+      "pulls": 311,
+      "kills": 232,
+      "wipes": 79,
       "avgKill": 176
      },
      "guild": {
@@ -1821,7 +1821,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749671055,
+      "at": 1798009389027,
       "from": [
        "FNBGWkLvgZHhqbYA",
        52
@@ -1962,10 +1962,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 137,
-      "kills": 94,
-      "wipes": 43,
-      "avgKill": 191
+      "pulls": 156,
+      "kills": 109,
+      "wipes": 47,
+      "avgKill": 190
      },
      "guild": {
       "pulls": 2,
@@ -2235,7 +2235,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749672217,
+      "at": 1798009390443,
       "from": [
        "HnANC3hv7BgM9Fd1",
        33
@@ -2454,10 +2454,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 260,
-      "kills": 204,
-      "wipes": 56,
-      "avgKill": 196
+      "pulls": 281,
+      "kills": 215,
+      "wipes": 66,
+      "avgKill": 195
      },
      "guild": {
       "pulls": 7,
@@ -2721,7 +2721,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749669680,
+      "at": 1798009387352,
       "from": [
        "trP97vwZdGaKWXb6",
        33
@@ -2905,15 +2905,15 @@
     "3487": {
      "name": "Del'lynar Songwood",
      "kills": {
-      "at": 1797982779440,
-      "count": 4264,
+      "at": 1798009337490,
+      "count": 4278,
       "capped": true
      },
      "week": {
-      "pulls": 175,
-      "kills": 96,
-      "wipes": 79,
-      "avgKill": 205
+      "pulls": 208,
+      "kills": 113,
+      "wipes": 95,
+      "avgKill": 204
      },
      "guild": {
       "pulls": 3,
@@ -3178,7 +3178,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749671771,
+      "at": 1798009389703,
       "from": [
        "FfWQ3a21YMBnrRLd",
        43
@@ -3379,9 +3379,9 @@
       "count": 105
      },
      "week": {
-      "pulls": 45,
+      "pulls": 55,
       "kills": 1,
-      "wipes": 44,
+      "wipes": 54,
       "avgKill": 501
      },
      "guild": {
@@ -4165,9 +4165,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 275,
-      "kills": 240,
-      "wipes": 35,
+      "pulls": 297,
+      "kills": 251,
+      "wipes": 46,
       "avgKill": 198
      },
      "guild": {
@@ -4378,7 +4378,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749670206,
+      "at": 1798009387932,
       "from": [
        "71nHzpNrGLbtMKkw",
        9
@@ -4563,15 +4563,15 @@
     "3490": {
      "name": "Sonya Darkhallow",
      "kills": {
-      "at": 1797982785180,
-      "count": 2436,
+      "at": 1798009345870,
+      "count": 2558,
       "capped": false
      },
      "week": {
-      "pulls": 480,
-      "kills": 31,
-      "wipes": 449,
-      "avgKill": 304
+      "pulls": 578,
+      "kills": 34,
+      "wipes": 544,
+      "avgKill": 306
      },
      "guild": {
       "pulls": 17,
@@ -4879,7 +4879,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749672828,
+      "at": 1798009391100,
       "from": [
        "FfWQ3a21YMBnrRLd",
        50
@@ -5283,9 +5283,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 284,
-      "kills": 273,
-      "wipes": 11,
+      "pulls": 302,
+      "kills": 285,
+      "wipes": 17,
       "avgKill": 138
      },
      "guild": {
@@ -5590,7 +5590,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749668834,
+      "at": 1798009386509,
       "from": [
        "BRLqjGHZ3D2yxThC",
        19
@@ -5796,7 +5796,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1798005082382,
+    "at": 1798009331604,
     "reports": 8,
     "mobs": {
      "Spectral Mauler": {
@@ -6818,8 +6818,8 @@
       "capped": true
      },
      "week": {
-      "pulls": 281,
-      "kills": 271,
+      "pulls": 293,
+      "kills": 283,
       "wipes": 10,
       "avgKill": 170
      },
@@ -6925,7 +6925,7 @@
      },
      "trash": null,
      "logtl": {
-      "at": 1797749673511,
+      "at": 1798009392070,
       "from": [
        "jdqC76NHTZJ3fYbA",
        3
@@ -7120,10 +7120,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 257,
-      "kills": 227,
+      "pulls": 281,
+      "kills": 251,
       "wipes": 30,
-      "avgKill": 194
+      "avgKill": 193
      },
      "guild": {
       "pulls": 6,
@@ -7333,7 +7333,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749674016,
+      "at": 1798009392639,
       "from": [
        "RTpcf9wVhNrBZ3n4",
        20
@@ -7498,10 +7498,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 211,
-      "kills": 203,
-      "wipes": 8,
-      "avgKill": 216
+      "pulls": 241,
+      "kills": 224,
+      "wipes": 17,
+      "avgKill": 218
      },
      "guild": {
       "pulls": 8,
@@ -7845,7 +7845,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749676197,
+      "at": 1798009395270,
       "from": [
        "CK6bVGBZMqXF8nd9",
        33
@@ -8182,10 +8182,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 193,
-      "kills": 184,
-      "wipes": 9,
-      "avgKill": 209
+      "pulls": 213,
+      "kills": 203,
+      "wipes": 10,
+      "avgKill": 208
      },
      "guild": {
       "pulls": 3,
@@ -8461,7 +8461,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749676782,
+      "at": 1798009395906,
       "from": [
        "jpfx1LaVJrKbnRNz",
        25
@@ -8759,10 +8759,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 236,
-      "kills": 151,
-      "wipes": 85,
-      "avgKill": 138
+      "pulls": 265,
+      "kills": 168,
+      "wipes": 97,
+      "avgKill": 139
      },
      "guild": {
       "pulls": 8,
@@ -9106,7 +9106,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749680099,
+      "at": 1798009400687,
       "from": [
        "MYf9DGadqyVQm4Tw",
        28
@@ -9272,8 +9272,8 @@
         "school": "shadow",
         "src": null,
         "times": [
-         98,
-         129
+         96,
+         128
         ],
         "hitTimed": true,
         "other": true
@@ -9418,10 +9418,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 257,
-      "kills": 144,
-      "wipes": 113,
-      "avgKill": 301
+      "pulls": 266,
+      "kills": 151,
+      "wipes": 115,
+      "avgKill": 300
      },
      "guild": {
       "pulls": 7,
@@ -9759,7 +9759,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749681963,
+      "at": 1798009402529,
       "from": [
        "vcrwZfHbzJ62LxWq",
        37
@@ -9965,7 +9965,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797745208797,
+      "at": 1798009371221,
       "kills": 5,
       "len": 264,
       "phases": [
@@ -10099,10 +10099,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 165,
-      "kills": 111,
-      "wipes": 54,
-      "avgKill": 193
+      "pulls": 169,
+      "kills": 120,
+      "wipes": 49,
+      "avgKill": 190
      },
      "guild": {
       "pulls": 2,
@@ -10383,7 +10383,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749682804,
+      "at": 1798009403325,
       "from": [
        "ZAg2b36BFzCQr7hL",
        26
@@ -10550,7 +10550,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797745212243,
+      "at": 1798009374479,
       "kills": 5,
       "len": 139,
       "phases": [
@@ -10687,10 +10687,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 231,
-      "kills": 221,
-      "wipes": 10,
-      "avgKill": 129
+      "pulls": 252,
+      "kills": 239,
+      "wipes": 13,
+      "avgKill": 130
      },
      "guild": {
       "pulls": 6,
@@ -10865,7 +10865,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749675499,
+      "at": 1798009394519,
       "from": [
        "AkTvNn3PcKXHjyhx",
        13
@@ -11017,10 +11017,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 250,
-      "kills": 225,
+      "pulls": 275,
+      "kills": 250,
       "wipes": 25,
-      "avgKill": 186
+      "avgKill": 185
      },
      "guild": {
       "pulls": 5,
@@ -11175,7 +11175,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749674440,
+      "at": 1798009393207,
       "from": [
        "jpfx1LaVJrKbnRNz",
        7
@@ -11327,9 +11327,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 315,
-      "kills": 195,
-      "wipes": 120,
+      "pulls": 348,
+      "kills": 218,
+      "wipes": 130,
       "avgKill": 189
      },
      "guild": {
@@ -11590,7 +11590,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749675030,
+      "at": 1798009393831,
       "from": [
        "ZV3m82wGgCbQyx9A",
        21
@@ -11822,10 +11822,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 518,
-      "kills": 54,
-      "wipes": 464,
-      "avgKill": 282
+      "pulls": 528,
+      "kills": 59,
+      "wipes": 469,
+      "avgKill": 276
      },
      "guild": {
       "pulls": 11,
@@ -12053,7 +12053,7 @@
       "dmg": []
      },
      "logtl": {
-      "at": 1797749684836,
+      "at": 1798009405278,
       "from": [
        "FbJLPv1X2cAf83WH",
        43
@@ -12495,7 +12495,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797745215313,
+      "at": 1798009377818,
       "kills": 5,
       "len": 224,
       "phases": [
@@ -12517,10 +12517,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 98,
-      "kills": 54,
-      "wipes": 44,
-      "avgKill": 253
+      "pulls": 107,
+      "kills": 57,
+      "wipes": 50,
+      "avgKill": 246
      },
      "guild": {
       "pulls": 2,
@@ -12668,7 +12668,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749685534,
+      "at": 1798009405901,
       "from": [
        "RNGXhP18kHgJ4dmv",
        15
@@ -12780,7 +12780,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1797745218838,
+      "at": 1798009381573,
       "kills": 5,
       "len": 217,
       "phases": [
@@ -12894,15 +12894,15 @@
       "capped": true
      },
      "week": {
-      "pulls": 198,
-      "kills": 35,
-      "wipes": 163,
-      "avgKill": 298
+      "pulls": 203,
+      "kills": 42,
+      "wipes": 161,
+      "avgKill": 297
      },
      "guild": {
-      "pulls": 3,
+      "pulls": 5,
       "kills": 0,
-      "wipes": 3,
+      "wipes": 5,
       "best": 10.62
      },
      "top": {
@@ -13063,7 +13063,7 @@
      },
      "trash": null,
      "logtl": {
-      "at": 1797749686763,
+      "at": 1798009407287,
       "from": [
        "AqJTZkHhdvyjYctz",
        44
@@ -13576,10 +13576,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 678,
-      "kills": 365,
-      "wipes": 313,
-      "avgKill": 502
+      "pulls": 681,
+      "kills": 374,
+      "wipes": 307,
+      "avgKill": 506
      },
      "guild": {
       "pulls": 2,
@@ -13833,7 +13833,7 @@
       ]
      },
      "logtl": {
-      "at": 1797749693554,
+      "at": 1798009409978,
       "from": [
        "JtkKgpdPvcmLzynH",
        3
@@ -14002,6 +14002,19 @@
         ]
        },
        {
+        "name": "Breath",
+        "id": 1297588,
+        "icon": "spell_fire_fire.jpg",
+        "school": "fire",
+        "src": null,
+        "times": [
+         229,
+         303
+        ],
+        "hitTimed": true,
+        "other": true
+       },
+       {
         "name": "Bellowing Roar",
         "id": 22686,
         "icon": "spell_shadow_charm.jpg",
@@ -14024,31 +14037,19 @@
          353,
          392
         ]
-       },
-       {
-        "name": "Breath",
-        "id": 1297588,
-        "icon": "spell_fire_fire.jpg",
-        "school": "fire",
-        "src": null,
-        "times": [
-         315
-        ],
-        "hitTimed": true,
-        "other": true
        }
       ],
       "pre": false
      },
      "typ": {
-      "at": 1797745225800,
+      "at": 1798009385446,
       "kills": 5,
       "len": 485,
       "phases": [
        {
         "name": "Phase 1",
         "start": 0,
-        "len": 145,
+        "len": 142,
         "rows": [
          {
           "name": "Cleave",
@@ -14123,8 +14124,8 @@
        },
        {
         "name": "Phase 2 (she flies)",
-        "start": 145,
-        "len": 147,
+        "start": 142,
+        "len": 148,
         "rows": [
          {
           "name": "Fireball",
@@ -14133,43 +14134,43 @@
           "school": "fire",
           "src": "Onyxia",
           "times": [
-           0,
            3,
-           6.1,
+           6,
            9.1,
            12.1,
-           19.8,
-           29.1,
+           15.1,
+           22.8,
            32.1,
            35.1,
-           38.8,
+           38.1,
            41.8,
-           49.7,
+           44.8,
            52.7,
-           55.8,
+           55.7,
            58.8,
-           63,
+           61.8,
            66,
-           69.1,
+           69,
            72.1,
-           78.8,
-           83.8,
+           75.1,
+           81.8,
            86.8,
            89.8,
-           94.6,
-           101.3,
+           92.8,
+           97.6,
            104.3,
            107.3,
            110.3,
-           117,
-           122,
+           113.3,
+           120,
            125,
            128,
            131,
-           132.2,
-           135.2,
-           141.3,
-           146
+           134,
+           135.1,
+           138.2,
+           144.3,
+           149
           ],
           "seen": 5
          },
@@ -14180,11 +14181,11 @@
           "school": "fire",
           "src": "Onyxian Lair Guard",
           "times": [
-           7.5,
-           34.2,
-           57.3,
-           80.3,
-           103.4
+           10.5,
+           37.2,
+           60.3,
+           83.3,
+           106.4
           ],
           "seen": 5
          },
@@ -14195,8 +14196,8 @@
           "school": "fire",
           "src": "Onyxian Lair Guard",
           "times": [
-           29.9,
-           71.2
+           32.9,
+           74.2
           ],
           "seen": 5
          }
@@ -14204,8 +14205,8 @@
        },
        {
         "name": "Phase 3 (she lands)",
-        "start": 288,
-        "len": 163,
+        "start": 286,
+        "len": 164,
         "rows": [
          {
           "name": "Bellowing Roar",
@@ -14214,13 +14215,13 @@
           "school": "physical",
           "src": "Onyxia",
           "times": [
-           0,
-           23.2,
-           51,
-           69.8,
-           93.5,
-           116.5,
-           135.9
+           1.5,
+           24.7,
+           52.5,
+           71.3,
+           95,
+           118,
+           137.4
           ],
           "seen": 5
          },
@@ -14231,15 +14232,15 @@
           "school": "physical",
           "src": "Onyxia",
           "times": [
-           5.5,
-           30.9,
-           62.5,
-           78.8,
-           93.3,
-           115.1,
-           128.5,
-           137.2,
-           157.8
+           7,
+           32.4,
+           64,
+           80.3,
+           94.8,
+           116.6,
+           130,
+           138.7,
+           159.3
           ],
           "seen": 5
          },
@@ -14250,12 +14251,12 @@
           "school": "physical",
           "src": "Onyxia",
           "times": [
-           14.3,
-           38.7,
-           72.6,
-           95.6,
-           104.1,
-           130.8
+           15.8,
+           40.2,
+           74.1,
+           97.1,
+           105.6,
+           132.3
           ],
           "seen": 5
          },
@@ -14266,10 +14267,10 @@
           "school": "physical",
           "src": "Onyxia",
           "times": [
-           19.1,
-           62.8,
-           107.7,
-           127.3
+           20.6,
+           64.3,
+           109.3,
+           128.8
           ],
           "seen": 5
          },
@@ -14280,12 +14281,12 @@
           "school": "fire",
           "src": "Onyxia",
           "times": [
-           22.4,
-           41.8,
-           58.8,
-           75.8,
-           89.7,
-           112.2
+           23.9,
+           43.3,
+           60.3,
+           77.3,
+           91.2,
+           113.7
           ],
           "seen": 5
          }
@@ -14301,7 +14302,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 190.90999999999997
+  "left": 565.3199999999999
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
