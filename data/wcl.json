@@ -1,5 +1,5 @@
 {
- "updated": 1797982739,
+ "updated": 1797987727,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797982740031,
+    "at": 1797987728516,
     "reports": 8,
     "mobs": {
      "Deepscar Seer": {
@@ -1178,10 +1178,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 266,
-      "kills": 176,
-      "wipes": 90,
-      "avgKill": 184
+      "pulls": 258,
+      "kills": 175,
+      "wipes": 83,
+      "avgKill": 181
      },
      "guild": {
       "pulls": 8,
@@ -1547,10 +1547,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 330,
-      "kills": 196,
-      "wipes": 134,
-      "avgKill": 182
+      "pulls": 324,
+      "kills": 199,
+      "wipes": 125,
+      "avgKill": 181
      },
      "guild": {
       "pulls": 16,
@@ -1956,10 +1956,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 231,
-      "kills": 96,
-      "wipes": 135,
-      "avgKill": 191
+      "pulls": 189,
+      "kills": 90,
+      "wipes": 99,
+      "avgKill": 190
      },
      "guild": {
       "pulls": 2,
@@ -2448,10 +2448,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 298,
-      "kills": 181,
-      "wipes": 117,
-      "avgKill": 201
+      "pulls": 287,
+      "kills": 179,
+      "wipes": 108,
+      "avgKill": 200
      },
      "guild": {
       "pulls": 7,
@@ -2904,10 +2904,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 332,
-      "kills": 87,
-      "wipes": 245,
-      "avgKill": 213
+      "pulls": 279,
+      "kills": 76,
+      "wipes": 203,
+      "avgKill": 211
      },
      "guild": {
       "pulls": 3,
@@ -3373,9 +3373,9 @@
       "count": 101
      },
      "week": {
-      "pulls": 83,
+      "pulls": 85,
       "kills": 1,
-      "wipes": 82,
+      "wipes": 84,
       "avgKill": 501
      },
      "guild": {
@@ -4159,10 +4159,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 325,
-      "kills": 195,
-      "wipes": 130,
-      "avgKill": 201
+      "pulls": 318,
+      "kills": 200,
+      "wipes": 118,
+      "avgKill": 200
      },
      "guild": {
       "pulls": 13,
@@ -4562,10 +4562,10 @@
       "capped": false
      },
      "week": {
-      "pulls": 836,
-      "kills": 33,
-      "wipes": 803,
-      "avgKill": 311
+      "pulls": 734,
+      "kills": 36,
+      "wipes": 698,
+      "avgKill": 309
      },
      "guild": {
       "pulls": 17,
@@ -5277,9 +5277,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 312,
-      "kills": 247,
-      "wipes": 65,
+      "pulls": 315,
+      "kills": 252,
+      "wipes": 63,
       "avgKill": 142
      },
      "guild": {
@@ -5796,7 +5796,7 @@
     "since": 1797433200000
    },
    "trash": {
-    "at": 1797982740031,
+    "at": 1797987728516,
     "reports": 8,
     "mobs": {
      "Spectral Mauler": {
@@ -6818,10 +6818,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 211,
-      "kills": 206,
-      "wipes": 5,
-      "avgKill": 185
+      "pulls": 216,
+      "kills": 212,
+      "wipes": 4,
+      "avgKill": 182
      },
      "guild": {
       "pulls": 3,
@@ -7126,10 +7126,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 216,
-      "kills": 166,
-      "wipes": 50,
-      "avgKill": 218
+      "pulls": 184,
+      "kills": 150,
+      "wipes": 34,
+      "avgKill": 219
      },
      "guild": {
       "pulls": 5,
@@ -7504,9 +7504,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 185,
-      "kills": 169,
-      "wipes": 16,
+      "pulls": 161,
+      "kills": 149,
+      "wipes": 12,
       "avgKill": 235
      },
      "guild": {
@@ -8183,15 +8183,15 @@
     "3340": {
      "name": "Sylvestris Dusksong",
      "kills": {
-      "at": 1797965648573,
-      "count": 4290,
+      "at": 1797987755027,
+      "count": 4291,
       "capped": true
      },
      "week": {
-      "pulls": 162,
-      "kills": 157,
+      "pulls": 142,
+      "kills": 137,
       "wipes": 5,
-      "avgKill": 229
+      "avgKill": 228
      },
      "guild": {
       "pulls": 2,
@@ -8760,14 +8760,14 @@
     "3341": {
      "name": "Anara Chillwind",
      "kills": {
-      "at": 1797965627060,
-      "count": 4276,
+      "at": 1797987738552,
+      "count": 4278,
       "capped": true
      },
      "week": {
-      "pulls": 230,
-      "kills": 108,
-      "wipes": 122,
+      "pulls": 212,
+      "kills": 95,
+      "wipes": 117,
       "avgKill": 158
      },
      "guild": {
@@ -9419,15 +9419,15 @@
     "3342": {
      "name": "Elder Minderel",
      "kills": {
-      "at": 1797965634981,
-      "count": 3990,
+      "at": 1797987744478,
+      "count": 3997,
       "capped": true
      },
      "week": {
-      "pulls": 290,
-      "kills": 110,
-      "wipes": 180,
-      "avgKill": 356
+      "pulls": 261,
+      "kills": 96,
+      "wipes": 165,
+      "avgKill": 360
      },
      "guild": {
       "pulls": 6,
@@ -10082,15 +10082,15 @@
     "3343": {
      "name": "Tracker Stillwind",
      "kills": {
-      "at": 1797965642106,
-      "count": 3946,
+      "at": 1797987750173,
+      "count": 3950,
       "capped": true
      },
      "week": {
-      "pulls": 153,
-      "kills": 94,
-      "wipes": 59,
-      "avgKill": 206
+      "pulls": 145,
+      "kills": 82,
+      "wipes": 63,
+      "avgKill": 210
      },
      "guild": {
       "pulls": 1,
@@ -10675,10 +10675,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 190,
-      "kills": 183,
+      "pulls": 171,
+      "kills": 164,
       "wipes": 7,
-      "avgKill": 139
+      "avgKill": 141
      },
      "guild": {
       "pulls": 5,
@@ -10999,10 +10999,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 191,
-      "kills": 163,
-      "wipes": 28,
-      "avgKill": 205
+      "pulls": 169,
+      "kills": 145,
+      "wipes": 24,
+      "avgKill": 204
      },
      "guild": {
       "pulls": 4,
@@ -11304,14 +11304,14 @@
     "3346": {
      "name": "Kathris the Haunted",
      "kills": {
-      "at": 1797965620598,
-      "count": 4280,
+      "at": 1797987733668,
+      "count": 4283,
       "capped": true
      },
      "week": {
-      "pulls": 291,
-      "kills": 145,
-      "wipes": 146,
+      "pulls": 242,
+      "kills": 121,
+      "wipes": 121,
       "avgKill": 206
      },
      "guild": {
@@ -11805,15 +11805,15 @@
     "3347": {
      "name": "Council of Thorns",
      "kills": {
-      "at": 1797965657709,
-      "count": 2837,
+      "at": 1797987762349,
+      "count": 2914,
       "capped": true
      },
      "week": {
-      "pulls": 648,
-      "kills": 54,
-      "wipes": 594,
-      "avgKill": 306
+      "pulls": 579,
+      "kills": 45,
+      "wipes": 534,
+      "avgKill": 309
      },
      "guild": {
       "pulls": 7,
@@ -12500,15 +12500,15 @@
     "3348": {
      "name": "Nythus the Dreambound",
      "kills": {
-      "at": 1797965666014,
-      "count": 2702,
+      "at": 1797987768801,
+      "count": 2783,
       "capped": true
      },
      "week": {
-      "pulls": 156,
-      "kills": 54,
+      "pulls": 151,
+      "kills": 49,
       "wipes": 102,
-      "avgKill": 276
+      "avgKill": 286
      },
      "guild": {
       "pulls": 0,
@@ -12877,15 +12877,15 @@
     "3349": {
      "name": "The Wild King",
      "kills": {
-      "at": 1797965672822,
-      "count": 2397,
-      "capped": false
+      "at": 1797987773392,
+      "count": 2538,
+      "capped": true
      },
      "week": {
-      "pulls": 288,
-      "kills": 32,
-      "wipes": 256,
-      "avgKill": 323
+      "pulls": 258,
+      "kills": 25,
+      "wipes": 233,
+      "avgKill": 339
      },
      "guild": {
       "pulls": 0,
@@ -13564,10 +13564,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 752,
-      "kills": 304,
-      "wipes": 448,
-      "avgKill": 529
+      "pulls": 746,
+      "kills": 309,
+      "wipes": 437,
+      "avgKill": 519
      },
      "guild": {
       "pulls": 2,
@@ -14289,7 +14289,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 443.75
+  "left": 608.7
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
