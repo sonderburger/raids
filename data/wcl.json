@@ -1,5 +1,5 @@
 {
- "updated": 1798091570,
+ "updated": 1798095804,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798091571571,
+    "at": 1798095805255,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -1185,8 +1185,8 @@
     "3483": {
      "name": "Well of Sorrow",
      "kills": {
-      "at": 1798069272299,
-      "count": 4374,
+      "at": 1798095811780,
+      "count": 4379,
       "capped": true
      },
      "week": {
@@ -1554,8 +1554,8 @@
     "3484": {
      "name": "Amethrax",
      "kills": {
-      "at": 1798069279772,
-      "count": 4383,
+      "at": 1798095819183,
+      "count": 4387,
       "capped": true
      },
      "week": {
@@ -5790,7 +5790,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798091571571,
+    "at": 1798095805255,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -6825,8 +6825,8 @@
     "3337": {
      "name": "Bandalar, Summit Guardian",
      "kills": {
-      "at": 1798069284765,
-      "count": 4318,
+      "at": 1798095823899,
+      "count": 4323,
       "capped": true
      },
      "week": {
@@ -7133,8 +7133,8 @@
     "3338": {
      "name": "Old Gloomlurker",
      "kills": {
-      "at": 1798073990147,
-      "count": 4314,
+      "at": 1798095828548,
+      "count": 4318,
       "capped": true
      },
      "week": {
@@ -7511,8 +7511,8 @@
     "3339": {
      "name": "Time-Lost Battalion",
      "kills": {
-      "at": 1798074006745,
-      "count": 4307,
+      "at": 1798095842811,
+      "count": 4311,
       "capped": true
      },
      "week": {
@@ -10688,8 +10688,8 @@
     "3344": {
      "name": "Ancient of Decay",
      "kills": {
-      "at": 1798074001276,
-      "count": 4318,
+      "at": 1798095837819,
+      "count": 4321,
       "capped": true
      },
      "week": {
@@ -11018,8 +11018,8 @@
     "3345": {
      "name": "Gharalis the Abyssal",
      "kills": {
-      "at": 1798073995760,
-      "count": 4305,
+      "at": 1798095833139,
+      "count": 4311,
       "capped": true
      },
      "week": {
@@ -13583,8 +13583,8 @@
     "251084": {
      "name": "Onyxia",
      "kills": {
-      "at": 1798074015082,
-      "count": 3464,
+      "at": 1798095850087,
+      "count": 3510,
       "capped": true
      },
      "week": {
@@ -14311,10 +14311,16 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "kills 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]",
+  "guild logs: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":99}],\"path\":[\"reportData\",\"reports\"]}]"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 338.33000000000004
+  "left": 735.45
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
