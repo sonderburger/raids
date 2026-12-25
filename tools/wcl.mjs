@@ -627,6 +627,134 @@ async function logTimeline(enc, refs, dmgRows, extra = []) {
   return null;
 }
 
+const AN_ENCS = new Set([3337]);
+const AN_TOP = 3;
+const AN_KEEP = 200;
+
+function presses(events, src, t0, ab, used) {
+  const open = {}, out = [];
+  for (const e of events) {
+    if (e.sourceID !== src) continue;
+    if (e.type === "begincast") { open[e.abilityGameID] = e.timestamp; continue; }
+    if (e.type !== "cast") continue;
+    const b = open[e.abilityGameID];
+    delete open[e.abilityGameID];
+    const at = b != null && e.timestamp - b < 15000 ? b : e.timestamp;
+    const t = Math.round((at - t0) / 100) / 10, d = Math.round((e.timestamp - at) / 100) / 10;
+    if (t < -5) continue;
+    out.push(d > 0 ? [t, e.abilityGameID, d] : [t, e.abilityGameID]);
+    if (ab[e.abilityGameID]) used[e.abilityGameID] = ab[e.abilityGameID];
+  }
+  return out;
+}
+
+async function fightData(code, fight, details) {
+  const q = `query($c:String,$f:[Int],$s:Float){reportData{report(code:$c){fights(fightIDs:$f){id startTime endTime} masterData{actors(type:"Player"){id name subType} abilities{gameID name icon}} casts:events(fightIDs:$f,dataType:Casts,hostilityType:Friendlies,limit:10000,startTime:$s){data nextPageTimestamp} ci:events(fightIDs:$f,dataType:CombatantInfo,limit:100){data}${details ? " playerDetails(fightIDs:$f)" : ""}}}}`;
+  let d = (await gql(q, { c: code, f: [fight] })).reportData.report;
+  const f = d.fights[0], events = [...d.casts.data];
+  let next = d.casts.nextPageTimestamp;
+  for (let i = 0; next && i < 4 && canSpend(AN_KEEP); i++) {
+    const p = (await gql(`query($c:String,$f:[Int],$s:Float){reportData{report(code:$c){events(fightIDs:$f,dataType:Casts,hostilityType:Friendlies,limit:10000,startTime:$s){data nextPageTimestamp}}}}`, { c: code, f: [fight], s: next })).reportData.report.events;
+    events.push(...p.data);
+    next = p.nextPageTimestamp;
+  }
+  const ab = Object.fromEntries((d.masterData.abilities ?? []).map((a) => [a.gameID, [a.name, a.icon]]));
+  const tal = Object.fromEntries((d.ci.data ?? []).map((e) => [e.sourceID, (e.talentTree ?? []).map((x) => [x.id, x.rank])]));
+  return { start: f.startTime, dur: Math.round((f.endTime - f.startTime) / 1000), actors: d.masterData.actors, events, ab, tal, pd: details ? parse(d.playerDetails)?.data?.playerDetails : null };
+}
+
+async function analyze(enc, zid, gid) {
+  const reps = (await gql(`query($g:Int,$z:Int){reportData{reports(guildID:$g,zoneID:$z,limit:15){data{code startTime fights(killType:Kills){id encounterID}}}}}`, { g: gid, z: zid })).reportData.reports.data;
+  const kills = reps.flatMap((r) => r.fights.filter((f) => f.encounterID === enc).map((f) => [r.code, f.id, r.startTime])).sort((a, b) => b[2] - a[2]).slice(0, 4);
+  if (!kills.length) return null;
+  const specs = {}, used = {};
+  for (const [code, fid, when] of kills) {
+    if (!canSpend(AN_KEEP)) break;
+    const F = await fightData(code, fid, true);
+    for (const role of ["tanks", "healers", "dps"]) {
+      for (const p of F.pd?.[role] ?? []) {
+        const spec = p.specs?.[0]?.spec;
+        if (!spec || !p.type) continue;
+        const S = (specs[`${p.type}-${spec}`] ??= { cls: p.type, spec, role, guild: [], top: [] });
+        if (S.guild.some((x) => x.name === p.name)) continue;
+        S.guild.push({ name: p.name, when, dur: F.dur, code, fight: fid, talents: F.tal[p.id] ?? [], casts: presses(F.events, p.id, F.start, F.ab, used) });
+      }
+    }
+  }
+  for (const S of Object.values(specs)) {
+    if (!canSpend(AN_KEEP)) break;
+    const metric = S.role === "healers" ? "hps" : "dps";
+    const R = (await gql(`query($e:Int,$c:String,$s:String){worldData{encounter(id:$e){characterRankings(className:$c,specName:$s,metric:${metric})}}}`, { e: enc, c: S.cls, s: S.spec.replace(/\s/g, "") })).worldData.encounter.characterRankings;
+    const seen = new Set();
+    for (const x of parse(R)?.rankings ?? []) {
+      if (S.top.length >= AN_TOP || !canSpend(AN_KEEP)) break;
+      if (seen.has(x.report.code)) continue;
+      seen.add(x.report.code);
+      try {
+        const F = await fightData(x.report.code, x.report.fightID, false);
+        const me = F.actors.find((a) => a.name === x.name);
+        if (!me) continue;
+        S.top.push({ name: x.name, server: x.server?.name ?? null, region: x.server?.region ?? null, guild: x.guild?.name ?? null, amount: Math.round(x.amount), metric, dur: Math.round(x.duration / 1000), code: x.report.code, fight: x.report.fightID, talents: F.tal[me.id] ?? [], casts: presses(F.events, me.id, F.start, F.ab, used) });
+      } catch (e) { if (!quiet(e)) note(`analyze top ${enc}`, e); }
+    }
+  }
+  return { at: Date.now(), enc, specs, abilities: used };
+}
+
+function csvRows(text) {
+  const rows = [];
+  let row = [], cur = "", q = false;
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (q) {
+      if (ch === '"') { if (text[i + 1] === '"') { cur += '"'; i++; } else q = false; }
+      else cur += ch;
+    } else if (ch === '"') q = true;
+    else if (ch === ",") { row.push(cur); cur = ""; }
+    else if (ch === "\n") { row.push(cur); rows.push(row); row = []; cur = ""; }
+    else if (ch !== "\r") cur += ch;
+  }
+  if (cur || row.length) { row.push(cur); rows.push(row); }
+  const [head, ...body] = rows;
+  return body.filter((r) => r.length === head.length).map((r) => Object.fromEntries(head.map((h, i) => [h, r[i]])));
+}
+
+async function talentData(prev) {
+  const builds = await (await fetch("https://wago.tools/api/builds")).json();
+  const ver = builds.wowf?.[0]?.version;
+  if (!ver || prev?.build === ver) return null;
+  const csv = async (t) => {
+    const r = await fetch(`https://wago.tools/db2/${t}/csv?build=${ver}`);
+    if (!r.ok) throw new Error(`${t} ${r.status}`);
+    return csvRows(await r.text());
+  };
+  const [nodes, links, entries, defs, edges] = [await csv("TraitNode"), await csv("TraitNodeXTraitNodeEntry"), await csv("TraitNodeEntry"), await csv("TraitDefinition"), await csv("TraitEdge")];
+  const entry = Object.fromEntries(entries.map((e) => [e.ID, e]));
+  const def = Object.fromEntries(defs.map((d) => [d.ID, d]));
+  const trees = {}, spells = new Set();
+  const byNode = {};
+  for (const l of links) (byNode[l.TraitNodeID] ??= []).push(l);
+  for (const n of nodes) {
+    const es = (byNode[n.ID] ?? []).sort((a, b) => +a._Index - +b._Index).map((l) => entry[l.TraitNodeEntryID]).filter(Boolean);
+    if (!es.length) continue;
+    const d = def[es[0].TraitDefinitionID];
+    const spell = +(d?.SpellID ?? 0);
+    if (spell) spells.add(spell);
+    (trees[n.TraitTreeID] ??= { nodes: [], edges: [] }).nodes.push({ id: +n.ID, x: +n.PosX, y: +n.PosY, e: es.map((x) => +x.ID), max: +es[0].MaxRanks, spell, name: d?.OverrideName_lang || null });
+  }
+  const tree = Object.fromEntries(nodes.map((n) => [n.ID, n.TraitTreeID]));
+  for (const e of edges) { const t = tree[e.LeftTraitNodeID]; if (t && trees[t]) trees[t].edges.push([+e.LeftTraitNodeID, +e.RightTraitNodeID]); }
+  const info = {}, list = [...spells];
+  for (let i = 0; i < list.length && canSpend(AN_KEEP); i += 40) {
+    const chunk = list.slice(i, i + 40);
+    const d = await gql("{gameData{" + chunk.map((x) => `a${x}:ability(id:${x}){name icon}`).join(" ") + "}}");
+    for (const x of chunk) info[x] = d.gameData[`a${x}`];
+  }
+  if (Object.keys(info).length < list.length) return null;
+  for (const t of Object.values(trees)) for (const n of t.nodes) { n.name ??= info[n.spell]?.name ?? null; n.icon = info[n.spell]?.icon ?? null; }
+  return { build: ver, at: Date.now(), trees };
+}
+
 async function main() {
   const state = load(STATE, {});
   for (const k of ["top", "deadly", "trash", "icons"]) state[k] ??= {};
@@ -744,6 +872,27 @@ async function main() {
   for (const c of encs.filter((c) => wipeRefs(c.z.id, c.enc).length && stale(state.deadly, c.enc, DAY)).sort(oldest(state.deadly))) {
     if (!canSpend(budget.limit * 0.2)) break;
     try { const d = await deadly(c.enc, wipeRefs(c.z.id, c.enc), SIZE[c.key]); if (d) state.deadly[c.enc] = d; } catch (e) { note(`deaths ${c.enc}`, e); }
+  }
+
+  state.an ??= {};
+  out.an = {};
+  if (guild) {
+    for (const c of encs.filter((c) => AN_ENCS.has(c.enc) && stale(state.an, c.enc, DAY)).sort(oldest(state.an))) {
+      if (!canSpend(AN_KEEP + 60)) break;
+      try {
+        const a = await analyze(c.enc, c.z.id, guild.id);
+        state.an[c.enc] = { at: now };
+        if (a) { fs.mkdirSync(`${DIR}/an`, { recursive: true }); fs.writeFileSync(`${DIR}/an/${c.enc}.json`, JSON.stringify(a)); }
+      } catch (e) { note(`analyze ${c.enc}`, e); }
+    }
+    for (const e of Object.keys(state.an)) if (fs.existsSync(`${DIR}/an/${e}.json`)) out.an[e] = state.an[e].at;
+  }
+  if (now - (state.talents?.at ?? 0) > DAY && canSpend(AN_KEEP + 30)) {
+    try {
+      const t = await talentData(state.talents);
+      state.talents = { at: now, build: t?.build ?? state.talents?.build ?? null };
+      if (t) fs.writeFileSync(`${DIR}/talents.json`, JSON.stringify(t));
+    } catch (e) { note("talents", e); }
   }
 
   const want = load("data/spell-ids.json", []).filter((x) => !(x in state.icons));
