@@ -972,7 +972,7 @@ async function main() {
     const want = filled ? AN_STEPS[1] : AN_STEPS[0];
     const due = (c) => { const a = state.an[c.enc]; return !a || a.part || (a.n ?? 0) < want || Date.now() - a.at > DAY; };
     const kcache = {};
-    let classes = null;
+    let classes = null, spent = 0;
     for (const c of anEncs.filter(due).sort((x, y) => ((state.an[x.enc]?.n ?? 0) - (state.an[y.enc]?.n ?? 0)) || ((state.an[x.enc]?.at ?? 0) - (state.an[y.enc]?.at ?? 0)))) {
       if (!canSpend(AN_KEEP + 40)) break;
       const before = budget.left;
@@ -982,12 +982,20 @@ async function main() {
         const r = await analyze(c, guild.id, a, want, classes, kcache);
         a.at = Date.now(); a.part = r.cut; a.n = r.cut ? (a.n ?? 0) : want;
         a.cost = Math.round((a.cost ?? 0) + before - budget.left);
+        spent += before - budget.left;
       } catch (e) { note(`analyze ${c.enc}`, e); }
     }
     for (const f of fs.existsSync(`${DIR}/an`) ? fs.readdirSync(`${DIR}/an`) : []) { const e = f.replace(/\.json$/, ""); if (f.endsWith(".json")) out.an[e] = state.an[e]?.at ?? fs.statSync(`${DIR}/an/${f}`).mtimeMs; }
     out.anN = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.n ?? 0]));
     out.anCost = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.cost ?? null]));
     out.anWant = want;
+    state.anSpend = [...(state.anSpend ?? []), [Date.now(), Math.round(spent)]].filter(([t]) => Date.now() - t < 6 * 3600e3);
+    const hrs = Math.max(1, (Date.now() - state.anSpend[0][0]) / 3600e3);
+    const rate = Math.max(150, state.anSpend.reduce((x, [, p]) => x + p, 0) / hrs || 350);
+    const doneN = anEncs.filter((c) => (state.an[c.enc]?.n ?? 0) >= want && !state.an[c.enc]?.part).length;
+    const perBoss = want === AN_STEPS[0] ? 320 : 1500;
+    const left = anEncs.reduce((x, c) => x + ((state.an[c.enc]?.n ?? 0) >= want && !state.an[c.enc]?.part ? 0 : perBoss * (state.an[c.enc]?.part ? 0.5 : 1)), 0);
+    out.seed = { done: doneN, total: anEncs.length, want, eta: doneN < anEncs.length ? Date.now() + Math.round(left / rate * 3600e3) : null };
   }
 
   const want = load("data/spell-ids.json", []).filter((x) => !(x in state.icons));
