@@ -698,8 +698,7 @@ async function analyze(c, gid, st, want, classes, kcache) {
     specs[specKey(cl.name, sp.slug)] ??= { cls: cl.name, spec: sp.slug, role };
   }
   for (const sp of Object.values(specs)) { sp.top ??= []; sp.guild ??= []; sp.abilities ??= {}; sp.trinkets ??= {}; }
-  st.best ??= {};
-  st.seen ??= [];
+  if (st.gv !== 2) { st.best = {}; st.seen = []; st.gAt = 0; st.gv = 2; }
 
   // guild: each player's best parse per spec, from guild kills not looked at yet
   if (now() - (st.gAt ?? 0) > DAY) {
@@ -709,8 +708,12 @@ async function analyze(c, gid, st, want, classes, kcache) {
     for (const [code, { t, f }] of Object.entries(byRep)) {
       if (!canSpend(AN_KEEP)) { cut = true; break; }
       try {
-        const R = parse((await gql(`query($c:String,$f:[Int]){reportData{report(code:$c){rankings(fightIDs:$f)}}}`, { c: code, f })).reportData.report.rankings);
-        for (const fr of R?.data ?? []) for (const [role, grp] of Object.entries(fr.roles ?? {})) for (const ch of grp.characters ?? []) {
+        const rr = (await gql(`query($c:String,$f:[Int]){reportData{report(code:$c){d:rankings(fightIDs:$f) h:rankings(fightIDs:$f,playerMetric:hps)}}}`, { c: code, f })).reportData.report;
+        const D = parse(rr.d), H = parse(rr.h);
+        const rows = [];
+        for (const fr of D?.data ?? []) for (const [role, grp] of Object.entries(fr.roles ?? {})) if (role !== "healers") for (const ch of grp.characters ?? []) rows.push([fr, role, ch]);
+        for (const fr of H?.data ?? []) for (const ch of fr.roles?.healers?.characters ?? []) rows.push([fr, "healers", ch]);
+        for (const [fr, role, ch] of rows) {
           if (!ch.name || !ch.class || !ch.spec) continue;
           const key = specKey(ch.class, ch.spec), id = `${ch.name}|${key}`, pct = ch.rankPercent ?? -1, amount = Math.round(ch.amount ?? 0), cur = st.best[id];
           if (!cur || pct > cur.pct || (pct === cur.pct && amount > cur.amount)) st.best[id] = { name: ch.name, key, role, pct, amount, rank: ch.rank ?? null, of: ch.outOf ?? null, metric: role === "healers" ? "hps" : "dps", code, fight: fr.fightID, when: t };
