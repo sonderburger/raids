@@ -682,6 +682,13 @@ async function analyze(enc, zid, gid) {
       }
     }
   }
+  try {
+    const cl = (await gql("{gameData{classes{name specs{name slug}}}}")).gameData.classes;
+    for (const c of cl) for (const sp of c.specs) {
+      const role = /^(Restoration|Holy|Discipline)$/.test(sp.slug) ? "healers" : /^(Protection|Guardian)$/.test(sp.slug) ? "tanks" : "dps";
+      specs[`${c.name}-${sp.slug}`] ??= { cls: c.name, spec: sp.slug, role, guild: [], top: [] };
+    }
+  } catch (e) { note(`analyze classes ${enc}`, e); }
   for (const S of Object.values(specs)) {
     if (!canSpend(AN_KEEP)) { cut = true; break; }
     const metric = S.role === "healers" ? "hps" : "dps";
