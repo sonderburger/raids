@@ -752,7 +752,9 @@ async function analyze(c, gid, st, want, classes, kcache) {
     let list;
     try {
       const R = (await gql(`query($e:Int,$c:String,$s:String){worldData{encounter(id:$e){characterRankings(className:$c,specName:$s,metric:${metric})}}}`, { e: enc, c: sp.cls, s: sp.spec })).worldData.encounter.characterRankings;
-      list = parse(R)?.rankings ?? [];
+      const RR = parse(R);
+      list = RR?.rankings ?? [];
+      sp.count = RR?.count ?? sp.count ?? null;
     } catch (e) { note(`analyze rank ${enc}`, e); continue; }
     const seen = new Set(), target = [];
     for (const x of list) { if (seen.has(x.report.code)) continue; seen.add(x.report.code); target.push(x); if (target.length >= want) break; }
@@ -760,13 +762,14 @@ async function analyze(c, gid, st, want, classes, kcache) {
     const next = [];
     for (const x of target) {
       const have = sp.top.find((t) => t.code === x.report.code && t.fight === x.report.fightID && t.name === x.name);
-      if (have) { have.amount = Math.round(x.amount); next.push(have); continue; }
+      const pos = list.indexOf(x) + 1;
+      if (have) { have.amount = Math.round(x.amount); have.rank = pos; next.push(have); continue; }
       if (!canSpend(AN_KEEP)) { cut = true; break; }
       try {
         const F = await fightData(x.report.code, x.report.fightID, false);
         const me = F.actors.find((a) => a.name === x.name);
         if (!me) continue;
-        next.push({ name: x.name, server: x.server?.name ?? null, region: x.server?.region ?? null, guild: x.guild?.name ?? null, amount: Math.round(x.amount), metric, dur: Math.round(x.duration / 1000), code: x.report.code, fight: x.report.fightID, src: me.id, talents: F.tal[me.id] ?? [], casts: grab(F, me.id, sp) });
+        next.push({ name: x.name, rank: pos, server: x.server?.name ?? null, region: x.server?.region ?? null, guild: x.guild?.name ?? null, amount: Math.round(x.amount), metric, dur: Math.round(x.duration / 1000), code: x.report.code, fight: x.report.fightID, src: me.id, talents: F.tal[me.id] ?? [], casts: grab(F, me.id, sp) });
       } catch (e) { if (!quiet(e)) note(`analyze top ${enc}`, e); }
     }
     if (next.length >= Math.min(sp.top.length, target.length) || !cut) sp.top = next;
@@ -778,7 +781,7 @@ async function analyze(c, gid, st, want, classes, kcache) {
   for (const [k, sp] of Object.entries(specs)) {
     const usedIds = new Set([...sp.top, ...sp.guild].flatMap((p) => p.casts.map((x) => x[1])));
     sp.abilities = Object.fromEntries(Object.entries(sp.abilities).filter(([id]) => usedIds.has(+id)));
-    fs.writeFileSync(anFile(enc, k), JSON.stringify({ top: sp.top, guild: sp.guild, abilities: sp.abilities, trinkets: sp.trinkets }));
+    fs.writeFileSync(anFile(enc, k), JSON.stringify({ top: sp.top, guild: sp.guild, abilities: sp.abilities, trinkets: sp.trinkets, count: sp.count ?? null }));
     index.specs[k] = { cls: sp.cls, spec: sp.spec, role: sp.role, top: sp.top.length, guild: sp.guild.map((g) => ({ name: g.name, pct: g.pct ?? null, amount: g.amount ?? null })) };
   }
   fs.writeFileSync(`${DIR}/an/${enc}.json`, JSON.stringify(index));
