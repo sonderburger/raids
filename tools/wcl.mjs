@@ -979,7 +979,9 @@ async function main() {
     const due = (c) => { const a = state.an[c.enc]; return !a || a.part || a.gv !== 2 || (a.n ?? 0) < want || Date.now() - a.at > DAY; };
     const kcache = {};
     let classes = null, spent = 0;
-    for (const c of anEncs.filter(due).sort((x, y) => ((state.an[x.enc]?.n ?? 0) - (state.an[y.enc]?.n ?? 0)) || ((state.an[x.enc]?.at ?? 0) - (state.an[y.enc]?.at ?? 0)))) {
+    const rk = (c) => [state.an[c.enc]?.part ? 0 : 1, state.an[c.enc]?.n ?? 0, ["hyjal", "ony", "bd"].indexOf(c.key), c.z.encounters.findIndex((e) => e.id === c.enc)];
+    const cmp = (x, y) => { const a = rk(x), b = rk(y); for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; };
+    for (const c of anEncs.filter(due).sort(cmp)) {
       if (!canSpend(AN_KEEP + 40)) break;
       const before = budget.left;
       try {
