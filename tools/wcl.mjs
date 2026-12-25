@@ -748,7 +748,7 @@ async function talentData(prev) {
   const tree = Object.fromEntries(nodes.map((n) => [n.ID, n.TraitTreeID]));
   for (const e of edges) { const t = tree[e.LeftTraitNodeID]; if (t && trees[t]) trees[t].edges.push([+e.LeftTraitNodeID, +e.RightTraitNodeID]); }
   const info = {}, list = [...spells];
-  for (let i = 0; i < list.length && canSpend(AN_KEEP); i += 40) {
+  for (let i = 0; i < list.length && canSpend(80); i += 40) {
     const chunk = list.slice(i, i + 40);
     const d = await gql("{gameData{" + chunk.map((x) => `a${x}:ability(id:${x}){name icon}`).join(" ") + "}}");
     for (const x of chunk) info[x] = d.gameData[`a${x}`];
@@ -877,7 +877,7 @@ async function main() {
     try { const d = await deadly(c.enc, wipeRefs(c.z.id, c.enc), SIZE[c.key]); if (d) state.deadly[c.enc] = d; } catch (e) { note(`deaths ${c.enc}`, e); }
   }
 
-  if (now - (state.talents?.at ?? 0) > DAY && canSpend(AN_KEEP + 30)) {
+  if (now - (state.talents?.at ?? 0) > DAY && canSpend(100)) {
     try {
       const t = await talentData(state.talents);
       if (t || state.talents?.build) state.talents = { at: now, build: t?.build ?? state.talents.build };
