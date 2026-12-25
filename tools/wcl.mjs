@@ -973,7 +973,7 @@ async function main() {
     const anEncs = encs.filter((c) => state.top[c.enc]?.fights);
     const filled = anEncs.length && anEncs.every((c) => (state.an[c.enc]?.n ?? 0) >= AN_STEPS[0] && !state.an[c.enc].part);
     const want = filled ? AN_STEPS[1] : AN_STEPS[0];
-    const due = (c) => { const a = state.an[c.enc]; return !a || a.part || (a.n ?? 0) < want || Date.now() - a.at > DAY; };
+    const due = (c) => { const a = state.an[c.enc]; return !a || a.part || a.gv !== 2 || (a.n ?? 0) < want || Date.now() - a.at > DAY; };
     const kcache = {};
     let classes = null, spent = 0;
     for (const c of anEncs.filter(due).sort((x, y) => ((state.an[x.enc]?.n ?? 0) - (state.an[y.enc]?.n ?? 0)) || ((state.an[x.enc]?.at ?? 0) - (state.an[y.enc]?.at ?? 0)))) {
