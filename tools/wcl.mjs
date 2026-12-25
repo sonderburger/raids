@@ -984,7 +984,7 @@ async function main() {
         a.cost = Math.round((a.cost ?? 0) + before - budget.left);
       } catch (e) { note(`analyze ${c.enc}`, e); }
     }
-    for (const e of Object.keys(state.an)) if (fs.existsSync(`${DIR}/an/${e}.json`)) out.an[e] = state.an[e].at;
+    for (const f of fs.existsSync(`${DIR}/an`) ? fs.readdirSync(`${DIR}/an`) : []) { const e = f.replace(/\.json$/, ""); if (f.endsWith(".json")) out.an[e] = state.an[e]?.at ?? fs.statSync(`${DIR}/an/${f}`).mtimeMs; }
     out.anN = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.n ?? 0]));
     out.anCost = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.cost ?? null]));
     out.anWant = want;
