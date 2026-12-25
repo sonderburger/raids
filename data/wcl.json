@@ -1,5 +1,5 @@
 {
- "updated": 1798160407,
+ "updated": 1798164161,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798160408142,
+    "at": 1798164162591,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -1185,15 +1185,15 @@
     "3483": {
      "name": "Well of Sorrow",
      "kills": {
-      "at": 1798141555932,
+      "at": 1798164168387,
       "count": 4383,
       "capped": true
      },
      "week": {
       "pulls": 301,
-      "kills": 277,
-      "wipes": 24,
-      "avgKill": 175
+      "kills": 273,
+      "wipes": 28,
+      "avgKill": 176
      },
      "guild": {
       "pulls": 8,
@@ -1554,14 +1554,14 @@
     "3484": {
      "name": "Amethrax",
      "kills": {
-      "at": 1798141563334,
+      "at": 1798164174869,
       "count": 4391,
       "capped": true
      },
      "week": {
-      "pulls": 351,
-      "kills": 297,
-      "wipes": 54,
+      "pulls": 334,
+      "kills": 286,
+      "wipes": 48,
       "avgKill": 175
      },
      "guild": {
@@ -1962,9 +1962,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 217,
-      "kills": 165,
-      "wipes": 52,
+      "pulls": 188,
+      "kills": 152,
+      "wipes": 36,
       "avgKill": 192
      },
      "guild": {
@@ -2454,9 +2454,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 339,
-      "kills": 281,
-      "wipes": 58,
+      "pulls": 316,
+      "kills": 266,
+      "wipes": 50,
       "avgKill": 194
      },
      "guild": {
@@ -2904,10 +2904,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 236,
-      "kills": 154,
-      "wipes": 82,
-      "avgKill": 208
+      "pulls": 224,
+      "kills": 147,
+      "wipes": 77,
+      "avgKill": 207
      },
      "guild": {
       "pulls": 3,
@@ -3379,9 +3379,9 @@
       "count": 147
      },
      "week": {
-      "pulls": 57,
+      "pulls": 61,
       "kills": 1,
-      "wipes": 56,
+      "wipes": 60,
       "avgKill": 495
      },
      "guild": {
@@ -4171,10 +4171,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 361,
-      "kills": 301,
-      "wipes": 60,
-      "avgKill": 198
+      "pulls": 351,
+      "kills": 292,
+      "wipes": 59,
+      "avgKill": 199
      },
      "guild": {
       "pulls": 13,
@@ -4568,10 +4568,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 497,
-      "kills": 41,
-      "wipes": 456,
-      "avgKill": 322
+      "pulls": 485,
+      "kills": 36,
+      "wipes": 449,
+      "avgKill": 325
      },
      "guild": {
       "pulls": 17,
@@ -5283,8 +5283,8 @@
       "capped": true
      },
      "week": {
-      "pulls": 354,
-      "kills": 333,
+      "pulls": 353,
+      "kills": 332,
       "wipes": 21,
       "avgKill": 135
      },
@@ -5796,7 +5796,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798160408142,
+    "at": 1798164162591,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -6831,14 +6831,14 @@
     "3337": {
      "name": "Bandalar, Summit Guardian",
      "kills": {
-      "at": 1798141568037,
+      "at": 1798164178842,
       "count": 4327,
       "capped": true
      },
      "week": {
-      "pulls": 342,
+      "pulls": 341,
       "kills": 325,
-      "wipes": 17,
+      "wipes": 16,
       "avgKill": 170
      },
      "guild": {
@@ -7144,10 +7144,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 328,
-      "kills": 293,
-      "wipes": 35,
-      "avgKill": 194
+      "pulls": 326,
+      "kills": 290,
+      "wipes": 36,
+      "avgKill": 195
      },
      "guild": {
       "pulls": 6,
@@ -7522,10 +7522,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 309,
-      "kills": 278,
-      "wipes": 31,
-      "avgKill": 215
+      "pulls": 303,
+      "kills": 275,
+      "wipes": 28,
+      "avgKill": 218
      },
      "guild": {
       "pulls": 8,
@@ -8206,10 +8206,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 261,
-      "kills": 250,
+      "pulls": 264,
+      "kills": 253,
       "wipes": 11,
-      "avgKill": 210
+      "avgKill": 211
      },
      "guild": {
       "pulls": 3,
@@ -8783,10 +8783,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 337,
-      "kills": 216,
-      "wipes": 121,
-      "avgKill": 142
+      "pulls": 333,
+      "kills": 213,
+      "wipes": 120,
+      "avgKill": 143
      },
      "guild": {
       "pulls": 8,
@@ -9442,10 +9442,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 276,
-      "kills": 174,
-      "wipes": 102,
-      "avgKill": 302
+      "pulls": 273,
+      "kills": 175,
+      "wipes": 98,
+      "avgKill": 305
      },
      "guild": {
       "pulls": 7,
@@ -10117,9 +10117,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 196,
-      "kills": 149,
-      "wipes": 47,
+      "pulls": 207,
+      "kills": 155,
+      "wipes": 52,
       "avgKill": 188
      },
      "guild": {
@@ -10699,10 +10699,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 302,
-      "kills": 287,
-      "wipes": 15,
-      "avgKill": 126
+      "pulls": 294,
+      "kills": 281,
+      "wipes": 13,
+      "avgKill": 127
      },
      "guild": {
       "pulls": 6,
@@ -11029,10 +11029,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 292,
-      "kills": 279,
-      "wipes": 13,
-      "avgKill": 186
+      "pulls": 293,
+      "kills": 281,
+      "wipes": 12,
+      "avgKill": 188
      },
      "guild": {
       "pulls": 5,
@@ -11339,10 +11339,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 357,
-      "kills": 256,
-      "wipes": 101,
-      "avgKill": 197
+      "pulls": 349,
+      "kills": 250,
+      "wipes": 99,
+      "avgKill": 199
      },
      "guild": {
       "pulls": 9,
@@ -11840,10 +11840,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 632,
-      "kills": 102,
-      "wipes": 530,
-      "avgKill": 278
+      "pulls": 635,
+      "kills": 96,
+      "wipes": 539,
+      "avgKill": 276
      },
      "guild": {
       "pulls": 11,
@@ -12535,9 +12535,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 151,
-      "kills": 73,
-      "wipes": 78,
+      "pulls": 140,
+      "kills": 69,
+      "wipes": 71,
       "avgKill": 237
      },
      "guild": {
@@ -12912,10 +12912,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 235,
-      "kills": 53,
-      "wipes": 182,
-      "avgKill": 298
+      "pulls": 230,
+      "kills": 51,
+      "wipes": 179,
+      "avgKill": 296
      },
      "guild": {
       "pulls": 5,
@@ -13594,10 +13594,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 686,
-      "kills": 304,
-      "wipes": 382,
-      "avgKill": 527
+      "pulls": 703,
+      "kills": 309,
+      "wipes": 394,
+      "avgKill": 525
      },
      "guild": {
       "pulls": 3,
@@ -14320,7 +14320,7 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 679.4
+  "left": 734.95
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
