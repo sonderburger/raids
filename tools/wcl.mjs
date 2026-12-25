@@ -713,7 +713,7 @@ async function analyze(c, gid, st, want, classes, kcache) {
         for (const fr of R?.data ?? []) for (const [role, grp] of Object.entries(fr.roles ?? {})) for (const ch of grp.characters ?? []) {
           if (!ch.name || !ch.class || !ch.spec) continue;
           const key = specKey(ch.class, ch.spec), id = `${ch.name}|${key}`, pct = ch.rankPercent ?? -1, amount = Math.round(ch.amount ?? 0), cur = st.best[id];
-          if (!cur || pct > cur.pct || (pct === cur.pct && amount > cur.amount)) st.best[id] = { name: ch.name, key, role, pct, amount, metric: role === "healers" ? "hps" : "dps", code, fight: fr.fightID, when: t };
+          if (!cur || pct > cur.pct || (pct === cur.pct && amount > cur.amount)) st.best[id] = { name: ch.name, key, role, pct, amount, rank: ch.rank ?? null, of: ch.outOf ?? null, metric: role === "healers" ? "hps" : "dps", code, fight: fr.fightID, when: t };
         }
         for (const fid of f) st.seen.push(`${code}:${fid}`);
       } catch (e) { if (!quiet(e)) note(`analyze guild ${enc}`, e); for (const fid of f) st.seen.push(`${code}:${fid}`); }
@@ -725,7 +725,7 @@ async function analyze(c, gid, st, want, classes, kcache) {
     const sp = specs[b.key];
     if (!sp) continue;
     const have = sp.guild.find((g) => g.name === b.name);
-    if (have && have.code === b.code && have.fight === b.fight) { have.pct = b.pct; have.amount = b.amount; continue; }
+    if (have && have.code === b.code && have.fight === b.fight) { have.pct = b.pct; have.amount = b.amount; have.rank = b.rank; have.of = b.of; continue; }
     (need[`${b.code}:${b.fight}`] ??= []).push(b);
   }
   for (const [ref, list] of Object.entries(need)) {
@@ -737,7 +737,7 @@ async function analyze(c, gid, st, want, classes, kcache) {
         const me = F.actors.find((a) => a.name === b.name), sp = specs[b.key];
         if (!me) continue;
         sp.guild = sp.guild.filter((g) => g.name !== b.name);
-        sp.guild.push({ name: b.name, src: me.id, when: b.when, dur: F.dur, code, fight: fid, pct: b.pct, amount: b.amount, metric: b.metric, talents: F.tal[me.id] ?? [], casts: grab(F, me.id, sp) });
+        sp.guild.push({ name: b.name, src: me.id, when: b.when, dur: F.dur, code, fight: fid, pct: b.pct, amount: b.amount, rank: b.rank, of: b.of, metric: b.metric, talents: F.tal[me.id] ?? [], casts: grab(F, me.id, sp) });
       }
     } catch (e) { if (!quiet(e)) note(`analyze guild fight ${enc}`, e); }
   }
