@@ -660,7 +660,7 @@ async function fightData(code, fight, details) {
   const ab = Object.fromEntries((d.masterData.abilities ?? []).map((a) => [a.gameID, [a.name, a.icon]]));
   const tal = Object.fromEntries((d.ci.data ?? []).map((e) => [e.sourceID, (e.talentTree ?? []).map((x) => [x.id, x.rank])]));
   const trink = Object.fromEntries((d.ci.data ?? []).map((e) => [e.sourceID, (e.gear ?? []).slice(12, 14).map((g) => g?.icon).filter((i) => i && !/questionmark/.test(i))]));
-  const gear = Object.fromEntries((d.ci.data ?? []).map((e) => [e.sourceID, [12, 13, 15, 16, 17].map((i) => e.gear?.[i]).filter((g) => g?.id > 0).map((g) => [g.id, g.icon])]));
+  const gear = Object.fromEntries((d.ci.data ?? []).map((e) => [e.sourceID, [12, 13, 15, 16, 17].map((i) => [e.gear?.[i], i]).filter(([g]) => g?.id > 0).map(([g, i]) => [g.id, g.icon, i])]));
   return { start: f.startTime, dur: Math.round((f.endTime - f.startTime) / 1000), actors: d.masterData.actors, events, ab, tal, trink, gear, pd: details ? parse(d.playerDetails)?.data?.playerDetails : null };
 }
 
@@ -787,22 +787,22 @@ async function analyze(c, gid, st, want, classes, kcache) {
     index.specs[k] = { cls: sp.cls, spec: sp.spec, role: sp.role, top: sp.top.length, guild: sp.guild.map((g) => ({ name: g.name, pct: g.pct ?? null, amount: g.amount ?? null })) };
   }
   fs.writeFileSync(`${DIR}/an/${enc}.json`, JSON.stringify(index));
-  // which trinket or weapon a spell comes from: the one item every caster of it has equipped
-  const by = {}, icon = {};
+  // which trinket or weapon a spell comes from: an item every caster has equipped and most wearers use
+  const by = {}, icon = {}, wear = {};
   for (const sp of Object.values(specs)) {
     for (const [id, a] of Object.entries(sp.abilities)) icon[id] = a[1];
     for (const p of [...sp.top, ...sp.guild]) {
-      if (!p.gear?.length) continue;
-      for (const id of new Set(p.casts.map((x) => x[1]))) { (by[id] ??= []).push(p.gear); ((by[id].cls ??= new Set())).add(sp.cls); }
+      if (!p.gear?.length || p.gear[0].length < 3) continue;
+      for (const g of p.gear) wear[g[0]] = (wear[g[0]] ?? 0) + 1;
+      for (const id of new Set(p.casts.map((x) => x[1]))) { (by[id] ??= []).push(p.gear); (by[id].cls ??= new Set()).add(sp.cls); }
     }
   }
-  st.items ??= {};
   for (const [id, gears] of Object.entries(by)) {
     let common = gears[0].map((g) => g[0]);
     for (const g of gears.slice(1)) common = common.filter((x) => g.some((y) => y[0] === x));
-    const multi = gears.cls.size > 1 || itemMulti[id] ? 1 : 0;
-    if (gears.length >= 2 && common.length === 1) { itemMap[id] = common[0]; itemMulti[id] = multi; }
-    else if (gears.length === 1) { const hit = gears[0].find((g) => g[1] && g[1] === icon[id]); if (hit) { itemMap[id] = hit[0]; itemMulti[id] = 1; } }
+    common = common.filter((x) => gears.length / wear[x] >= 0.6);
+    if (gears.length >= 2 && common.length === 1) { itemMap[id] = common[0]; itemMulti[id] = gears.cls.size > 1 ? 1 : 0; }
+    else { const hit = gears.length <= 2 && gears[0].find((g) => g[2] <= 13 && g[1] && g[1] === icon[id]); if (hit) { itemMap[id] = hit[0]; itemMulti[id] = 1; } }
   }
   const full = Object.values(specs).every((sp) => sp.top.length >= Math.min(want, sp.ranked ?? 0));
   return { cut: cut || !full };
@@ -1016,6 +1016,7 @@ async function main() {
     out.anN = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.n ?? 0]));
     out.anCost = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.cost ?? null]));
     out.anWant = want;
+    if (state.itemV !== 2) { state.itemMap = {}; state.itemMulti = {}; state.itemV = 2; }
     state.itemMap = { ...(state.itemMap ?? {}), ...itemMap };
     state.itemMulti = { ...(state.itemMulti ?? {}), ...itemMulti };
     state.itemInfo ??= {};
