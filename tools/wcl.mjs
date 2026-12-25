@@ -680,7 +680,7 @@ async function analyze(enc, zid, gid) {
         if (!spec || !p.type) continue;
         const S = (specs[`${p.type}-${spec}`] ??= { cls: p.type, spec, role, guild: [], top: [] });
         if (S.guild.some((x) => x.name === p.name)) continue;
-        S.guild.push({ name: p.name, when, dur: F.dur, code, fight: fid, talents: F.tal[p.id] ?? [], casts: mark(F, p.id, presses(F.events, p.id, F.start, F.ab, used)) });
+        S.guild.push({ name: p.name, src: p.id, when, dur: F.dur, code, fight: fid, talents: F.tal[p.id] ?? [], casts: mark(F, p.id, presses(F.events, p.id, F.start, F.ab, used)) });
       }
     }
   }
@@ -706,7 +706,7 @@ async function analyze(enc, zid, gid) {
         const F = await fightData(x.report.code, x.report.fightID, false);
         const me = F.actors.find((a) => a.name === x.name);
         if (!me) continue;
-        S.top.push({ name: x.name, server: x.server?.name ?? null, region: x.server?.region ?? null, guild: x.guild?.name ?? null, amount: Math.round(x.amount), metric, dur: Math.round(x.duration / 1000), code: x.report.code, fight: x.report.fightID, talents: F.tal[me.id] ?? [], casts: mark(F, me.id, presses(F.events, me.id, F.start, F.ab, used)) });
+        S.top.push({ name: x.name, server: x.server?.name ?? null, region: x.server?.region ?? null, guild: x.guild?.name ?? null, amount: Math.round(x.amount), metric, dur: Math.round(x.duration / 1000), code: x.report.code, fight: x.report.fightID, src: me.id, talents: F.tal[me.id] ?? [], casts: mark(F, me.id, presses(F.events, me.id, F.start, F.ab, used)) });
       } catch (e) { if (!quiet(e)) note(`analyze top ${enc}`, e); }
     }
   }
