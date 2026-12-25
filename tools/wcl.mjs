@@ -660,7 +660,8 @@ async function fightData(code, fight, details) {
   const ab = Object.fromEntries((d.masterData.abilities ?? []).map((a) => [a.gameID, [a.name, a.icon]]));
   const tal = Object.fromEntries((d.ci.data ?? []).map((e) => [e.sourceID, (e.talentTree ?? []).map((x) => [x.id, x.rank])]));
   const trink = Object.fromEntries((d.ci.data ?? []).map((e) => [e.sourceID, (e.gear ?? []).slice(12, 14).map((g) => g?.icon).filter((i) => i && !/questionmark/.test(i))]));
-  return { start: f.startTime, dur: Math.round((f.endTime - f.startTime) / 1000), actors: d.masterData.actors, events, ab, tal, trink, pd: details ? parse(d.playerDetails)?.data?.playerDetails : null };
+  const gear = Object.fromEntries((d.ci.data ?? []).map((e) => [e.sourceID, [12, 13, 15, 16, 17].map((i) => e.gear?.[i]).filter((g) => g?.id > 0).map((g) => [g.id, g.icon])]));
+  return { start: f.startTime, dur: Math.round((f.endTime - f.startTime) / 1000), actors: d.masterData.actors, events, ab, tal, trink, gear, pd: details ? parse(d.playerDetails)?.data?.playerDetails : null };
 }
 
 const specKey = (cls, spec) => `${cls}-${String(spec).replace(/\s/g, "")}`;
@@ -686,6 +687,7 @@ function grab(F, src, sp) {
   return casts;
 }
 
+const itemMap = {}, itemMulti = {};
 async function analyze(c, gid, st, want, classes, kcache) {
   const now = () => Date.now();
   const enc = c.enc;
@@ -740,7 +742,7 @@ async function analyze(c, gid, st, want, classes, kcache) {
         const me = F.actors.find((a) => a.name === b.name), sp = specs[b.key];
         if (!me) continue;
         sp.guild = sp.guild.filter((g) => g.name !== b.name);
-        sp.guild.push({ name: b.name, src: me.id, when: b.when, dur: F.dur, code, fight: fid, pct: b.pct, amount: b.amount, rank: b.rank, of: b.of, metric: b.metric, talents: F.tal[me.id] ?? [], casts: grab(F, me.id, sp) });
+        sp.guild.push({ name: b.name, src: me.id, gear: F.gear[me.id] ?? [], when: b.when, dur: F.dur, code, fight: fid, pct: b.pct, amount: b.amount, rank: b.rank, of: b.of, metric: b.metric, talents: F.tal[me.id] ?? [], casts: grab(F, me.id, sp) });
       }
     } catch (e) { if (!quiet(e)) note(`analyze guild fight ${enc}`, e); }
   }
@@ -769,7 +771,7 @@ async function analyze(c, gid, st, want, classes, kcache) {
         const F = await fightData(x.report.code, x.report.fightID, false);
         const me = F.actors.find((a) => a.name === x.name);
         if (!me) continue;
-        next.push({ name: x.name, rank: pos, server: x.server?.name ?? null, region: x.server?.region ?? null, guild: x.guild?.name ?? null, amount: Math.round(x.amount), metric, dur: Math.round(x.duration / 1000), code: x.report.code, fight: x.report.fightID, src: me.id, talents: F.tal[me.id] ?? [], casts: grab(F, me.id, sp) });
+        next.push({ name: x.name, rank: pos, gear: F.gear[me.id] ?? [], server: x.server?.name ?? null, region: x.server?.region ?? null, guild: x.guild?.name ?? null, amount: Math.round(x.amount), metric, dur: Math.round(x.duration / 1000), code: x.report.code, fight: x.report.fightID, src: me.id, talents: F.tal[me.id] ?? [], casts: grab(F, me.id, sp) });
       } catch (e) { if (!quiet(e)) note(`analyze top ${enc}`, e); }
     }
     if (next.length >= Math.min(sp.top.length, target.length) || !cut) sp.top = next;
@@ -785,6 +787,23 @@ async function analyze(c, gid, st, want, classes, kcache) {
     index.specs[k] = { cls: sp.cls, spec: sp.spec, role: sp.role, top: sp.top.length, guild: sp.guild.map((g) => ({ name: g.name, pct: g.pct ?? null, amount: g.amount ?? null })) };
   }
   fs.writeFileSync(`${DIR}/an/${enc}.json`, JSON.stringify(index));
+  // which trinket or weapon a spell comes from: the one item every caster of it has equipped
+  const by = {}, icon = {};
+  for (const sp of Object.values(specs)) {
+    for (const [id, a] of Object.entries(sp.abilities)) icon[id] = a[1];
+    for (const p of [...sp.top, ...sp.guild]) {
+      if (!p.gear?.length) continue;
+      for (const id of new Set(p.casts.map((x) => x[1]))) { (by[id] ??= []).push(p.gear); ((by[id].cls ??= new Set())).add(sp.cls); }
+    }
+  }
+  st.items ??= {};
+  for (const [id, gears] of Object.entries(by)) {
+    let common = gears[0].map((g) => g[0]);
+    for (const g of gears.slice(1)) common = common.filter((x) => g.some((y) => y[0] === x));
+    const multi = gears.cls.size > 1 || itemMulti[id] ? 1 : 0;
+    if (gears.length >= 2 && common.length === 1) { itemMap[id] = common[0]; itemMulti[id] = multi; }
+    else if (gears.length === 1) { const hit = gears[0].find((g) => g[1] && g[1] === icon[id]); if (hit) { itemMap[id] = hit[0]; itemMulti[id] = 1; } }
+  }
   const full = Object.values(specs).every((sp) => sp.top.length >= Math.min(want, sp.ranked ?? 0));
   return { cut: cut || !full };
 }
@@ -997,6 +1016,20 @@ async function main() {
     out.anN = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.n ?? 0]));
     out.anCost = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.cost ?? null]));
     out.anWant = want;
+    state.itemMap = { ...(state.itemMap ?? {}), ...itemMap };
+    state.itemMulti = { ...(state.itemMulti ?? {}), ...itemMulti };
+    state.itemInfo ??= {};
+    const needItems = [...new Set(Object.values(state.itemMap))].filter((x) => !(x in state.itemInfo));
+    for (let i = 0; i < needItems.length && canSpend(80); i += 40) {
+      const chunk = needItems.slice(i, i + 40);
+      try {
+        const d = await gql("{gameData{" + chunk.map((x) => `i${x}:item(id:${x}){name icon}`).join(" ") + "}}");
+        for (const x of chunk) state.itemInfo[x] = d.gameData[`i${x}`] ? [d.gameData[`i${x}`].name, d.gameData[`i${x}`].icon] : null;
+      } catch (e) { note("items", e); break; }
+    }
+    const items = {};
+    for (const [ab, it] of Object.entries(state.itemMap)) if (state.itemInfo[it]) items[ab] = [...state.itemInfo[it], +it, state.itemMulti[ab] ? 1 : 0];
+    fs.writeFileSync(`${DIR}/items.json`, JSON.stringify(items));
     state.anSpend = [...(state.anSpend ?? []), [Date.now(), Math.round(spent)]].filter(([t]) => Date.now() - t < 6 * 3600e3);
     const hrs = Math.max(1, (Date.now() - state.anSpend[0][0]) / 3600e3);
     const rate = Math.max(150, state.anSpend.reduce((x, [, p]) => x + p, 0) / hrs || 350);
