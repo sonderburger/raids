@@ -29,15 +29,15 @@ show(pd.reportData.report.playerDetails, 2500);
 show(pd.reportData.report.masterData.actors.slice(0, 3));
 const ci = await q("combatantinfo", "query($c:String,$f:[Int]){reportData{report(code:$c){events(fightIDs:$f,dataType:CombatantInfo,limit:100){data nextPageTimestamp}}}}", { c: code, f: [fid] });
 const ev = ci.reportData.report.events.data;
-console.log("ci n", ev.length, "keys", Object.keys(ev[0] ?? {}));
-show(ev[0], 4000);
+console.log("ci n", ev.length);
+for (const e of ev.slice(0, 3)) show({ src: e.sourceID, specID: e.specID, talents: e.talents, talentTree: e.talentTree, custom: e.customPowerSet }, 2500);
 const ca = await q("casts friendlies", "query($c:String,$f:[Int]){reportData{report(code:$c){events(fightIDs:$f,dataType:Casts,hostilityType:Friendlies,limit:10000){data nextPageTimestamp}}}}", { c: code, f: [fid] });
 const ce = ca.reportData.report.events;
 console.log("casts n", ce.data.length, "next", ce.nextPageTimestamp, "types", [...new Set(ce.data.map((e) => e.type))]);
 show(ce.data.slice(0, 4));
 const top = R.rankings?.[0];
 if (top) {
-  const a = await q("top actors", "query($c:String,$f:[Int]){reportData{report(code:$c){masterData{actors(type:\"Player\"){id name}}}}}", { c: top.report.code, f: [top.report.fightID] });
+  const a = await q("top actors", "query($c:String){reportData{report(code:$c){masterData{actors(type:\"Player\"){id name}}}}}", { c: top.report.code });
   const me = a.reportData.report.masterData.actors.find((x) => x.name === top.name);
   const tc = await q("top casts one player", "query($c:String,$f:[Int],$s:Int){reportData{report(code:$c){events(fightIDs:$f,dataType:Casts,sourceID:$s,limit:10000){data nextPageTimestamp}}}}", { c: top.report.code, f: [top.report.fightID], s: me?.id });
   console.log("top casts n", tc.reportData.report.events.data.length);
