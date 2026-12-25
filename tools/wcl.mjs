@@ -668,8 +668,9 @@ async function analyze(enc, zid, gid) {
   const kills = reps.flatMap((r) => r.fights.filter((f) => f.encounterID === enc).map((f) => [r.code, f.id, r.startTime])).sort((a, b) => b[2] - a[2]).slice(0, 4);
   if (!kills.length) return null;
   const specs = {}, used = {};
+  let cut = false;
   for (const [code, fid, when] of kills) {
-    if (!canSpend(AN_KEEP)) break;
+    if (!canSpend(AN_KEEP)) { cut = true; break; }
     const F = await fightData(code, fid, true);
     for (const role of ["tanks", "healers", "dps"]) {
       for (const p of F.pd?.[role] ?? []) {
@@ -682,12 +683,14 @@ async function analyze(enc, zid, gid) {
     }
   }
   for (const S of Object.values(specs)) {
-    if (!canSpend(AN_KEEP)) break;
+    if (!canSpend(AN_KEEP)) { cut = true; break; }
     const metric = S.role === "healers" ? "hps" : "dps";
     const R = (await gql(`query($e:Int,$c:String,$s:String){worldData{encounter(id:$e){characterRankings(className:$c,specName:$s,metric:${metric})}}}`, { e: enc, c: S.cls, s: S.spec.replace(/\s/g, "") })).worldData.encounter.characterRankings;
-    const seen = new Set();
-    for (const x of parse(R)?.rankings ?? []) {
-      if (S.top.length >= AN_TOP || !canSpend(AN_KEEP)) break;
+    const seen = new Set(), list = parse(R)?.rankings ?? [];
+    S.ranked = new Set(list.map((x) => x.report.code)).size;
+    for (const x of list) {
+      if (S.top.length >= AN_TOP) break;
+      if (!canSpend(AN_KEEP)) { cut = true; break; }
       if (seen.has(x.report.code)) continue;
       seen.add(x.report.code);
       try {
@@ -698,7 +701,7 @@ async function analyze(enc, zid, gid) {
       } catch (e) { if (!quiet(e)) note(`analyze top ${enc}`, e); }
     }
   }
-  return { at: Date.now(), enc, specs, abilities: used };
+  return { at: Date.now(), enc, cut, specs, abilities: used };
 }
 
 function csvRows(text) {
@@ -874,25 +877,28 @@ async function main() {
     try { const d = await deadly(c.enc, wipeRefs(c.z.id, c.enc), SIZE[c.key]); if (d) state.deadly[c.enc] = d; } catch (e) { note(`deaths ${c.enc}`, e); }
   }
 
+  if (now - (state.talents?.at ?? 0) > DAY && canSpend(AN_KEEP + 30)) {
+    try {
+      const t = await talentData(state.talents);
+      if (t || state.talents?.build) state.talents = { at: now, build: t?.build ?? state.talents.build };
+      if (t) fs.writeFileSync(`${DIR}/talents.json`, JSON.stringify(t));
+    } catch (e) { note("talents", e); }
+  }
   state.an ??= {};
   out.an = {};
   if (guild) {
-    for (const c of encs.filter((c) => AN_ENCS.has(c.enc) && stale(state.an, c.enc, DAY)).sort(oldest(state.an))) {
+    for (const c of encs.filter((c) => AN_ENCS.has(c.enc) && (stale(state.an, c.enc, 7 * DAY) || ((state.an[c.enc].part || state.an[c.enc].cost == null) && now - state.an[c.enc].at > 3600e3))).sort(oldest(state.an))) {
       if (!canSpend(AN_KEEP + 60)) break;
+      const before = budget.left;
       try {
         const a = await analyze(c.enc, c.z.id, guild.id);
-        state.an[c.enc] = { at: now };
+        const part = !!a && (a.cut || Object.values(a.specs).some((S) => S.top.length < AN_TOP && S.top.length < S.ranked));
+        state.an[c.enc] = { at: now, part, cost: Math.round(before - budget.left) };
         if (a) { fs.mkdirSync(`${DIR}/an`, { recursive: true }); fs.writeFileSync(`${DIR}/an/${c.enc}.json`, JSON.stringify(a)); }
       } catch (e) { note(`analyze ${c.enc}`, e); }
     }
     for (const e of Object.keys(state.an)) if (fs.existsSync(`${DIR}/an/${e}.json`)) out.an[e] = state.an[e].at;
-  }
-  if (now - (state.talents?.at ?? 0) > DAY && canSpend(AN_KEEP + 30)) {
-    try {
-      const t = await talentData(state.talents);
-      state.talents = { at: now, build: t?.build ?? state.talents?.build ?? null };
-      if (t) fs.writeFileSync(`${DIR}/talents.json`, JSON.stringify(t));
-    } catch (e) { note("talents", e); }
+    out.anCost = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.cost ?? null]));
   }
 
   const want = load("data/spell-ids.json", []).filter((x) => !(x in state.icons));
