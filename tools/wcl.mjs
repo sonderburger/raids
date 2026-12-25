@@ -41,12 +41,12 @@ async function gql(query, variables = {}) {
   const r = await fetch(`https://${HOST}/api/v2/client`, {
     method: "POST",
     headers: { Authorization: "Bearer " + TOKEN, "Content-Type": "application/json" },
-    body: JSON.stringify({ query: query.replace("{", "{rateLimitData{limitPerHour pointsSpentThisHour} "), variables }),
+    body: JSON.stringify({ query: query.replace("{", "{rateLimitData{limitPerHour pointsSpentThisHour pointsResetIn} "), variables }),
   });
   if (!r.ok) throw new Error(`${r.status} ${(await r.text()).slice(0, 200)}`);
   const j = await r.json();
   const rl = j.data?.rateLimitData;
-  if (rl) budget = { limit: rl.limitPerHour, left: rl.limitPerHour - rl.pointsSpentThisHour };
+  if (rl) budget = { limit: rl.limitPerHour, left: rl.limitPerHour - rl.pointsSpentThisHour, resetIn: rl.pointsResetIn };
   if (j.errors) throw new Error(JSON.stringify(j.errors).slice(0, 300));
   return j.data;
 }
