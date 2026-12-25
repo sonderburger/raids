@@ -660,14 +660,16 @@ async function fightData(code, fight, details) {
   }
   const ab = Object.fromEntries((d.masterData.abilities ?? []).map((a) => [a.gameID, [a.name, a.icon]]));
   const tal = Object.fromEntries((d.ci.data ?? []).map((e) => [e.sourceID, (e.talentTree ?? []).map((x) => [x.id, x.rank])]));
-  return { start: f.startTime, dur: Math.round((f.endTime - f.startTime) / 1000), actors: d.masterData.actors, events, ab, tal, pd: details ? parse(d.playerDetails)?.data?.playerDetails : null };
+  const trink = Object.fromEntries((d.ci.data ?? []).map((e) => [e.sourceID, (e.gear ?? []).slice(12, 14).map((g) => g?.icon).filter((i) => i && !/questionmark/.test(i))]));
+  return { start: f.startTime, dur: Math.round((f.endTime - f.startTime) / 1000), actors: d.masterData.actors, events, ab, tal, trink, pd: details ? parse(d.playerDetails)?.data?.playerDetails : null };
 }
 
 async function analyze(enc, zid, gid) {
   const reps = (await gql(`query($g:Int,$z:Int){reportData{reports(guildID:$g,zoneID:$z,limit:15){data{code startTime fights(killType:Kills){id encounterID}}}}}`, { g: gid, z: zid })).reportData.reports.data;
   const kills = reps.flatMap((r) => r.fights.filter((f) => f.encounterID === enc).map((f) => [r.code, f.id, r.startTime])).sort((a, b) => b[2] - a[2]).slice(0, 4);
   if (!kills.length) return null;
-  const specs = {}, used = {};
+  const specs = {}, used = {}, trinkets = {};
+  const mark = (F, src, casts) => { const ti = F.trink[src] ?? []; for (const [, id] of casts) if (ti.includes(F.ab[id]?.[1])) trinkets[id] = 1; return casts; };
   let cut = false;
   for (const [code, fid, when] of kills) {
     if (!canSpend(AN_KEEP)) { cut = true; break; }
@@ -678,7 +680,7 @@ async function analyze(enc, zid, gid) {
         if (!spec || !p.type) continue;
         const S = (specs[`${p.type}-${spec}`] ??= { cls: p.type, spec, role, guild: [], top: [] });
         if (S.guild.some((x) => x.name === p.name)) continue;
-        S.guild.push({ name: p.name, when, dur: F.dur, code, fight: fid, talents: F.tal[p.id] ?? [], casts: presses(F.events, p.id, F.start, F.ab, used) });
+        S.guild.push({ name: p.name, when, dur: F.dur, code, fight: fid, talents: F.tal[p.id] ?? [], casts: mark(F, p.id, presses(F.events, p.id, F.start, F.ab, used)) });
       }
     }
   }
@@ -704,11 +706,11 @@ async function analyze(enc, zid, gid) {
         const F = await fightData(x.report.code, x.report.fightID, false);
         const me = F.actors.find((a) => a.name === x.name);
         if (!me) continue;
-        S.top.push({ name: x.name, server: x.server?.name ?? null, region: x.server?.region ?? null, guild: x.guild?.name ?? null, amount: Math.round(x.amount), metric, dur: Math.round(x.duration / 1000), code: x.report.code, fight: x.report.fightID, talents: F.tal[me.id] ?? [], casts: presses(F.events, me.id, F.start, F.ab, used) });
+        S.top.push({ name: x.name, server: x.server?.name ?? null, region: x.server?.region ?? null, guild: x.guild?.name ?? null, amount: Math.round(x.amount), metric, dur: Math.round(x.duration / 1000), code: x.report.code, fight: x.report.fightID, talents: F.tal[me.id] ?? [], casts: mark(F, me.id, presses(F.events, me.id, F.start, F.ab, used)) });
       } catch (e) { if (!quiet(e)) note(`analyze top ${enc}`, e); }
     }
   }
-  return { at: Date.now(), enc, cut, specs, abilities: used };
+  return { at: Date.now(), enc, cut, specs, abilities: used, trinkets };
 }
 
 function csvRows(text) {
