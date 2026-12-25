@@ -1,5 +1,5 @@
 {
- "updated": 1798240222,
+ "updated": 1798240285,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798240223754,
+    "at": 1798240286090,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -5814,7 +5814,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798240223754,
+    "at": 1798240286090,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -14320,8 +14320,8 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 230.01,
-  "resetIn": 3239
+  "left": 228.01,
+  "resetIn": 3176
  },
  "an": {
   "3337": 1798239972264,
@@ -14343,7 +14343,7 @@
   "done": 3,
   "total": 23,
   "want": 3,
-  "eta": 1798285173195
+  "eta": 1798285630209
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
