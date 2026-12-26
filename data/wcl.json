@@ -1,5 +1,5 @@
 {
- "updated": 1798256802,
+ "updated": 1798260493,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798256803089,
+    "at": 1798260494136,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -1190,10 +1190,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 268,
-      "kills": 247,
-      "wipes": 21,
-      "avgKill": 167
+      "pulls": 284,
+      "kills": 255,
+      "wipes": 29,
+      "avgKill": 168
      },
      "guild": {
       "pulls": 9,
@@ -1266,25 +1266,31 @@
       "tables": 9
      },
      "deadly": {
-      "at": 1798170871574,
+      "at": 1798260522910,
       "wipes": 10,
       "cut": 2,
       "spells": [
        {
+        "name": "Power Overwhelming",
+        "icon": "inv_artifact_powerofthedarkside.jpg",
+        "school": "frost",
+        "deaths": 12
+       },
+       {
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 13
+        "deaths": 3
+       },
+       {
+        "name": "Merciless Flood",
+        "icon": "shaman_pvp_ripplingwaters.jpg",
+        "school": "frost",
+        "deaths": 3
        },
        {
         "name": "Violent Swell",
         "icon": "ability_shawaterelemental_split.jpg",
-        "school": "frost",
-        "deaths": 5
-       },
-       {
-        "name": "Power Overwhelming",
-        "icon": "inv_artifact_powerofthedarkside.jpg",
         "school": "frost",
         "deaths": 2
        }
@@ -1554,15 +1560,15 @@
     "3484": {
      "name": "Amethrax",
      "kills": {
-      "at": 1798235395903,
+      "at": 1798260502016,
       "count": 4397,
       "capped": true
      },
      "week": {
       "pulls": 334,
-      "kills": 274,
-      "wipes": 60,
-      "avgKill": 168
+      "kills": 279,
+      "wipes": 55,
+      "avgKill": 169
      },
      "guild": {
       "pulls": 17,
@@ -1624,7 +1630,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1798170873856,
+      "at": 1798260525225,
       "wipes": 10,
       "cut": 2,
       "spells": [
@@ -1632,24 +1638,24 @@
         "name": "Crystal Breaker",
         "icon": "inv_weapon_hand_08.jpg",
         "school": "physical",
-        "deaths": 12
+        "deaths": 10
        },
        {
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 4
+        "deaths": 7
+       },
+       {
+        "name": "Frost Aura",
+        "icon": "spell_frost_frostshock.jpg",
+        "school": "frost",
+        "deaths": 2
        },
        {
         "name": "Divine Intervention",
         "icon": "spell_nature_timestop.jpg",
         "school": "holy",
-        "deaths": 2
-       },
-       {
-        "name": "Unstable Amethyst",
-        "icon": "inv_ability_spellslingermage_splinterspurple.jpg",
-        "school": "arcane",
         "deaths": 1
        }
       ]
@@ -1962,10 +1968,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 171,
-      "kills": 126,
-      "wipes": 45,
-      "avgKill": 181
+      "pulls": 177,
+      "kills": 129,
+      "wipes": 48,
+      "avgKill": 183
      },
      "guild": {
       "pulls": 3,
@@ -2454,10 +2460,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 294,
-      "kills": 243,
-      "wipes": 51,
-      "avgKill": 178
+      "pulls": 300,
+      "kills": 242,
+      "wipes": 58,
+      "avgKill": 181
      },
      "guild": {
       "pulls": 8,
@@ -2543,7 +2549,7 @@
       "tables": 9
      },
      "deadly": {
-      "at": 1798170866300,
+      "at": 1798260517963,
       "wipes": 10,
       "cut": 2,
       "spells": [
@@ -2551,19 +2557,19 @@
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 11
-       },
-       {
-        "name": "Crushing Waters",
-        "icon": "inv_elemental_primal_water.jpg",
-        "school": "frost",
-        "deaths": 4
+        "deaths": 10
        },
        {
         "name": "Flame Nova",
         "icon": "spell_shaman_improvedfirenova.jpg",
         "school": "fire",
         "deaths": 3
+       },
+       {
+        "name": "Crushing Waters",
+        "icon": "inv_elemental_primal_water.jpg",
+        "school": "frost",
+        "deaths": 2
        },
        {
         "name": "Chain Lightning",
@@ -2910,10 +2916,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 199,
-      "kills": 123,
-      "wipes": 76,
-      "avgKill": 197
+      "pulls": 202,
+      "kills": 122,
+      "wipes": 80,
+      "avgKill": 199
      },
      "guild": {
       "pulls": 4,
@@ -3385,9 +3391,9 @@
       "count": 149
      },
      "week": {
-      "pulls": 60,
+      "pulls": 56,
       "kills": 0,
-      "wipes": 60,
+      "wipes": 56,
       "avgKill": null
      },
      "guild": {
@@ -4171,10 +4177,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 322,
-      "kills": 270,
-      "wipes": 52,
-      "avgKill": 188
+      "pulls": 332,
+      "kills": 272,
+      "wipes": 60,
+      "avgKill": 192
      },
      "guild": {
       "pulls": 14,
@@ -4236,15 +4242,21 @@
       "tables": 9
      },
      "deadly": {
-      "at": 1798170864070,
+      "at": 1798260515871,
       "wipes": 10,
       "cut": 2,
       "spells": [
        {
+        "name": "Ruinous Blight",
+        "icon": "inv_ability_poison_orb.jpg",
+        "school": "nature",
+        "deaths": 5
+       },
+       {
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 3
+        "deaths": 5
        },
        {
         "name": "Dreadful Pierce",
@@ -4253,9 +4265,9 @@
         "deaths": 2
        },
        {
-        "name": "Ruinous Blight",
-        "icon": "inv_ability_poison_orb.jpg",
-        "school": "nature",
+        "name": "Divine Intervention",
+        "icon": "spell_nature_timestop.jpg",
+        "school": "holy",
         "deaths": 1
        }
       ]
@@ -4574,10 +4586,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 472,
-      "kills": 31,
-      "wipes": 441,
-      "avgKill": 317
+      "pulls": 473,
+      "kills": 27,
+      "wipes": 446,
+      "avgKill": 319
      },
      "guild": {
       "pulls": 20,
@@ -5289,10 +5301,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 338,
-      "kills": 325,
-      "wipes": 13,
-      "avgKill": 129
+      "pulls": 341,
+      "kills": 330,
+      "wipes": 11,
+      "avgKill": 131
      },
      "guild": {
       "pulls": 19,
@@ -5409,10 +5421,16 @@
       "tables": 9
      },
      "deadly": {
-      "at": 1798170869061,
+      "at": 1798260520643,
       "wipes": 10,
       "cut": 2,
       "spells": [
+       {
+        "name": "Melee",
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "deaths": 6
+       },
        {
         "name": "Snowlder Toss",
         "icon": "inv_ammo_snowball.jpg",
@@ -5420,27 +5438,21 @@
         "deaths": 4
        },
        {
-        "name": "Melee",
-        "icon": "inv_axe_02.jpg",
-        "school": "physical",
-        "deaths": 3
-       },
-       {
-        "name": "Rime Slam",
-        "icon": "spell_frost_iceclaw.jpg",
+        "name": "Stalagmite Upheaval",
+        "icon": "spell_frost_iceshard.jpg",
         "school": "frost",
         "deaths": 2
        },
        {
-        "name": "Snowdrift",
-        "icon": "spell_frost_chillingblast.jpg",
+        "name": "Blizzard",
+        "icon": "spell_frost_icestorm.jpg",
         "school": "frost",
         "deaths": 1
        },
        {
-        "name": "Stalagmite Upheaval",
-        "icon": "spell_frost_iceshard.jpg",
-        "school": "frost",
+        "name": "Divine Intervention",
+        "icon": "spell_nature_timestop.jpg",
+        "school": "holy",
         "deaths": 1
        }
       ]
@@ -5814,7 +5826,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798256803089,
+    "at": 1798260494136,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -6849,15 +6861,15 @@
     "3337": {
      "name": "Bandalar, Summit Guardian",
      "kills": {
-      "at": 1798235401060,
+      "at": 1798260506900,
       "count": 4331,
       "capped": true
      },
      "week": {
-      "pulls": 367,
-      "kills": 357,
-      "wipes": 10,
-      "avgKill": 171
+      "pulls": 355,
+      "kills": 352,
+      "wipes": 3,
+      "avgKill": 170
      },
      "guild": {
       "pulls": 4,
@@ -6941,21 +6953,27 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1798170876796,
-      "wipes": 9,
+      "at": 1798260526039,
+      "wipes": 3,
       "cut": 4,
       "spells": [
-       {
-        "name": "Wild Slash",
-        "icon": "inv_sword_1h_nature_d_01.jpg",
-        "school": "nature",
-        "deaths": 10
-       },
        {
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 6
+        "deaths": 4
+       },
+       {
+        "name": "Heaven's Wrath",
+        "icon": "ability_vehicle_electrocharge.jpg",
+        "school": "nature",
+        "deaths": 3
+       },
+       {
+        "name": "Wild Slash",
+        "icon": "inv_sword_1h_nature_d_01.jpg",
+        "school": "nature",
+        "deaths": 1
        }
       ]
      },
@@ -7156,10 +7174,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 362,
-      "kills": 309,
+      "pulls": 357,
+      "kills": 304,
       "wipes": 53,
-      "avgKill": 193
+      "avgKill": 192
      },
      "guild": {
       "pulls": 6,
@@ -7243,33 +7261,21 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1798170879019,
-      "wipes": 9,
+      "at": 1798260528168,
+      "wipes": 10,
       "cut": 4,
       "spells": [
-       {
-        "name": "Melee",
-        "icon": "inv_axe_02.jpg",
-        "school": "physical",
-        "deaths": 8
-       },
        {
         "name": "Writhing Agony",
         "icon": "spell_warlock_soulburn.jpg",
         "school": "nature",
-        "deaths": 4
+        "deaths": 12
        },
        {
-        "name": "Shadow Word: Death",
-        "icon": "spell_shadow_demonicfortitude.jpg",
-        "school": "shadow",
-        "deaths": 1
-       },
-       {
-        "name": "Gruesome Wail",
-        "icon": "spell_shadow_deathscream.jpg",
+        "name": "Melee",
+        "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 1
+        "deaths": 3
        }
       ]
      },
@@ -7540,10 +7546,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 317,
-      "kills": 293,
+      "pulls": 318,
+      "kills": 294,
       "wipes": 24,
-      "avgKill": 213
+      "avgKill": 215
      },
      "guild": {
       "pulls": 8,
@@ -7730,7 +7736,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1798170892121,
+      "at": 1798260538709,
       "wipes": 10,
       "cut": 4,
       "spells": [
@@ -7738,31 +7744,31 @@
         "name": "Melee",
         "icon": "inv_axe_02.jpg",
         "school": "physical",
-        "deaths": 21
+        "deaths": 13
        },
        {
-        "name": "Fel Fire",
-        "icon": "spell_fire_felfire.jpg",
-        "school": "fire",
-        "deaths": 3
-       },
-       {
-        "name": "Chaotic Attack",
-        "icon": "creatureportrait_infernal_ball_02.jpg",
-        "school": "chaos",
-        "deaths": 2
-       },
-       {
-        "name": "Boulder Toss",
-        "icon": "inv_stone_14.jpg",
-        "school": "physical",
-        "deaths": 2
+        "name": "Arcane Bloom",
+        "icon": "spell_arcane_invocation.jpg",
+        "school": "arcane",
+        "deaths": 5
        },
        {
         "name": "Prismatic Aegis",
         "icon": "spell_arcane_arcanetorrent.jpg",
         "school": "arcane",
-        "deaths": 2
+        "deaths": 3
+       },
+       {
+        "name": "Boulder Toss",
+        "icon": "inv_stone_14.jpg",
+        "school": "physical",
+        "deaths": 3
+       },
+       {
+        "name": "Falling",
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "deaths": 3
        }
       ]
      },
@@ -8224,8 +8230,8 @@
       "capped": true
      },
      "week": {
-      "pulls": 261,
-      "kills": 256,
+      "pulls": 255,
+      "kills": 250,
       "wipes": 5,
       "avgKill": 206
      },
@@ -8355,39 +8361,33 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1798170889471,
-      "wipes": 10,
+      "at": 1798260536311,
+      "wipes": 5,
       "cut": 4,
       "spells": [
        {
         "name": "Rain of Arrows",
         "icon": "inv_ammo_arrow_01.jpg",
         "school": "physical",
-        "deaths": 11
-       },
-       {
-        "name": "Ruination",
-        "icon": "ability_creature_cursed_03.jpg",
-        "school": "shadow",
-        "deaths": 6
-       },
-       {
-        "name": "Melee",
-        "icon": "inv_axe_02.jpg",
-        "school": "physical",
-        "deaths": 5
-       },
-       {
-        "name": "Storm Leap",
-        "icon": "ability_thunderking_thunderstruck.jpg",
-        "school": "nature",
-        "deaths": 4
+        "deaths": 7
        },
        {
         "name": "Charged Shot",
         "icon": "ability_hunter_zenarchery.jpg",
         "school": "physical",
-        "deaths": 3
+        "deaths": 5
+       },
+       {
+        "name": "Ruination",
+        "icon": "ability_creature_cursed_03.jpg",
+        "school": "shadow",
+        "deaths": 4
+       },
+       {
+        "name": "Ricochet",
+        "icon": "inv_ability_darkrangerhunter_blackarrow.jpg",
+        "school": "physical",
+        "deaths": 1
        }
       ]
      },
@@ -8801,9 +8801,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 295,
-      "kills": 188,
-      "wipes": 107,
+      "pulls": 294,
+      "kills": 185,
+      "wipes": 109,
       "avgKill": 139
      },
      "guild": {
@@ -8977,33 +8977,33 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1798170883547,
+      "at": 1798260532616,
       "wipes": 10,
       "cut": 4,
       "spells": [
        {
+        "name": "Lunar Expulsion",
+        "icon": "spell_mage_arcaneorb_nightborne.jpg",
+        "school": "arcane",
+        "deaths": 16
+       },
+       {
+        "name": "Umbral Venting",
+        "icon": "ability_warlock_shadowfurytga.jpg",
+        "school": "shadow",
+        "deaths": 5
+       },
+       {
         "name": "Lunar Mark",
         "icon": "spell_nature_moonglow.jpg",
         "school": "arcane",
-        "deaths": 12
+        "deaths": 3
        },
        {
         "name": "Starfall",
         "icon": "ability_druid_starfall.jpg",
         "school": "arcane",
-        "deaths": 10
-       },
-       {
-        "name": "Lunar Expulsion",
-        "icon": "spell_mage_arcaneorb_nightborne.jpg",
-        "school": "arcane",
-        "deaths": 10
-       },
-       {
-        "name": "Lunar Venting",
-        "icon": "spell_nature_wispsplode.jpg",
-        "school": "arcane",
-        "deaths": 2
+        "deaths": 3
        },
        {
         "name": "Umbral Collapse",
@@ -9460,10 +9460,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 225,
-      "kills": 147,
-      "wipes": 78,
-      "avgKill": 294
+      "pulls": 217,
+      "kills": 143,
+      "wipes": 74,
+      "avgKill": 290
      },
      "guild": {
       "pulls": 7,
@@ -10135,10 +10135,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 144,
-      "kills": 123,
-      "wipes": 21,
-      "avgKill": 182
+      "pulls": 141,
+      "kills": 122,
+      "wipes": 19,
+      "avgKill": 181
      },
      "guild": {
       "pulls": 2,
@@ -10714,7 +10714,7 @@
       "pulls": 325,
       "kills": 310,
       "wipes": 15,
-      "avgKill": 127
+      "avgKill": 126
      },
      "guild": {
       "pulls": 6,
@@ -10787,7 +10787,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1798170886579,
+      "at": 1798260534754,
       "wipes": 10,
       "cut": 4,
       "spells": [
@@ -10795,18 +10795,30 @@
         "name": "Putrid Strike",
         "icon": "ability_smash.jpg",
         "school": "physical",
-        "deaths": 2
+        "deaths": 11
        },
        {
         "name": "Rotting Breath",
         "icon": "spell_deathknight_necroticplague.jpg",
         "school": "nature",
-        "deaths": 1
+        "deaths": 6
        },
        {
         "name": "Mycosis",
         "icon": "inv_mushroom_09.jpg",
         "school": "nature",
+        "deaths": 5
+       },
+       {
+        "name": "Wrath",
+        "icon": "spell_nature_lightning.jpg",
+        "school": "nature",
+        "deaths": 3
+       },
+       {
+        "name": "Melee",
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
         "deaths": 1
        }
       ]
@@ -11035,10 +11047,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 307,
-      "kills": 285,
-      "wipes": 22,
-      "avgKill": 185
+      "pulls": 301,
+      "kills": 282,
+      "wipes": 19,
+      "avgKill": 184
      },
      "guild": {
       "pulls": 5,
@@ -11345,9 +11357,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 363,
-      "kills": 252,
-      "wipes": 111,
+      "pulls": 353,
+      "kills": 250,
+      "wipes": 103,
       "avgKill": 196
      },
      "guild": {
@@ -11443,7 +11455,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1798170881167,
+      "at": 1798260530773,
       "wipes": 10,
       "cut": 4,
       "spells": [
@@ -11451,25 +11463,31 @@
         "name": "Malady",
         "icon": "ability_rogue_envelopingshadows.jpg",
         "school": "shadow",
-        "deaths": 18
-       },
-       {
-        "name": "Fractured Soul",
-        "icon": "inv_shadowflame_debuff.jpg",
-        "school": "shadow",
-        "deaths": 12
+        "deaths": 19
        },
        {
         "name": "Shadow Vent",
         "icon": "ability_rogue_envelopingshadows.jpg",
         "school": "shadow",
-        "deaths": 7
+        "deaths": 14
        },
        {
-        "name": "Aura of Fear",
-        "icon": "spell_shadow_possession.jpg",
+        "name": "Fractured Soul",
+        "icon": "inv_shadowflame_debuff.jpg",
         "school": "shadow",
-        "deaths": 2
+        "deaths": 4
+       },
+       {
+        "name": "Insect Swarm (Rank 5)",
+        "icon": "spell_nature_insectswarm.jpg",
+        "school": "nature",
+        "deaths": 1
+       },
+       {
+        "name": "Shrouding Bolt",
+        "icon": "spell_shadow_shadowbolt.jpg",
+        "school": "shadow",
+        "deaths": 1
        }
       ]
      },
@@ -11840,10 +11858,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 356,
-      "kills": 77,
-      "wipes": 279,
-      "avgKill": 269
+      "pulls": 348,
+      "kills": 73,
+      "wipes": 275,
+      "avgKill": 264
      },
      "guild": {
       "pulls": 11,
@@ -12535,10 +12553,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 117,
-      "kills": 56,
-      "wipes": 61,
-      "avgKill": 241
+      "pulls": 113,
+      "kills": 53,
+      "wipes": 60,
+      "avgKill": 238
      },
      "guild": {
       "pulls": 2,
@@ -12912,10 +12930,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 168,
-      "kills": 37,
-      "wipes": 131,
-      "avgKill": 294
+      "pulls": 158,
+      "kills": 34,
+      "wipes": 124,
+      "avgKill": 283
      },
      "guild": {
       "pulls": 5,
@@ -13594,10 +13612,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 719,
-      "kills": 309,
-      "wipes": 410,
-      "avgKill": 538
+      "pulls": 728,
+      "kills": 301,
+      "wipes": 427,
+      "avgKill": 541
      },
      "guild": {
       "pulls": 3,
@@ -14317,51 +14335,11 @@
    }
   }
  },
- "errors": [
-  "analyze guild 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
-  "analyze guild 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":116}],\"path\":[\"reportData\",\"report\",\"d\"]},{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
-  "analyze guild 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":116}],\"path\":[\"reportData\",\"report\",\"d\"]},{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze 3489: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3484: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3487: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3491: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]"
- ],
+ "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 274.57000000000005,
-  "resetIn": 3520
+  "left": 195.94000000000005,
+  "resetIn": 3501
  },
  "an": {
   "3337": 1798239972264,
@@ -14377,7 +14355,9 @@
   "3347": 1798250367522,
   "3348": 1798250371629,
   "3349": 1798256876630,
+  "3483": 1798260592751,
   "3486": 1798239927185,
+  "3489": 1798260577957,
   "3491": 1798235455051,
   "251084": 1798256881117
  },
@@ -14401,7 +14381,7 @@
   "3486": 3,
   "3487": 0,
   "3488": 0,
-  "3489": 0,
+  "3489": 3,
   "3490": 0,
   "3491": 3,
   "251084": 3
@@ -14420,23 +14400,23 @@
   "3347": 29,
   "3348": 29,
   "3349": 298,
-  "3483": null,
+  "3483": 120,
   "3484": null,
   "3485": null,
   "3486": 380,
   "3487": null,
   "3488": null,
-  "3489": null,
+  "3489": 328,
   "3490": null,
   "3491": 318,
   "251084": 42
  },
  "anWant": 3,
  "seed": {
-  "done": 16,
+  "done": 17,
   "total": 23,
   "want": 3,
-  "eta": 1798277647491
+  "eta": 1798277022087
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
