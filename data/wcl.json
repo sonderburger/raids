@@ -1,5 +1,5 @@
 {
- "updated": 1798253358,
+ "updated": 1798256802,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798253359310,
+    "at": 1798256803089,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -1185,15 +1185,15 @@
     "3483": {
      "name": "Well of Sorrow",
      "kills": {
-      "at": 1798231620019,
+      "at": 1798256834846,
       "count": 4388,
       "capped": true
      },
      "week": {
-      "pulls": 276,
-      "kills": 253,
-      "wipes": 23,
-      "avgKill": 166
+      "pulls": 268,
+      "kills": 247,
+      "wipes": 21,
+      "avgKill": 167
      },
      "guild": {
       "pulls": 9,
@@ -1559,10 +1559,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 349,
-      "kills": 283,
-      "wipes": 66,
-      "avgKill": 166
+      "pulls": 334,
+      "kills": 274,
+      "wipes": 60,
+      "avgKill": 168
      },
      "guild": {
       "pulls": 17,
@@ -1962,10 +1962,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 192,
-      "kills": 137,
-      "wipes": 55,
-      "avgKill": 179
+      "pulls": 171,
+      "kills": 126,
+      "wipes": 45,
+      "avgKill": 181
      },
      "guild": {
       "pulls": 3,
@@ -2449,15 +2449,15 @@
     "3486": {
      "name": "Elder Tangleclaw",
      "kills": {
-      "at": 1798231608285,
+      "at": 1798256821982,
       "count": 4390,
       "capped": true
      },
      "week": {
-      "pulls": 298,
-      "kills": 253,
-      "wipes": 45,
-      "avgKill": 177
+      "pulls": 294,
+      "kills": 243,
+      "wipes": 51,
+      "avgKill": 178
      },
      "guild": {
       "pulls": 8,
@@ -2910,10 +2910,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 222,
-      "kills": 134,
-      "wipes": 88,
-      "avgKill": 196
+      "pulls": 199,
+      "kills": 123,
+      "wipes": 76,
+      "avgKill": 197
      },
      "guild": {
       "pulls": 4,
@@ -3381,13 +3381,13 @@
     "3488": {
      "name": "Umbrinoth",
      "kills": {
-      "at": 1798231595877,
-      "count": 148
+      "at": 1798256808494,
+      "count": 149
      },
      "week": {
-      "pulls": 65,
+      "pulls": 60,
       "kills": 0,
-      "wipes": 65,
+      "wipes": 60,
       "avgKill": null
      },
      "guild": {
@@ -4166,15 +4166,15 @@
     "3489": {
      "name": "Khalith the Dreadspinner",
      "kills": {
-      "at": 1798231602110,
-      "count": 4393,
+      "at": 1798256815263,
+      "count": 4394,
       "capped": true
      },
      "week": {
-      "pulls": 327,
-      "kills": 278,
-      "wipes": 49,
-      "avgKill": 186
+      "pulls": 322,
+      "kills": 270,
+      "wipes": 52,
+      "avgKill": 188
      },
      "guild": {
       "pulls": 14,
@@ -4574,9 +4574,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 487,
-      "kills": 35,
-      "wipes": 452,
+      "pulls": 472,
+      "kills": 31,
+      "wipes": 441,
       "avgKill": 317
      },
      "guild": {
@@ -5284,15 +5284,15 @@
     "3491": {
      "name": "Chillhowl",
      "kills": {
-      "at": 1798231614463,
+      "at": 1798256828711,
       "count": 4400,
       "capped": true
      },
      "week": {
-      "pulls": 337,
+      "pulls": 338,
       "kills": 325,
-      "wipes": 12,
-      "avgKill": 128
+      "wipes": 13,
+      "avgKill": 129
      },
      "guild": {
       "pulls": 19,
@@ -5814,7 +5814,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798253359310,
+    "at": 1798256803089,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -6854,10 +6854,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 369,
-      "kills": 359,
+      "pulls": 367,
+      "kills": 357,
       "wipes": 10,
-      "avgKill": 170
+      "avgKill": 171
      },
      "guild": {
       "pulls": 4,
@@ -7156,10 +7156,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 364,
-      "kills": 312,
-      "wipes": 52,
-      "avgKill": 194
+      "pulls": 362,
+      "kills": 309,
+      "wipes": 53,
+      "avgKill": 193
      },
      "guild": {
       "pulls": 6,
@@ -7540,10 +7540,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 321,
-      "kills": 299,
-      "wipes": 22,
-      "avgKill": 210
+      "pulls": 317,
+      "kills": 293,
+      "wipes": 24,
+      "avgKill": 213
      },
      "guild": {
       "pulls": 8,
@@ -8224,10 +8224,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 271,
-      "kills": 266,
+      "pulls": 261,
+      "kills": 256,
       "wipes": 5,
-      "avgKill": 205
+      "avgKill": 206
      },
      "guild": {
       "pulls": 3,
@@ -8801,10 +8801,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 297,
-      "kills": 190,
+      "pulls": 295,
+      "kills": 188,
       "wipes": 107,
-      "avgKill": 138
+      "avgKill": 139
      },
      "guild": {
       "pulls": 8,
@@ -9460,9 +9460,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 232,
-      "kills": 148,
-      "wipes": 84,
+      "pulls": 225,
+      "kills": 147,
+      "wipes": 78,
       "avgKill": 294
      },
      "guild": {
@@ -10135,10 +10135,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 148,
-      "kills": 128,
-      "wipes": 20,
-      "avgKill": 181
+      "pulls": 144,
+      "kills": 123,
+      "wipes": 21,
+      "avgKill": 182
      },
      "guild": {
       "pulls": 2,
@@ -10711,10 +10711,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 331,
-      "kills": 314,
-      "wipes": 17,
-      "avgKill": 125
+      "pulls": 325,
+      "kills": 310,
+      "wipes": 15,
+      "avgKill": 127
      },
      "guild": {
       "pulls": 6,
@@ -11036,9 +11036,9 @@
      },
      "week": {
       "pulls": 307,
-      "kills": 288,
-      "wipes": 19,
-      "avgKill": 184
+      "kills": 285,
+      "wipes": 22,
+      "avgKill": 185
      },
      "guild": {
       "pulls": 5,
@@ -11346,9 +11346,9 @@
      },
      "week": {
       "pulls": 363,
-      "kills": 255,
-      "wipes": 108,
-      "avgKill": 195
+      "kills": 252,
+      "wipes": 111,
+      "avgKill": 196
      },
      "guild": {
       "pulls": 9,
@@ -11840,9 +11840,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 380,
-      "kills": 79,
-      "wipes": 301,
+      "pulls": 356,
+      "kills": 77,
+      "wipes": 279,
       "avgKill": 269
      },
      "guild": {
@@ -12535,9 +12535,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 120,
-      "kills": 57,
-      "wipes": 63,
+      "pulls": 117,
+      "kills": 56,
+      "wipes": 61,
       "avgKill": 241
      },
      "guild": {
@@ -12907,15 +12907,15 @@
     "3349": {
      "name": "The Wild King",
      "kills": {
-      "at": 1798231595278,
-      "count": 3000,
+      "at": 1798256807788,
+      "count": 3002,
       "capped": true
      },
      "week": {
-      "pulls": 167,
-      "kills": 38,
-      "wipes": 129,
-      "avgKill": 296
+      "pulls": 168,
+      "kills": 37,
+      "wipes": 131,
+      "avgKill": 294
      },
      "guild": {
       "pulls": 5,
@@ -13594,9 +13594,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 714,
-      "kills": 308,
-      "wipes": 406,
+      "pulls": 719,
+      "kills": 309,
+      "wipes": 410,
       "avgKill": 538
      },
      "guild": {
@@ -14318,12 +14318,50 @@
   }
  },
  "errors": [
-  "guild logs: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]"
+  "analyze guild 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
+  "analyze guild 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":116}],\"path\":[\"reportData\",\"report\",\"d\"]},{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
+  "analyze guild 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":116}],\"path\":[\"reportData\",\"report\",\"d\"]},{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze 3489: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
+  "analyze 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
+  "analyze 3484: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
+  "analyze 3487: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
+  "analyze 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
+  "analyze 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
+  "analyze 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
+  "analyze 3491: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]"
  ],
  "budget": {
   "limit": 1000,
-  "left": 216.65999999999997,
-  "resetIn": 508
+  "left": 274.57000000000005,
+  "resetIn": 3520
  },
  "an": {
   "3337": 1798239972264,
@@ -14338,8 +14376,10 @@
   "3346": 1798250336418,
   "3347": 1798250367522,
   "3348": 1798250371629,
+  "3349": 1798256876630,
   "3486": 1798239927185,
-  "3491": 1798235455051
+  "3491": 1798235455051,
+  "251084": 1798256881117
  },
  "anN": {
   "3337": 3,
@@ -14354,8 +14394,17 @@
   "3346": 3,
   "3347": 3,
   "3348": 3,
+  "3349": 3,
+  "3483": 0,
+  "3484": 0,
+  "3485": 0,
   "3486": 3,
-  "3491": 3
+  "3487": 0,
+  "3488": 0,
+  "3489": 0,
+  "3490": 0,
+  "3491": 3,
+  "251084": 3
  },
  "anCost": {
   "3337": 310,
@@ -14370,15 +14419,24 @@
   "3346": 51,
   "3347": 29,
   "3348": 29,
+  "3349": 298,
+  "3483": null,
+  "3484": null,
+  "3485": null,
   "3486": 380,
-  "3491": 318
+  "3487": null,
+  "3488": null,
+  "3489": null,
+  "3490": null,
+  "3491": 318,
+  "251084": 42
  },
  "anWant": 3,
  "seed": {
-  "done": 14,
+  "done": 16,
   "total": 23,
   "want": 3,
-  "eta": 1798282952917
+  "eta": 1798277647491
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
