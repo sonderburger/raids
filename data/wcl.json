@@ -1,5 +1,5 @@
 {
- "updated": 1798274729,
+ "updated": 1798277998,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798274730683,
+    "at": 1798277999268,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -1190,10 +1190,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 297,
-      "kills": 264,
+      "pulls": 299,
+      "kills": 266,
       "wipes": 33,
-      "avgKill": 172
+      "avgKill": 174
      },
      "guild": {
       "pulls": 9,
@@ -1565,10 +1565,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 343,
-      "kills": 279,
-      "wipes": 64,
-      "avgKill": 173
+      "pulls": 337,
+      "kills": 276,
+      "wipes": 61,
+      "avgKill": 172
      },
      "guild": {
       "pulls": 17,
@@ -1968,10 +1968,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 192,
-      "kills": 132,
-      "wipes": 60,
-      "avgKill": 187
+      "pulls": 186,
+      "kills": 127,
+      "wipes": 59,
+      "avgKill": 190
      },
      "guild": {
       "pulls": 3,
@@ -2454,9 +2454,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 302,
-      "kills": 239,
-      "wipes": 63,
+      "pulls": 292,
+      "kills": 232,
+      "wipes": 60,
       "avgKill": 185
      },
      "guild": {
@@ -2910,9 +2910,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 224,
-      "kills": 129,
-      "wipes": 95,
+      "pulls": 225,
+      "kills": 125,
+      "wipes": 100,
       "avgKill": 200
      },
      "guild": {
@@ -3385,9 +3385,9 @@
       "count": 149
      },
      "week": {
-      "pulls": 87,
+      "pulls": 91,
       "kills": 0,
-      "wipes": 87,
+      "wipes": 91,
       "avgKill": null
      },
      "guild": {
@@ -4171,10 +4171,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 344,
-      "kills": 279,
-      "wipes": 65,
-      "avgKill": 196
+      "pulls": 336,
+      "kills": 277,
+      "wipes": 59,
+      "avgKill": 197
      },
      "guild": {
       "pulls": 14,
@@ -4580,10 +4580,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 463,
-      "kills": 33,
-      "wipes": 430,
-      "avgKill": 313
+      "pulls": 462,
+      "kills": 35,
+      "wipes": 427,
+      "avgKill": 316
      },
      "guild": {
       "pulls": 20,
@@ -5295,9 +5295,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 346,
-      "kills": 334,
-      "wipes": 12,
+      "pulls": 342,
+      "kills": 332,
+      "wipes": 10,
       "avgKill": 133
      },
      "guild": {
@@ -5820,7 +5820,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798274730683,
+    "at": 1798277999268,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -6860,9 +6860,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 351,
-      "kills": 349,
-      "wipes": 2,
+      "pulls": 350,
+      "kills": 347,
+      "wipes": 3,
       "avgKill": 173
      },
      "guild": {
@@ -7168,10 +7168,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 382,
-      "kills": 313,
-      "wipes": 69,
-      "avgKill": 195
+      "pulls": 385,
+      "kills": 312,
+      "wipes": 73,
+      "avgKill": 194
      },
      "guild": {
       "pulls": 6,
@@ -7540,10 +7540,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 332,
-      "kills": 308,
-      "wipes": 24,
-      "avgKill": 218
+      "pulls": 326,
+      "kills": 301,
+      "wipes": 25,
+      "avgKill": 220
      },
      "guild": {
       "pulls": 8,
@@ -8219,15 +8219,15 @@
     "3340": {
      "name": "Sylvestris Dusksong",
      "kills": {
-      "at": 1798250291097,
+      "at": 1798278026874,
       "count": 4317,
       "capped": true
      },
      "week": {
-      "pulls": 277,
-      "kills": 272,
-      "wipes": 5,
-      "avgKill": 208
+      "pulls": 269,
+      "kills": 265,
+      "wipes": 4,
+      "avgKill": 209
      },
      "guild": {
       "pulls": 3,
@@ -8790,15 +8790,15 @@
     "3341": {
      "name": "Anara Chillwind",
      "kills": {
-      "at": 1798250277174,
-      "count": 4302,
+      "at": 1798278010105,
+      "count": 4304,
       "capped": true
      },
      "week": {
-      "pulls": 324,
-      "kills": 200,
-      "wipes": 124,
-      "avgKill": 143
+      "pulls": 317,
+      "kills": 196,
+      "wipes": 121,
+      "avgKill": 144
      },
      "guild": {
       "pulls": 8,
@@ -9448,15 +9448,15 @@
     "3342": {
      "name": "Elder Minderel",
      "kills": {
-      "at": 1798250281981,
-      "count": 4273,
+      "at": 1798278015800,
+      "count": 4275,
       "capped": true
      },
      "week": {
-      "pulls": 241,
-      "kills": 152,
-      "wipes": 89,
-      "avgKill": 303
+      "pulls": 233,
+      "kills": 147,
+      "wipes": 86,
+      "avgKill": 311
      },
      "guild": {
       "pulls": 7,
@@ -10111,15 +10111,15 @@
     "3343": {
      "name": "Tracker Stillwind",
      "kills": {
-      "at": 1798250286586,
-      "count": 4255,
+      "at": 1798278021463,
+      "count": 4257,
       "capped": true
      },
      "week": {
-      "pulls": 156,
-      "kills": 130,
-      "wipes": 26,
-      "avgKill": 188
+      "pulls": 154,
+      "kills": 124,
+      "wipes": 30,
+      "avgKill": 189
      },
      "guild": {
       "pulls": 2,
@@ -10704,10 +10704,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 335,
-      "kills": 316,
+      "pulls": 332,
+      "kills": 313,
       "wipes": 19,
-      "avgKill": 126
+      "avgKill": 125
      },
      "guild": {
       "pulls": 6,
@@ -11040,9 +11040,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 306,
-      "kills": 293,
-      "wipes": 13,
+      "pulls": 309,
+      "kills": 298,
+      "wipes": 11,
       "avgKill": 186
      },
      "guild": {
@@ -11345,15 +11345,15 @@
     "3346": {
      "name": "Kathris the Haunted",
      "kills": {
-      "at": 1798250272491,
-      "count": 4309,
+      "at": 1798278004696,
+      "count": 4310,
       "capped": true
      },
      "week": {
-      "pulls": 372,
-      "kills": 257,
-      "wipes": 115,
-      "avgKill": 199
+      "pulls": 383,
+      "kills": 258,
+      "wipes": 125,
+      "avgKill": 198
      },
      "guild": {
       "pulls": 9,
@@ -11846,15 +11846,15 @@
     "3347": {
      "name": "Council of Thorns",
      "kills": {
-      "at": 1798250298273,
-      "count": 3464,
+      "at": 1798278035384,
+      "count": 3470,
       "capped": true
      },
      "week": {
-      "pulls": 458,
-      "kills": 72,
-      "wipes": 386,
-      "avgKill": 260
+      "pulls": 454,
+      "kills": 69,
+      "wipes": 385,
+      "avgKill": 259
      },
      "guild": {
       "pulls": 11,
@@ -12535,15 +12535,15 @@
     "3348": {
      "name": "Nythus the Dreambound",
      "kills": {
-      "at": 1798250304486,
-      "count": 3315,
+      "at": 1798278042936,
+      "count": 3321,
       "capped": true
      },
      "week": {
-      "pulls": 119,
+      "pulls": 127,
       "kills": 52,
-      "wipes": 67,
-      "avgKill": 244
+      "wipes": 75,
+      "avgKill": 246
      },
      "guild": {
       "pulls": 2,
@@ -12917,10 +12917,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 177,
-      "kills": 32,
-      "wipes": 145,
-      "avgKill": 285
+      "pulls": 179,
+      "kills": 33,
+      "wipes": 146,
+      "avgKill": 291
      },
      "guild": {
       "pulls": 5,
@@ -13599,10 +13599,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 732,
-      "kills": 291,
-      "wipes": 441,
-      "avgKill": 548
+      "pulls": 738,
+      "kills": 294,
+      "wipes": 444,
+      "avgKill": 553
      },
      "guild": {
       "pulls": 3,
@@ -14321,11 +14321,100 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "analyze guild 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":116}],\"path\":[\"reportData\",\"report\",\"d\"]},{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze guild 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":116}],\"path\":[\"reportData\",\"report\",\"d\"]},{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
+  "analyze guild 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":116}],\"path\":[\"reportData\",\"report\",\"d\"]},{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
+  "analyze guild 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":116}],\"path\":[\"reportData\",\"report\",\"d\"]},{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 194.64,
-  "resetIn": 630
+  "left": 280.65999999999997,
+  "resetIn": 3498
  },
  "an": {
   "3337": 1798239972264,
@@ -14343,9 +14432,12 @@
   "3349": 1798256876630,
   "3483": 1798268263354,
   "3484": 1798271853703,
+  "3485": 1798278090243,
   "3486": 1798239927185,
-  "3487": 1798271867164,
+  "3487": 1798278082195,
+  "3488": 1798278100946,
   "3489": 1798260577957,
+  "3490": 1798278095837,
   "3491": 1798235455051,
   "251084": 1798256881117
  },
@@ -14365,12 +14457,12 @@
   "3349": 3,
   "3483": 3,
   "3484": 3,
-  "3485": 0,
+  "3485": 3,
   "3486": 3,
-  "3487": 0,
-  "3488": 0,
+  "3487": 3,
+  "3488": 3,
   "3489": 3,
-  "3490": 0,
+  "3490": 3,
   "3491": 3,
   "251084": 3
  },
@@ -14390,21 +14482,21 @@
   "3349": 298,
   "3483": 203,
   "3484": 330,
-  "3485": null,
+  "3485": 61,
   "3486": 380,
-  "3487": 99,
-  "3488": null,
+  "3487": 330,
+  "3488": 28,
   "3489": 328,
-  "3490": null,
+  "3490": 31,
   "3491": 318,
   "251084": 42
  },
  "anWant": 3,
  "seed": {
-  "done": 19,
+  "done": 23,
   "total": 23,
   "want": 3,
-  "eta": 1798293142910
+  "eta": null
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
