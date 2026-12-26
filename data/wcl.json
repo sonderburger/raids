@@ -1,5 +1,5 @@
 {
- "updated": 1798268155,
+ "updated": 1798271759,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798268155787,
+    "at": 1798271760598,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -1190,10 +1190,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 300,
-      "kills": 265,
-      "wipes": 35,
-      "avgKill": 170
+      "pulls": 297,
+      "kills": 264,
+      "wipes": 33,
+      "avgKill": 172
      },
      "guild": {
       "pulls": 9,
@@ -1361,7 +1361,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009388406,
+      "at": 1798271786836,
       "from": [
        "trP97vwZdGaKWXb6",
        10
@@ -1565,10 +1565,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 337,
-      "kills": 278,
-      "wipes": 59,
-      "avgKill": 171
+      "pulls": 343,
+      "kills": 279,
+      "wipes": 64,
+      "avgKill": 173
      },
      "guild": {
       "pulls": 17,
@@ -1827,7 +1827,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009389027,
+      "at": 1798271787233,
       "from": [
        "FNBGWkLvgZHhqbYA",
        52
@@ -1968,10 +1968,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 191,
-      "kills": 137,
-      "wipes": 54,
-      "avgKill": 183
+      "pulls": 192,
+      "kills": 132,
+      "wipes": 60,
+      "avgKill": 187
      },
      "guild": {
       "pulls": 3,
@@ -2235,7 +2235,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009390443,
+      "at": 1798271788435,
       "from": [
        "HnANC3hv7BgM9Fd1",
        33
@@ -2454,10 +2454,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 301,
-      "kills": 243,
-      "wipes": 58,
-      "avgKill": 182
+      "pulls": 302,
+      "kills": 239,
+      "wipes": 63,
+      "avgKill": 185
      },
      "guild": {
       "pulls": 8,
@@ -2721,7 +2721,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009387352,
+      "at": 1798271785967,
       "from": [
        "trP97vwZdGaKWXb6",
        33
@@ -2910,10 +2910,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 217,
-      "kills": 130,
-      "wipes": 87,
-      "avgKill": 198
+      "pulls": 224,
+      "kills": 129,
+      "wipes": 95,
+      "avgKill": 200
      },
      "guild": {
       "pulls": 4,
@@ -3184,7 +3184,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009389703,
+      "at": 1798271787932,
       "from": [
        "FfWQ3a21YMBnrRLd",
        43
@@ -3385,9 +3385,9 @@
       "count": 149
      },
      "week": {
-      "pulls": 67,
+      "pulls": 87,
       "kills": 0,
-      "wipes": 67,
+      "wipes": 87,
       "avgKill": null
      },
      "guild": {
@@ -4171,10 +4171,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 342,
-      "kills": 281,
-      "wipes": 61,
-      "avgKill": 192
+      "pulls": 344,
+      "kills": 279,
+      "wipes": 65,
+      "avgKill": 196
      },
      "guild": {
       "pulls": 14,
@@ -4390,7 +4390,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009387932,
+      "at": 1798271786470,
       "from": [
        "71nHzpNrGLbtMKkw",
        9
@@ -4580,10 +4580,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 490,
-      "kills": 32,
-      "wipes": 458,
-      "avgKill": 318
+      "pulls": 463,
+      "kills": 33,
+      "wipes": 430,
+      "avgKill": 313
      },
      "guild": {
       "pulls": 20,
@@ -4891,7 +4891,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009391100,
+      "at": 1798271789023,
       "from": [
        "FfWQ3a21YMBnrRLd",
        50
@@ -5295,10 +5295,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 341,
-      "kills": 331,
-      "wipes": 10,
-      "avgKill": 132
+      "pulls": 346,
+      "kills": 334,
+      "wipes": 12,
+      "avgKill": 133
      },
      "guild": {
       "pulls": 19,
@@ -5614,7 +5614,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009386509,
+      "at": 1798271784977,
       "from": [
        "BRLqjGHZ3D2yxThC",
        19
@@ -5820,7 +5820,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798268155787,
+    "at": 1798271760598,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -6860,9 +6860,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 353,
-      "kills": 350,
-      "wipes": 3,
+      "pulls": 351,
+      "kills": 349,
+      "wipes": 2,
       "avgKill": 173
      },
      "guild": {
@@ -6973,7 +6973,7 @@
      },
      "trash": null,
      "logtl": {
-      "at": 1798009392070,
+      "at": 1798271789807,
       "from": [
        "jdqC76NHTZJ3fYbA",
        3
@@ -7168,10 +7168,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 365,
-      "kills": 304,
-      "wipes": 61,
-      "avgKill": 194
+      "pulls": 382,
+      "kills": 313,
+      "wipes": 69,
+      "avgKill": 195
      },
      "guild": {
       "pulls": 6,
@@ -7375,7 +7375,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009392639,
+      "at": 1798271790261,
       "from": [
        "RTpcf9wVhNrBZ3n4",
        20
@@ -7540,9 +7540,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 326,
-      "kills": 300,
-      "wipes": 26,
+      "pulls": 332,
+      "kills": 308,
+      "wipes": 24,
       "avgKill": 218
      },
      "guild": {
@@ -7887,7 +7887,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009395270,
+      "at": 1798271792435,
       "from": [
        "CK6bVGBZMqXF8nd9",
        33
@@ -8224,10 +8224,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 265,
-      "kills": 260,
+      "pulls": 277,
+      "kills": 272,
       "wipes": 5,
-      "avgKill": 209
+      "avgKill": 208
      },
      "guild": {
       "pulls": 3,
@@ -8497,7 +8497,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009395906,
+      "at": 1798271793073,
       "from": [
        "jpfx1LaVJrKbnRNz",
        25
@@ -8795,10 +8795,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 303,
-      "kills": 190,
-      "wipes": 113,
-      "avgKill": 141
+      "pulls": 324,
+      "kills": 200,
+      "wipes": 124,
+      "avgKill": 143
      },
      "guild": {
       "pulls": 8,
@@ -9142,7 +9142,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009400687,
+      "at": 1798271796891,
       "from": [
        "MYf9DGadqyVQm4Tw",
        28
@@ -9308,8 +9308,7 @@
         "school": "shadow",
         "src": null,
         "times": [
-         96,
-         128
+         97
         ],
         "hitTimed": true,
         "other": true
@@ -9454,10 +9453,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 220,
-      "kills": 143,
-      "wipes": 77,
-      "avgKill": 296
+      "pulls": 241,
+      "kills": 152,
+      "wipes": 89,
+      "avgKill": 303
      },
      "guild": {
       "pulls": 7,
@@ -9777,7 +9776,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009402529,
+      "at": 1798271798713,
       "from": [
        "vcrwZfHbzJ62LxWq",
        37
@@ -9983,7 +9982,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1798009371221,
+      "at": 1798271771322,
       "kills": 5,
       "len": 264,
       "phases": [
@@ -10117,10 +10116,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 140,
-      "kills": 123,
-      "wipes": 17,
-      "avgKill": 184
+      "pulls": 156,
+      "kills": 130,
+      "wipes": 26,
+      "avgKill": 188
      },
      "guild": {
       "pulls": 2,
@@ -10401,7 +10400,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009403325,
+      "at": 1798271799656,
       "from": [
        "ZAg2b36BFzCQr7hL",
        26
@@ -10568,7 +10567,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1798009374479,
+      "at": 1798271774658,
       "kills": 5,
       "len": 139,
       "phases": [
@@ -10705,10 +10704,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 328,
-      "kills": 312,
-      "wipes": 16,
-      "avgKill": 127
+      "pulls": 335,
+      "kills": 316,
+      "wipes": 19,
+      "avgKill": 126
      },
      "guild": {
       "pulls": 6,
@@ -10889,7 +10888,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009394519,
+      "at": 1798271791814,
       "from": [
        "AkTvNn3PcKXHjyhx",
        13
@@ -11041,8 +11040,8 @@
       "capped": true
      },
      "week": {
-      "pulls": 300,
-      "kills": 287,
+      "pulls": 306,
+      "kills": 293,
       "wipes": 13,
       "avgKill": 186
      },
@@ -11199,7 +11198,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009393207,
+      "at": 1798271790636,
       "from": [
        "jpfx1LaVJrKbnRNz",
        7
@@ -11351,9 +11350,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 364,
-      "kills": 251,
-      "wipes": 113,
+      "pulls": 372,
+      "kills": 257,
+      "wipes": 115,
       "avgKill": 199
      },
      "guild": {
@@ -11620,7 +11619,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009393831,
+      "at": 1798271791306,
       "from": [
        "ZV3m82wGgCbQyx9A",
        21
@@ -11852,10 +11851,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 379,
-      "kills": 71,
-      "wipes": 308,
-      "avgKill": 263
+      "pulls": 458,
+      "kills": 72,
+      "wipes": 386,
+      "avgKill": 260
      },
      "guild": {
       "pulls": 11,
@@ -12077,7 +12076,7 @@
       "dmg": []
      },
      "logtl": {
-      "at": 1798009405278,
+      "at": 1798271801505,
       "from": [
        "FbJLPv1X2cAf83WH",
        43
@@ -12519,7 +12518,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1798009377818,
+      "at": 1798271778096,
       "kills": 5,
       "len": 224,
       "phases": [
@@ -12544,7 +12543,7 @@
       "pulls": 119,
       "kills": 52,
       "wipes": 67,
-      "avgKill": 241
+      "avgKill": 244
      },
      "guild": {
       "pulls": 2,
@@ -12692,7 +12691,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009405901,
+      "at": 1798271802110,
       "from": [
        "RNGXhP18kHgJ4dmv",
        15
@@ -12804,7 +12803,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1798009381573,
+      "at": 1798271781028,
       "kills": 5,
       "len": 217,
       "phases": [
@@ -12918,9 +12917,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 178,
+      "pulls": 177,
       "kills": 32,
-      "wipes": 146,
+      "wipes": 145,
       "avgKill": 285
      },
      "guild": {
@@ -13087,7 +13086,7 @@
      },
      "trash": null,
      "logtl": {
-      "at": 1798009407287,
+      "at": 1798271803524,
       "from": [
        "AqJTZkHhdvyjYctz",
        44
@@ -13600,10 +13599,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 739,
-      "kills": 298,
+      "pulls": 732,
+      "kills": 291,
       "wipes": 441,
-      "avgKill": 549
+      "avgKill": 548
      },
      "guild": {
       "pulls": 3,
@@ -13857,7 +13856,7 @@
       ]
      },
      "logtl": {
-      "at": 1798009409978,
+      "at": 1798271807509,
       "from": [
        "JtkKgpdPvcmLzynH",
        3
@@ -14026,19 +14025,6 @@
         ]
        },
        {
-        "name": "Breath",
-        "id": 1297588,
-        "icon": "spell_fire_fire.jpg",
-        "school": "fire",
-        "src": null,
-        "times": [
-         229,
-         303
-        ],
-        "hitTimed": true,
-        "other": true
-       },
-       {
         "name": "Bellowing Roar",
         "id": 22686,
         "icon": "spell_shadow_charm.jpg",
@@ -14049,6 +14035,18 @@
          347,
          369
         ]
+       },
+       {
+        "name": "Breath",
+        "id": 1297588,
+        "icon": "spell_fire_fire.jpg",
+        "school": "fire",
+        "src": null,
+        "times": [
+         290
+        ],
+        "hitTimed": true,
+        "other": true
        },
        {
         "name": "Knock Away",
@@ -14066,7 +14064,7 @@
       "pre": false
      },
      "typ": {
-      "at": 1798009385446,
+      "at": 1798271784186,
       "kills": 5,
       "len": 485,
       "phases": [
@@ -14323,26 +14321,11 @@
    }
   }
  },
- "errors": [
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
-  "analyze rank 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]"
- ],
+ "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 200.51999999999998,
-  "resetIn": 3492
+  "left": 196.64,
+  "resetIn": 3493
  },
  "an": {
   "3337": 1798239972264,
@@ -14359,7 +14342,9 @@
   "3348": 1798250371629,
   "3349": 1798256876630,
   "3483": 1798268263354,
+  "3484": 1798271853703,
   "3486": 1798239927185,
+  "3487": 1798271867164,
   "3489": 1798260577957,
   "3491": 1798235455051,
   "251084": 1798256881117
@@ -14379,7 +14364,7 @@
   "3348": 3,
   "3349": 3,
   "3483": 3,
-  "3484": 0,
+  "3484": 3,
   "3485": 0,
   "3486": 3,
   "3487": 0,
@@ -14404,10 +14389,10 @@
   "3348": 29,
   "3349": 298,
   "3483": 203,
-  "3484": null,
+  "3484": 330,
   "3485": null,
   "3486": 380,
-  "3487": null,
+  "3487": 99,
   "3488": null,
   "3489": 328,
   "3490": null,
@@ -14416,10 +14401,10 @@
  },
  "anWant": 3,
  "seed": {
-  "done": 18,
+  "done": 19,
   "total": 23,
   "want": 3,
-  "eta": 1798294875834
+  "eta": 1798285929868
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
