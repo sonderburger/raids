@@ -1,5 +1,5 @@
 {
- "updated": 1798308399,
+ "updated": 1798310915,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798308400241,
+    "at": 1798310916727,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -5826,7 +5826,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798308400241,
+    "at": 1798310916727,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -14332,6 +14332,7 @@
   "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
   "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
   "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
+  "guild logs: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
   "analyze rank 3491: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
   "analyze rank 3491: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
   "analyze rank 3491: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
@@ -14363,8 +14364,8 @@
  ],
  "budget": {
   "limit": 1000,
-  "left": 707.45,
-  "resetIn": 3542
+  "left": 671.45,
+  "resetIn": 1078
  },
  "an": {
   "3337": 1798281473499,
@@ -14388,7 +14389,7 @@
   "3488": 1798291628288,
   "3489": 1798291596540,
   "3490": 1798291622988,
-  "3491": 1798308458883,
+  "3491": 1798310922559,
   "251084": 1798291586084
  },
  "anN": {
@@ -14413,7 +14414,7 @@
   "3488": 20,
   "3489": 20,
   "3490": 20,
-  "3491": 3,
+  "3491": 20,
   "251084": 20
  },
  "anCost": {
@@ -14438,14 +14439,14 @@
   "3488": 56,
   "3489": 356,
   "3490": 59,
-  "3491": 1209,
+  "3491": 1238,
   "251084": 70
  },
- "anWant": 3,
+ "anWant": 20,
  "seed": {
   "done": 23,
   "total": 23,
-  "want": 3,
+  "want": 20,
   "eta": null
  },
  "icons": {
