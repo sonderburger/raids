@@ -1,5 +1,5 @@
 {
- "updated": 1798388000,
+ "updated": 1798391343,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798388001695,
+    "at": 1798391343921,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -3367,7 +3367,7 @@
      "top": {
       "fights": 3,
       "pre": false,
-      "at": 1798303235897,
+      "at": 1798391346321,
       "comp": {
        "tanks": 1,
        "healers": 3,
@@ -3433,17 +3433,6 @@
         "hi": 303
        },
        {
-        "name": "Mark of Doom",
-        "school": "shadow",
-        "icon": "ability_warlock_shadowfurytga.jpg",
-        "id": 1296053,
-        "pct": 1.9,
-        "avg": 1919,
-        "max": 2784,
-        "lo": 1768,
-        "hi": 2784
-       },
-       {
         "name": "Phase Explosion",
         "school": "fire",
         "icon": "spell_fel_elementaldevastation.jpg",
@@ -3453,6 +3442,17 @@
         "max": 2843,
         "lo": null,
         "hi": null
+       },
+       {
+        "name": "Mark of Doom",
+        "school": "shadow",
+        "icon": "ability_warlock_shadowfurytga.jpg",
+        "id": 1296053,
+        "pct": 1.9,
+        "avg": 1919,
+        "max": 2784,
+        "lo": 1768,
+        "hi": 2784
        },
        {
         "name": "Melee (Enraged Felguard)",
@@ -5776,7 +5776,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798388001695,
+    "at": 1798391343921,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -14138,8 +14138,8 @@
  ],
  "budget": {
   "limit": 1000,
-  "left": 718.45,
-  "resetIn": 3540
+  "left": 691.45,
+  "resetIn": 252
  },
  "an": {
   "3337": 1798385826303,
