@@ -1,5 +1,5 @@
 {
- "updated": 1798407381,
+ "updated": 1798409521,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798407382072,
+    "at": 1798409521882,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -2977,7 +2977,7 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1798323058036,
+      "at": 1798409525701,
       "wipes": 10,
       "cut": 2,
       "spells": [
@@ -2985,19 +2985,31 @@
         "name": "Arcane Orb",
         "icon": "spell_mage_arcaneorb.jpg",
         "school": "arcane",
-        "deaths": 15
-       },
-       {
-        "name": "Overflowing Mana",
-        "icon": "ability_mage_netherwindpresence.jpg",
-        "school": "arcane",
-        "deaths": 2
+        "deaths": 9
        },
        {
         "name": "Arcane Cascade",
         "icon": "spell_shadow_teleport.jpg",
         "school": "arcane",
-        "deaths": 2
+        "deaths": 4
+       },
+       {
+        "name": "Inexorable Advance",
+        "icon": "ability_mage_massinvisibility.jpg",
+        "school": "arcane",
+        "deaths": 4
+       },
+       {
+        "name": "Overflowing Mana",
+        "icon": "ability_mage_netherwindpresence.jpg",
+        "school": "arcane",
+        "deaths": 1
+       },
+       {
+        "name": "Melee",
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "deaths": 1
        }
       ]
      },
@@ -5776,7 +5788,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798407382072,
+    "at": 1798409521882,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -14114,6 +14126,24 @@
   }
  },
  "errors": [
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
+  "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
   "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
   "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
   "analyze rank 3340: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]",
@@ -14173,15 +14203,15 @@
  ],
  "budget": {
   "limit": 1000,
-  "left": 505.52,
-  "resetIn": 3515
+  "left": 418.52,
+  "resetIn": 1442
  },
  "an": {
   "3337": 1798385826303,
   "3338": 1798385829706,
   "3339": 1798385843686,
-  "3340": 1798407460960,
-  "3341": 1798407464519,
+  "3340": 1798409531309,
+  "3341": 1798409536714,
   "3342": 1798285140696,
   "3343": 1798285144145,
   "3344": 1798385840166,
@@ -14205,8 +14235,8 @@
   "3337": 20,
   "3338": 20,
   "3339": 20,
-  "3340": 3,
-  "3341": 3,
+  "3340": 20,
+  "3341": 20,
   "3342": 20,
   "3343": 20,
   "3344": 20,
@@ -14230,8 +14260,8 @@
   "3337": 653,
   "3338": 441,
   "3339": 170,
-  "3340": 804,
-  "3341": 367,
+  "3340": 833,
+  "3341": 395,
   "3342": 57,
   "3343": 57,
   "3344": 371,
@@ -14251,11 +14281,11 @@
   "3491": 1238,
   "251084": 70
  },
- "anWant": 3,
+ "anWant": 20,
  "seed": {
   "done": 23,
   "total": 23,
-  "want": 3,
+  "want": 20,
   "eta": null
  },
  "icons": {
