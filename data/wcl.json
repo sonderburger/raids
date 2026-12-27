@@ -1,5 +1,5 @@
 {
- "updated": 1798375897,
+ "updated": 1798379302,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798375898040,
+    "at": 1798379302845,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -5776,7 +5776,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798375898040,
+    "at": 1798379302845,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -14116,8 +14116,8 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 196.32000000000005,
-  "resetIn": 3506
+  "left": 193.32000000000005,
+  "resetIn": 195
  },
  "an": {
   "3337": 1798371853913,
@@ -14199,7 +14199,7 @@
   "done": 22,
   "total": 23,
   "want": 3,
-  "eta": 1798379239279
+  "eta": 1798382500737
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
