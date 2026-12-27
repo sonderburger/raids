@@ -1,5 +1,5 @@
 {
- "updated": 1798333133,
+ "updated": 1798336651,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798333134970,
+    "at": 1798336652182,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -5800,7 +5800,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798333134970,
+    "at": 1798336652182,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -14215,11 +14215,17 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "kills 3484: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
+  "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
+  "guild logs: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 622.8399999999999,
-  "resetIn": 3551
+  "left": 562.47,
+  "resetIn": 77
  },
  "an": {
   "3337": 1798281473499,
