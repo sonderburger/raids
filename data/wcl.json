@@ -1,5 +1,5 @@
 {
- "updated": 1798414746,
+ "updated": 1798420021,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798414747484,
+    "at": 1798420022337,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -1176,9 +1176,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 305,
-      "kills": 272,
-      "wipes": 33,
+      "pulls": 294,
+      "kills": 265,
+      "wipes": 29,
       "avgKill": 171
      },
      "guild": {
@@ -1545,10 +1545,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 345,
-      "kills": 297,
-      "wipes": 48,
-      "avgKill": 166
+      "pulls": 342,
+      "kills": 290,
+      "wipes": 52,
+      "avgKill": 167
      },
      "guild": {
       "pulls": 18,
@@ -1943,14 +1943,14 @@
     "3485": {
      "name": "Ravus and Darlissa",
      "kills": {
-      "at": 1798394706376,
-      "count": 4353,
+      "at": 1798420052332,
+      "count": 4361,
       "capped": true
      },
      "week": {
-      "pulls": 195,
-      "kills": 129,
-      "wipes": 66,
+      "pulls": 181,
+      "kills": 117,
+      "wipes": 64,
       "avgKill": 186
      },
      "guild": {
@@ -2434,9 +2434,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 297,
-      "kills": 250,
-      "wipes": 47,
+      "pulls": 295,
+      "kills": 238,
+      "wipes": 57,
       "avgKill": 185
      },
      "guild": {
@@ -2885,15 +2885,15 @@
     "3487": {
      "name": "Del'lynar Songwood",
      "kills": {
-      "at": 1798394714058,
-      "count": 4354,
+      "at": 1798420060178,
+      "count": 4361,
       "capped": true
      },
      "week": {
-      "pulls": 206,
-      "kills": 137,
-      "wipes": 69,
-      "avgKill": 205
+      "pulls": 193,
+      "kills": 125,
+      "wipes": 68,
+      "avgKill": 207
      },
      "guild": {
       "pulls": 5,
@@ -3365,9 +3365,9 @@
       "count": 192
      },
      "week": {
-      "pulls": 118,
+      "pulls": 106,
       "kills": 3,
-      "wipes": 115,
+      "wipes": 103,
       "avgKill": 490
      },
      "guild": {
@@ -4157,10 +4157,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 337,
-      "kills": 292,
-      "wipes": 45,
-      "avgKill": 187
+      "pulls": 335,
+      "kills": 285,
+      "wipes": 50,
+      "avgKill": 188
      },
      "guild": {
       "pulls": 15,
@@ -4549,15 +4549,15 @@
     "3490": {
      "name": "Sonya Darkhallow",
      "kills": {
-      "at": 1798394723182,
-      "count": 3274,
+      "at": 1798420068826,
+      "count": 3426,
       "capped": true
      },
      "week": {
-      "pulls": 359,
-      "kills": 32,
-      "wipes": 327,
-      "avgKill": 311
+      "pulls": 356,
+      "kills": 27,
+      "wipes": 329,
+      "avgKill": 308
      },
      "guild": {
       "pulls": 23,
@@ -5269,10 +5269,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 362,
-      "kills": 333,
-      "wipes": 29,
-      "avgKill": 132
+      "pulls": 356,
+      "kills": 332,
+      "wipes": 24,
+      "avgKill": 133
      },
      "guild": {
       "pulls": 20,
@@ -5788,7 +5788,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798414747484,
+    "at": 1798420022337,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -6742,10 +6742,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 355,
-      "kills": 348,
+      "pulls": 357,
+      "kills": 350,
       "wipes": 7,
-      "avgKill": 165
+      "avgKill": 166
      },
      "guild": {
       "pulls": 4,
@@ -7026,10 +7026,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 349,
-      "kills": 291,
-      "wipes": 58,
-      "avgKill": 192
+      "pulls": 345,
+      "kills": 282,
+      "wipes": 63,
+      "avgKill": 191
      },
      "guild": {
       "pulls": 6,
@@ -7393,15 +7393,15 @@
     "3339": {
      "name": "Time-Lost Battalion",
      "kills": {
-      "at": 1798394690969,
-      "count": 4328,
+      "at": 1798420036583,
+      "count": 4333,
       "capped": true
      },
      "week": {
-      "pulls": 271,
-      "kills": 254,
-      "wipes": 17,
-      "avgKill": 211
+      "pulls": 263,
+      "kills": 248,
+      "wipes": 15,
+      "avgKill": 212
      },
      "guild": {
       "pulls": 8,
@@ -8058,10 +8058,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 232,
-      "kills": 224,
-      "wipes": 8,
-      "avgKill": 206
+      "pulls": 229,
+      "kills": 218,
+      "wipes": 11,
+      "avgKill": 208
      },
      "guild": {
       "pulls": 3,
@@ -8629,10 +8629,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 286,
-      "kills": 184,
-      "wipes": 102,
-      "avgKill": 139
+      "pulls": 264,
+      "kills": 171,
+      "wipes": 93,
+      "avgKill": 141
      },
      "guild": {
       "pulls": 8,
@@ -9287,10 +9287,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 220,
-      "kills": 129,
-      "wipes": 91,
-      "avgKill": 329
+      "pulls": 203,
+      "kills": 119,
+      "wipes": 84,
+      "avgKill": 325
      },
      "guild": {
       "pulls": 7,
@@ -9968,9 +9968,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 134,
-      "kills": 100,
-      "wipes": 34,
+      "pulls": 122,
+      "kills": 90,
+      "wipes": 32,
       "avgKill": 188
      },
      "guild": {
@@ -10539,15 +10539,15 @@
     "3344": {
      "name": "Ancient of Decay",
      "kills": {
-      "at": 1798388057511,
-      "count": 4336,
+      "at": 1798420030130,
+      "count": 4341,
       "capped": true
      },
      "week": {
-      "pulls": 287,
-      "kills": 276,
-      "wipes": 11,
-      "avgKill": 116
+      "pulls": 278,
+      "kills": 270,
+      "wipes": 8,
+      "avgKill": 117
      },
      "guild": {
       "pulls": 6,
@@ -10862,10 +10862,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 306,
-      "kills": 282,
-      "wipes": 24,
-      "avgKill": 185
+      "pulls": 296,
+      "kills": 273,
+      "wipes": 23,
+      "avgKill": 186
      },
      "guild": {
       "pulls": 5,
@@ -11166,9 +11166,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 365,
-      "kills": 247,
-      "wipes": 118,
+      "pulls": 350,
+      "kills": 235,
+      "wipes": 115,
       "avgKill": 190
      },
      "guild": {
@@ -11655,10 +11655,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 430,
-      "kills": 49,
-      "wipes": 381,
-      "avgKill": 255
+      "pulls": 369,
+      "kills": 40,
+      "wipes": 329,
+      "avgKill": 247
      },
      "guild": {
       "pulls": 11,
@@ -12350,10 +12350,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 92,
-      "kills": 41,
-      "wipes": 51,
-      "avgKill": 240
+      "pulls": 80,
+      "kills": 33,
+      "wipes": 47,
+      "avgKill": 246
      },
      "guild": {
       "pulls": 2,
@@ -12727,10 +12727,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 206,
-      "kills": 29,
-      "wipes": 177,
-      "avgKill": 293
+      "pulls": 171,
+      "kills": 25,
+      "wipes": 146,
+      "avgKill": 307
      },
      "guild": {
       "pulls": 5,
@@ -13398,15 +13398,15 @@
     "251084": {
      "name": "Onyxia",
      "kills": {
-      "at": 1798394698608,
-      "count": 3586,
+      "at": 1798420044695,
+      "count": 3636,
       "capped": true
      },
      "week": {
-      "pulls": 609,
-      "kills": 373,
-      "wipes": 236,
-      "avgKill": 511
+      "pulls": 611,
+      "kills": 372,
+      "wipes": 239,
+      "avgKill": 507
      },
      "guild": {
       "pulls": 3,
@@ -14125,32 +14125,11 @@
    }
   }
  },
- "errors": [
-  "kills 3344: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
-  "sample hyjal: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
-  "sample ony: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
-  "guild logs: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3342: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3343: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3347: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3348: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3349: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 251084: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3491: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3486: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3489: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3483: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3484: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3487: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3485: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3490: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]",
-  "analyze 3488: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]"
- ],
+ "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 696.45,
-  "resetIn": 1666
+  "left": 196.76,
+  "resetIn": 3468
  },
  "an": {
   "3337": 1798385826303,
@@ -14158,7 +14137,7 @@
   "3339": 1798385843686,
   "3340": 1798409531309,
   "3341": 1798409536714,
-  "3342": 1798285140696,
+  "3342": 1798420153904,
   "3343": 1798285144145,
   "3344": 1798385840166,
   "3345": 1798385833193,
@@ -14208,7 +14187,7 @@
   "3339": 170,
   "3340": 833,
   "3341": 395,
-  "3342": 57,
+  "3342": 479,
   "3343": 57,
   "3344": 371,
   "3345": 465,
@@ -14229,10 +14208,10 @@
  },
  "anWant": 20,
  "seed": {
-  "done": 23,
+  "done": 22,
   "total": 23,
   "want": 20,
-  "eta": null
+  "eta": 1798433862336
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
