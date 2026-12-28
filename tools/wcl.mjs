@@ -902,13 +902,13 @@ async function main() {
 
   for (const c of Object.values(ctx)) {
     const sm = (state.sample[c.z.id] ??= {});
-    const wk = weekStart(now);
-    for (let page = 1; page <= 2 && canSpend(budget.limit * 0.45); page++) {
+    const wk = now - 7 * DAY;
+    for (let page = 1; page <= 2 && canSpend(120); page++) {
       try {
         const r = (await gql(REPORTS({ args: "", use: "", vars: {} }), { z: c.z.id, p: page, s: wk, e: now })).reportData.reports;
         for (const rep of r.data) sm[rep.code] = { t: rep.startTime, f: (rep.fights ?? []).filter((f) => c.encIds.has(f.encounterID)).map((f) => [f.encounterID, f.kill ? 1 : 0, f.id, rep.startTime + f.startTime, Math.round((f.endTime - f.startTime) / 1000)]) };
-        if (!r.has_more_pages) break;
         if (page === 1) (state.sampleAt ??= {})[c.z.id] = now;
+        if (!r.has_more_pages) break;
       } catch (e) { note(`sample ${c.key}`, e); break; }
     }
     const keep = Object.entries(sm).filter(([, v]) => v.t >= wk).sort((a, b) => b[1].t - a[1].t).slice(0, 400);
@@ -1096,7 +1096,7 @@ async function main() {
     out.raids[key] = {
       zoneID: c.z.id,
       zone: c.z.name,
-      sample: { reports: sm.length, since: weekStart(now) },
+      sample: { reports: sm.length, since: now - 7 * DAY },
       trash: state.raidTrash[key] ?? null,
       encounters: Object.fromEntries(c.z.encounters.map((e) => {
         const t = state.top[e.id];
@@ -1149,7 +1149,7 @@ function syncStatus(state, encs, ctx, wipeRefs, seed, now) {
   const out = [
     row("guild", "Sonder logs", { done: state.guild?.at && now - state.guild.at < 90 * 60e3 ? 1 : 0, total: 1, at: state.guild?.at ?? null, oldest: state.guild?.at ?? Infinity }, 50 * 60e3, { note: `${state.guild?.reports ?? 0} reports, kills and wipes per boss` }),
     row("kills", "Kill counts", part(state.kills, encs, () => 6 * 3600e3), 6 * 3600e3, { note: "total kills logged per boss" }),
-    row("week", "Wipe rates", part(state.sampleAt, zones, () => 90 * 60e3), 30 * 60e3, { note: "pulls logged since Wednesday reset" }),
+    row("week", "Wipe rates", part(state.sampleAt, zones, () => 90 * 60e3), 30 * 60e3, { note: "pulls logged in the last 7 days" }),
     row("boss", "Boss details", sum, DAY, { note: "top kill, ability timeline, trash, deadliest abilities" }),
     row("antop", "Analyze: top parses", { done: seed?.done ?? 0, total: seed?.total ?? anEncs.length, at: Math.max(0, ...anEncs.map((c) => state.an?.[c.enc]?.at ?? 0)) || null, oldest: Math.min(...anEncs.map((c) => state.an?.[c.enc]?.at ?? Infinity)) }, DAY, { note: seed ? `top ${seed.want} per spec` : "", eta: seed?.eta ?? null }),
     row("anguild", "Analyze: Sonder parses", { done: anEncs.length - pend.length, total: anEncs.length, at: Math.max(0, ...gAts) || null, oldest: Math.min(...gAts.filter(Boolean), Infinity) }, 50 * 60e3, { note: pend.length ? `${pend.length} bosses have new guild kills to read` : "best parse per player and spec" }),
