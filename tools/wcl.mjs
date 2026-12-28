@@ -1001,6 +1001,13 @@ async function main() {
       for (const L of [...AN_STEPS].reverse()) if (Object.values(idx.specs).every((m) => m.top >= Math.min(L, m.ranked ?? L))) return L;
       return 0;
     };
+    if (state.rankedV !== 2) {
+      for (const c of anEncs) {
+        const f = `${DIR}/an/${c.enc}.json`, idx = load(f, null);
+        if (idx?.specs) { for (const m of Object.values(idx.specs)) m.ranked = null; fs.writeFileSync(f, JSON.stringify(idx)); }
+      }
+      state.rankedV = 2;
+    }
     for (const c of anEncs) if (state.an[c.enc]) state.an[c.enc].n = level(c.enc);
     const reached = (c, n) => (state.an[c.enc]?.n ?? 0) >= n && (!state.an[c.enc].part || state.an[c.enc].n >= AN_STEPS[1]);
     const filled = anEncs.length && anEncs.every((c) => reached(c, AN_STEPS[0]));
