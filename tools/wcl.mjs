@@ -908,6 +908,7 @@ async function main() {
         const r = (await gql(REPORTS({ args: "", use: "", vars: {} }), { z: c.z.id, p: page, s: wk, e: now })).reportData.reports;
         for (const rep of r.data) sm[rep.code] = { t: rep.startTime, f: (rep.fights ?? []).filter((f) => c.encIds.has(f.encounterID)).map((f) => [f.encounterID, f.kill ? 1 : 0, f.id, rep.startTime + f.startTime, Math.round((f.endTime - f.startTime) / 1000)]) };
         if (!r.has_more_pages) break;
+        if (page === 1) (state.sampleAt ??= {})[c.z.id] = now;
       } catch (e) { note(`sample ${c.key}`, e); break; }
     }
     const keep = Object.entries(sm).filter(([, v]) => v.t >= wk).sort((a, b) => b[1].t - a[1].t).slice(0, 400);
@@ -1012,20 +1013,23 @@ async function main() {
     // new guild kills first: cheap, and they shouldn't wait on the daily top refresh
     if (state.guild.at && state.anGuildSeen !== state.guild.at) {
       let ok = true;
+      const pend = [];
       try {
         for (const c of anEncs) {
           const a = state.an[c.enc];
           if (!a || a.gv !== 2) continue;
           const kills = await guildKills(guild.id, c.z.id, kcache);
           if (!kills.some((k) => k[0] === c.enc && !(a.seen ?? []).includes(`${k[1]}:${k[2]}`))) continue;
-          if (!canSpend(AN_KEEP + 20)) { ok = false; break; }
+          pend.push(c.enc);
+          if (!ok || !canSpend(AN_KEEP + 20)) { ok = false; continue; }
           classes ??= (await gql("{gameData{classes{name specs{name slug}}}}")).gameData.classes;
           const before = budget.left, t0 = Date.now();
           await analyze(c, guild.id, a, want, classes, kcache, true);
-          if ((a.gAt ?? 0) < t0) ok = false;
+          if ((a.gAt ?? 0) < t0) ok = false; else pend.pop();
           spent += before - budget.left;
         }
       } catch (e) { ok = false; note("analyze guild pass", e); }
+      state.anGuildPending = pend;
       if (ok) state.anGuildSeen = state.guild.at;
     }
     for (const c of anEncs.filter(due).sort(cmp)) {
@@ -1105,7 +1109,46 @@ async function main() {
   }
   out.icons = Object.fromEntries(Object.entries(state.icons).filter(([, v]) => v));
   out.budget = budget;
+  out.range = { from: SINCE, to: Math.max(state.guild?.at ?? 0, ...Object.values(state.sampleAt ?? {})) || now };
+  out.sync = syncStatus(state, encs, ctx, wipeRefs, out.seed, now);
   return { out, state };
+}
+
+// one entry per part of the sync, for the bars in the header
+function syncStatus(state, encs, ctx, wipeRefs, seed, now) {
+  const reset = now + (budget.resetIn ?? 3600) * 1000;
+  const nextRun = () => { const d = new Date(now); const m = d.getUTCMinutes(); d.setUTCSeconds(0, 0); d.setUTCMinutes(m < 7 ? 7 : m < 37 ? 37 : 67); return d.getTime(); };
+  const after = () => (budget.left < 300 ? Math.max(nextRun(), reset) : nextRun());
+  const part = (map, list, age) => {
+    const ats = list.map((c) => map?.[c.enc ?? c]?.at ?? 0);
+    const done = ats.filter((t, i) => t && now - t < age(list[i])).length;
+    return { done, total: list.length, at: Math.max(0, ...ats) || null, oldest: Math.min(...ats.filter(Boolean), Infinity) };
+  };
+  const row = (id, name, p, every, extra = {}) => {
+    const full = p.done >= p.total;
+    const st = full ? "ok" : p.at && now - p.at < 40 * 60e3 ? "run" : "queue";
+    const next = full ? (p.oldest !== Infinity && p.oldest ? Math.max(nextRun(), p.oldest + every) : nextRun()) : after();
+    return { id, name, done: p.done, total: p.total, at: p.at, state: st, next, every, ...extra };
+  };
+  const top = encs.filter((c) => state.top[c.enc]?.from?.length);
+  const zones = Object.values(ctx).map((c) => c.z.id);
+  const boss = ["top", "typ", "logtl", "trash"].map((k) => part(state[k], k === "top" ? encs : top, (c) => k === "top" ? (state.top[c.enc]?.fights && !isPre(state.top[c.enc]) ? DAY : 3 * 3600e3) : k === "trash" ? 7 * DAY : 3 * DAY));
+  const dl = encs.filter((c) => wipeRefs(c.z.id, c.enc).length);
+  boss.push(part(state.deadly, dl, () => DAY));
+  const sum = boss.reduce((a, b) => ({ done: a.done + b.done, total: a.total + b.total, at: Math.max(a.at ?? 0, b.at ?? 0) || null, oldest: Math.min(a.oldest, b.oldest) }), { done: 0, total: 0, at: null, oldest: Infinity });
+  const anEncs = encs.filter((c) => state.top[c.enc]?.fights);
+  const pend = state.anGuildSeen === state.guild?.at ? [] : (state.anGuildPending ?? []);
+  const gAts = anEncs.map((c) => state.an?.[c.enc]?.gAt ?? 0);
+  const out = [
+    row("guild", "Sonder logs", { done: state.guild?.at && now - state.guild.at < 90 * 60e3 ? 1 : 0, total: 1, at: state.guild?.at ?? null, oldest: state.guild?.at ?? Infinity }, 50 * 60e3, { note: `${state.guild?.reports ?? 0} reports, kills and wipes per boss` }),
+    row("kills", "Kill counts", part(state.kills, encs, () => 6 * 3600e3), 6 * 3600e3, { note: "total kills logged per boss" }),
+    row("week", "Wipe rates", part(state.sampleAt, zones, () => 90 * 60e3), 30 * 60e3, { note: "pulls logged since Wednesday reset" }),
+    row("boss", "Boss details", sum, DAY, { note: "top kill, ability timeline, trash, deadliest abilities" }),
+    row("antop", "Analyze: top parses", { done: seed?.done ?? 0, total: seed?.total ?? anEncs.length, at: Math.max(0, ...anEncs.map((c) => state.an?.[c.enc]?.at ?? 0)) || null, oldest: Math.min(...anEncs.map((c) => state.an?.[c.enc]?.at ?? Infinity)) }, DAY, { note: seed ? `top ${seed.want} per spec` : "", eta: seed?.eta ?? null }),
+    row("anguild", "Analyze: Sonder parses", { done: anEncs.length - pend.length, total: anEncs.length, at: Math.max(0, ...gAts) || null, oldest: Math.min(...gAts.filter(Boolean), Infinity) }, 50 * 60e3, { note: pend.length ? `${pend.length} bosses have new guild kills to read` : "best parse per player and spec" }),
+    row("talents", "Talents and items", { done: state.talents?.at && now - state.talents.at < DAY + 3600e3 ? 1 : 0, total: 1, at: state.talents?.at ?? null, oldest: state.talents?.at ?? Infinity }, DAY, { note: "talent trees, trinket and item names" }),
+  ];
+  return out;
 }
 
 const { out, state } = await main();
