@@ -1,5 +1,5 @@
 {
- "updated": 1798475327,
+ "updated": 1798478662,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798475328002,
+    "at": 1798478663103,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -5806,7 +5806,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798475328002,
+    "at": 1798478663103,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -14236,8 +14236,8 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 194.39,
-  "resetIn": 3453
+  "left": 160.39,
+  "resetIn": 116
  },
  "an": {
   "3337": 1798385826303,
@@ -14319,7 +14319,7 @@
   "done": 19,
   "total": 23,
   "want": 3,
-  "eta": 1798488426916
+  "eta": 1798491665587
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
@@ -14480,7 +14480,7 @@
  },
  "range": {
   "from": 1796774400000,
-  "to": 1798475180511
+  "to": 1798478663103
  },
  "sync": [
   {
@@ -14488,9 +14488,9 @@
    "name": "Sonder logs",
    "done": 1,
    "total": 1,
-   "at": 1798475180511,
+   "at": 1798478663103,
    "state": "ok",
-   "next": 1798478180511,
+   "next": 1798481663103,
    "every": 3000000,
    "note": "16 reports, kills and wipes per boss"
   },
@@ -14512,18 +14512,18 @@
    "total": 3,
    "at": null,
    "state": "queue",
-   "next": 1798478781002,
+   "next": 1798479420000,
    "every": 1800000,
    "note": "pulls logged since Wednesday reset"
   },
   {
    "id": "boss",
    "name": "Boss details",
-   "done": 115,
+   "done": 114,
    "total": 115,
    "at": 1798458809690,
-   "state": "ok",
-   "next": 1798475820000,
+   "state": "queue",
+   "next": 1798479420000,
    "every": 86400000,
    "note": "top kill, ability timeline, trash, deadliest abilities"
   },
@@ -14533,11 +14533,11 @@
    "done": 19,
    "total": 23,
    "at": 1798475287250,
-   "state": "run",
-   "next": 1798478781002,
+   "state": "queue",
+   "next": 1798479420000,
    "every": 86400000,
    "note": "top 3 per spec",
-   "eta": 1798488426916
+   "eta": 1798491665587
   },
   {
    "id": "anguild",
@@ -14546,7 +14546,7 @@
    "total": 23,
    "at": 1798475205727,
    "state": "ok",
-   "next": 1798475820000,
+   "next": 1798479420000,
    "every": 3000000,
    "note": "best parse per player and spec"
   },
