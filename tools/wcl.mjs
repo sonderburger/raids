@@ -899,11 +899,6 @@ async function main() {
   const stale = (m, e, age) => !m[e] || now - (m[e].at ?? 0) > age;
   const oldest = (m) => (a, b) => (m[a.enc]?.at ?? 0) - (m[b.enc]?.at ?? 0);
 
-  for (const c of encs.filter((c) => stale(state.kills, c.enc, 6 * 3600e3)).sort(oldest(state.kills))) {
-    if (!canSpend(budget.limit * 0.6)) break;
-    try { const k = await rankedKills(c.enc); if (k) state.kills[c.enc] = k; } catch (e) { note(`kills ${c.enc}`, e); if (String(e.message).includes("database points")) break; }
-  }
-
   for (const c of Object.values(ctx)) {
     const sm = (state.sample[c.z.id] ??= {});
     const wk = now - 7 * DAY;
@@ -933,6 +928,11 @@ async function main() {
       }
       if (done) state.guild = { at: now, enc: summarize(gs.pulls, allEnc), reports: gs.codes.length };
     } catch (e) { note("guild logs", e); }
+  }
+
+  for (const c of encs.filter((c) => stale(state.kills, c.enc, 6 * 3600e3)).sort(oldest(state.kills))) {
+    if (!canSpend(budget.limit * 0.6)) break;
+    try { const k = await rankedKills(c.enc); if (k) state.kills[c.enc] = k; } catch (e) { note(`kills ${c.enc}`, e); if (String(e.message).includes("database points")) break; }
   }
 
   const wipeRefs = (zid, enc) => Object.entries(state.sample[zid] ?? {}).flatMap(([code, v]) => v.f.filter((f) => f[0] === enc && !f[1]).map((f) => [code, f[2], f[3]])).sort((a, b) => b[2] - a[2]);
