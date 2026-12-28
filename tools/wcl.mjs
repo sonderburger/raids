@@ -752,7 +752,10 @@ async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
   }
 
   // top parses per spec, keeping the ones already fetched
+  const filling = (st.n ?? 0) < want;
   for (const sp of guildOnly ? [] : Object.values(specs)) {
+    // resuming a fill: skip specs that already have what they need
+    if (filling && sp.ranked != null && sp.top.length >= Math.min(want, sp.ranked)) continue;
     if (!canSpend(AN_KEEP)) { cut = true; break; }
     const metric = sp.role === "healers" ? "hps" : "dps";
     let list;
@@ -762,8 +765,8 @@ async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
       list = RR?.rankings ?? [];
       sp.count = RR?.count ?? sp.count ?? null;
     } catch (e) { note(`analyze rank ${enc}`, e); continue; }
-    const seen = new Set(), target = [];
-    for (const x of list) { if (seen.has(x.report.code)) continue; seen.add(x.report.code); target.push(x); if (target.length >= want) break; }
+    const seen = new Set(), target = [], size = Math.min(AN_STEPS[1], Math.max(want, sp.top.length));
+    for (const x of list) { if (seen.has(x.report.code)) continue; seen.add(x.report.code); target.push(x); if (target.length >= size) break; }
     sp.ranked = new Set(list.map((x) => x.report.code)).size;
     const next = [];
     for (const x of target) {
@@ -1014,9 +1017,12 @@ async function main() {
     }
     for (const c of anEncs) if (state.an[c.enc]) state.an[c.enc].n = level(c.enc);
     const reached = (c, n) => (state.an[c.enc]?.n ?? 0) >= n && (!state.an[c.enc].part || state.an[c.enc].n >= AN_STEPS[1]);
-    const filled = anEncs.length && anEncs.every((c) => reached(c, AN_STEPS[0]));
-    const want = filled ? AN_STEPS[1] : AN_STEPS[0];
-    const due = (c) => { const a = state.an[c.enc]; return !a || a.part || a.gv !== 2 || (a.n ?? 0) < want || Date.now() - a.at > DAY; };
+    // each boss moves on to top 20 as soon as it has its top 3, no waiting on the slowest boss
+    const wantOf = (c) => ((state.an[c.enc]?.n ?? 0) >= AN_STEPS[0] ? AN_STEPS[1] : AN_STEPS[0]);
+    const want = AN_STEPS[1];
+    const filling = anEncs.some((c) => (state.an[c.enc]?.n ?? 0) < AN_STEPS[1]);
+    // while bosses are still filling, the daily refresh of finished ones waits
+    const due = (c) => { const a = state.an[c.enc]; return !a || a.part || a.gv !== 2 || (a.n ?? 0) < wantOf(c) || (!filling && Date.now() - a.at > DAY); };
     const kcache = {};
     let classes = null, spent = 0;
     const rk = (c) => [state.an[c.enc]?.part ? 0 : 1, state.an[c.enc]?.n ?? 0, state.an[c.enc]?.at ?? 0, ["hyjal", "ony", "bd"].indexOf(c.key), c.z.encounters.findIndex((e) => e.id === c.enc)];
@@ -1049,7 +1055,7 @@ async function main() {
       try {
         classes ??= (await gql("{gameData{classes{name specs{name slug}}}}")).gameData.classes;
         const a = (state.an[c.enc] ??= { v: 2 });
-        const r = await analyze(c, guild.id, a, want, classes, kcache);
+        const r = await analyze(c, guild.id, a, wantOf(c), classes, kcache);
         a.at = Date.now(); a.part = r.cut; a.n = level(c.enc);
         a.cost = Math.round((a.cost ?? 0) + before - budget.left);
         spent += before - budget.left;
@@ -1078,8 +1084,7 @@ async function main() {
     const hrs = Math.max(1, (Date.now() - state.anSpend[0][0]) / 3600e3);
     const rate = Math.max(150, state.anSpend.reduce((x, [, p]) => x + p, 0) / hrs || 350);
     const doneN = anEncs.filter((c) => reached(c, want)).length;
-    const perBoss = want === AN_STEPS[0] ? 320 : 1500;
-    const left = anEncs.reduce((x, c) => x + (reached(c, want) ? 0 : perBoss * (state.an[c.enc]?.part ? 0.5 : 1)), 0);
+    const left = anEncs.reduce((x, c) => x + (reached(c, want) ? 0 : (reached(c, AN_STEPS[0]) ? 0 : 320) + 1500 * (state.an[c.enc]?.part ? 0.6 : 1)), 0);
     out.seed = { done: doneN, total: anEncs.length, want, eta: doneN < anEncs.length ? Date.now() + Math.round(left / rate * 3600e3) : null };
   }
 
