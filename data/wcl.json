@@ -1,5 +1,5 @@
 {
- "updated": 1798478662,
+ "updated": 1798479000,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -13,7 +13,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798478663103,
+    "at": 1798479000939,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -1176,8 +1176,8 @@
       "capped": true
      },
      "week": {
-      "pulls": 313,
-      "kills": 272,
+      "pulls": 302,
+      "kills": 261,
       "wipes": 41,
       "avgKill": 171
      },
@@ -1551,10 +1551,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 349,
-      "kills": 270,
-      "wipes": 79,
-      "avgKill": 169
+      "pulls": 355,
+      "kills": 260,
+      "wipes": 95,
+      "avgKill": 170
      },
      "guild": {
       "pulls": 18,
@@ -1948,9 +1948,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 259,
-      "kills": 156,
-      "wipes": 103,
+      "pulls": 232,
+      "kills": 141,
+      "wipes": 91,
       "avgKill": 190
      },
      "guild": {
@@ -2440,10 +2440,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 305,
-      "kills": 243,
-      "wipes": 62,
-      "avgKill": 188
+      "pulls": 289,
+      "kills": 231,
+      "wipes": 58,
+      "avgKill": 186
      },
      "guild": {
       "pulls": 9,
@@ -2896,10 +2896,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 270,
-      "kills": 144,
-      "wipes": 126,
-      "avgKill": 207
+      "pulls": 257,
+      "kills": 132,
+      "wipes": 125,
+      "avgKill": 205
      },
      "guild": {
       "pulls": 5,
@@ -3371,10 +3371,10 @@
       "count": 214
      },
      "week": {
-      "pulls": 250,
-      "kills": 4,
-      "wipes": 246,
-      "avgKill": 499
+      "pulls": 336,
+      "kills": 3,
+      "wipes": 333,
+      "avgKill": 494
      },
      "guild": {
       "pulls": 0,
@@ -3385,7 +3385,7 @@
      "top": {
       "fights": 3,
       "pre": false,
-      "at": 1798391346321,
+      "at": 1798479011677,
       "comp": {
        "tanks": 1,
        "healers": 3,
@@ -3451,17 +3451,6 @@
         "hi": 303
        },
        {
-        "name": "Phase Explosion",
-        "school": "fire",
-        "icon": "spell_fel_elementaldevastation.jpg",
-        "id": 1296425,
-        "pct": 1.9,
-        "avg": 2217,
-        "max": 2843,
-        "lo": null,
-        "hi": null
-       },
-       {
         "name": "Mark of Doom",
         "school": "shadow",
         "icon": "ability_warlock_shadowfurytga.jpg",
@@ -3471,6 +3460,17 @@
         "max": 2784,
         "lo": 1768,
         "hi": 2784
+       },
+       {
+        "name": "Phase Explosion",
+        "school": "fire",
+        "icon": "spell_fel_elementaldevastation.jpg",
+        "id": 1296425,
+        "pct": 1.9,
+        "avg": 2217,
+        "max": 2843,
+        "lo": null,
+        "hi": null
        },
        {
         "name": "Melee (Enraged Felguard)",
@@ -4163,10 +4163,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 343,
-      "kills": 285,
-      "wipes": 58,
-      "avgKill": 191
+      "pulls": 334,
+      "kills": 278,
+      "wipes": 56,
+      "avgKill": 192
      },
      "guild": {
       "pulls": 15,
@@ -4566,10 +4566,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 742,
-      "kills": 44,
-      "wipes": 698,
-      "avgKill": 309
+      "pulls": 722,
+      "kills": 41,
+      "wipes": 681,
+      "avgKill": 311
      },
      "guild": {
       "pulls": 23,
@@ -5281,9 +5281,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 329,
-      "kills": 300,
-      "wipes": 29,
+      "pulls": 321,
+      "kills": 294,
+      "wipes": 27,
       "avgKill": 130
      },
      "guild": {
@@ -5806,7 +5806,7 @@
     "since": 1798038000000
    },
    "trash": {
-    "at": 1798478663103,
+    "at": 1798479000939,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -6760,9 +6760,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 406,
-      "kills": 336,
-      "wipes": 70,
+      "pulls": 411,
+      "kills": 338,
+      "wipes": 73,
       "avgKill": 173
      },
      "guild": {
@@ -7074,10 +7074,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 429,
+      "pulls": 449,
       "kills": 296,
-      "wipes": 133,
-      "avgKill": 196
+      "wipes": 153,
+      "avgKill": 195
      },
      "guild": {
       "pulls": 6,
@@ -7446,9 +7446,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 352,
-      "kills": 264,
-      "wipes": 88,
+      "pulls": 373,
+      "kills": 272,
+      "wipes": 101,
       "avgKill": 216
      },
      "guild": {
@@ -8130,10 +8130,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 289,
-      "kills": 244,
-      "wipes": 45,
-      "avgKill": 212
+      "pulls": 312,
+      "kills": 250,
+      "wipes": 62,
+      "avgKill": 213
      },
      "guild": {
       "pulls": 3,
@@ -8707,9 +8707,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 334,
-      "kills": 188,
-      "wipes": 146,
+      "pulls": 339,
+      "kills": 186,
+      "wipes": 153,
       "avgKill": 146
      },
      "guild": {
@@ -9365,10 +9365,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 290,
-      "kills": 143,
-      "wipes": 147,
-      "avgKill": 320
+      "pulls": 289,
+      "kills": 137,
+      "wipes": 152,
+      "avgKill": 314
      },
      "guild": {
       "pulls": 7,
@@ -10040,10 +10040,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 182,
-      "kills": 108,
-      "wipes": 74,
-      "avgKill": 189
+      "pulls": 195,
+      "kills": 107,
+      "wipes": 88,
+      "avgKill": 188
      },
      "guild": {
       "pulls": 2,
@@ -10616,9 +10616,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 350,
+      "pulls": 368,
       "kills": 292,
-      "wipes": 58,
+      "wipes": 76,
       "avgKill": 115
      },
      "guild": {
@@ -10952,10 +10952,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 370,
+      "pulls": 391,
       "kills": 284,
-      "wipes": 86,
-      "avgKill": 189
+      "wipes": 107,
+      "avgKill": 188
      },
      "guild": {
       "pulls": 5,
@@ -11262,9 +11262,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 518,
-      "kills": 248,
-      "wipes": 270,
+      "pulls": 535,
+      "kills": 243,
+      "wipes": 292,
       "avgKill": 197
      },
      "guild": {
@@ -11763,10 +11763,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 461,
+      "pulls": 459,
       "kills": 65,
-      "wipes": 396,
-      "avgKill": 259
+      "wipes": 394,
+      "avgKill": 257
      },
      "guild": {
       "pulls": 11,
@@ -12452,10 +12452,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 181,
-      "kills": 57,
-      "wipes": 124,
-      "avgKill": 234
+      "pulls": 202,
+      "kills": 58,
+      "wipes": 144,
+      "avgKill": 231
      },
      "guild": {
       "pulls": 2,
@@ -12829,10 +12829,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 211,
-      "kills": 48,
-      "wipes": 163,
-      "avgKill": 285
+      "pulls": 231,
+      "kills": 44,
+      "wipes": 187,
+      "avgKill": 280
      },
      "guild": {
       "pulls": 5,
@@ -13511,10 +13511,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 697,
-      "kills": 338,
-      "wipes": 359,
-      "avgKill": 522
+      "pulls": 705,
+      "kills": 327,
+      "wipes": 378,
+      "avgKill": 525
      },
      "guild": {
       "pulls": 3,
@@ -14236,13 +14236,13 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 160.39,
-  "resetIn": 116
+  "left": 199.20000000000005,
+  "resetIn": 3514
  },
  "an": {
   "3337": 1798385826303,
   "3338": 1798385829706,
-  "3339": 1798385843686,
+  "3339": 1798479086506,
   "3340": 1798409531309,
   "3341": 1798409536714,
   "3342": 1798471366661,
@@ -14258,9 +14258,9 @@
   "3485": 1798475280955,
   "3486": 1798291591480,
   "3487": 1798291612413,
-  "3488": 1798291628288,
+  "3488": 1798479070440,
   "3489": 1798291596540,
-  "3490": 1798475287250,
+  "3490": 1798479038876,
   "3491": 1798310922559,
   "251084": 1798471450092
  },
@@ -14283,16 +14283,16 @@
   "3485": 20,
   "3486": 3,
   "3487": 3,
-  "3488": 0,
+  "3488": 3,
   "3489": 3,
-  "3490": 0,
+  "3490": 3,
   "3491": 3,
   "251084": 3
  },
  "anCost": {
   "3337": 653,
   "3338": 441,
-  "3339": 170,
+  "3339": 285,
   "3340": 833,
   "3341": 395,
   "3342": 2853,
@@ -14308,18 +14308,18 @@
   "3485": 369,
   "3486": 408,
   "3487": 358,
-  "3488": 56,
+  "3488": 337,
   "3489": 356,
-  "3490": 102,
+  "3490": 345,
   "3491": 1238,
   "251084": 372
  },
  "anWant": 3,
  "seed": {
-  "done": 19,
+  "done": 21,
   "total": 23,
   "want": 3,
-  "eta": 1798491665587
+  "eta": 1798483226135
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
@@ -14480,7 +14480,7 @@
  },
  "range": {
   "from": 1796774400000,
-  "to": 1798478663103
+  "to": 1798479000939
  },
  "sync": [
   {
@@ -14512,17 +14512,17 @@
    "total": 3,
    "at": null,
    "state": "queue",
-   "next": 1798479420000,
+   "next": 1798482514939,
    "every": 1800000,
    "note": "pulls logged since Wednesday reset"
   },
   {
    "id": "boss",
    "name": "Boss details",
-   "done": 114,
+   "done": 115,
    "total": 115,
-   "at": 1798458809690,
-   "state": "queue",
+   "at": 1798479011677,
+   "state": "ok",
    "next": 1798479420000,
    "every": 86400000,
    "note": "top kill, ability timeline, trash, deadliest abilities"
@@ -14530,21 +14530,21 @@
   {
    "id": "antop",
    "name": "Analyze: top parses",
-   "done": 19,
+   "done": 21,
    "total": 23,
-   "at": 1798475287250,
-   "state": "queue",
-   "next": 1798479420000,
+   "at": 1798479086506,
+   "state": "run",
+   "next": 1798482514939,
    "every": 86400000,
    "note": "top 3 per spec",
-   "eta": 1798491665587
+   "eta": 1798483226135
   },
   {
    "id": "anguild",
    "name": "Analyze: Sonder parses",
    "done": 23,
    "total": 23,
-   "at": 1798475205727,
+   "at": 1798479071075,
    "state": "ok",
    "next": 1798479420000,
    "every": 3000000,
