@@ -47,7 +47,11 @@ async function gql(query, variables = {}) {
   const j = await r.json();
   const rl = j.data?.rateLimitData;
   if (rl) budget = { limit: rl.limitPerHour, left: rl.limitPerHour - rl.pointsSpentThisHour, resetIn: rl.pointsResetIn };
-  if (j.errors) throw new Error(JSON.stringify(j.errors).slice(0, 300));
+  if (j.errors) {
+    const msg = JSON.stringify(j.errors);
+    if (msg.includes("database points")) budget.left = 0; // out of points: stop spending this run
+    throw new Error(msg.slice(0, 300));
+  }
   return j.data;
 }
 const canSpend = (keep = RESERVE) => budget.left > keep;
@@ -1149,7 +1153,7 @@ function syncStatus(state, encs, ctx, wipeRefs, seed, now) {
   const out = [
     row("guild", "Sonder logs", { done: state.guild?.at && now - state.guild.at < 90 * 60e3 ? 1 : 0, total: 1, at: state.guild?.at ?? null, oldest: state.guild?.at ?? Infinity }, 50 * 60e3, { note: `${state.guild?.reports ?? 0} reports, kills and wipes per boss` }),
     row("kills", "Kill counts", part(state.kills, encs, () => 6 * 3600e3), 6 * 3600e3, { note: "total kills logged per boss" }),
-    row("week", "Wipe rates", part(state.sampleAt, zones, () => 90 * 60e3), 30 * 60e3, { note: "pulls logged in the last 7 days" }),
+    row("week", "Wipe rates", part(Object.fromEntries(Object.entries(state.sampleAt ?? {}).map(([k, v]) => [k, { at: v }])), zones, () => 90 * 60e3), 30 * 60e3, { note: "pulls logged in the last 7 days" }),
     row("boss", "Boss details", sum, DAY, { note: "top kill, ability timeline, trash, deadliest abilities" }),
     row("antop", "Analyze: top parses", { done: seed?.done ?? 0, total: seed?.total ?? anEncs.length, at: Math.max(0, ...anEncs.map((c) => state.an?.[c.enc]?.at ?? 0)) || null, oldest: Math.min(...anEncs.map((c) => state.an?.[c.enc]?.at ?? Infinity)) }, DAY, { note: seed ? `top ${seed.want} per spec` : "", eta: seed?.eta ?? null }),
     row("anguild", "Analyze: Sonder parses", { done: anEncs.length - pend.length, total: anEncs.length, at: Math.max(0, ...gAts) || null, oldest: Math.min(...gAts.filter(Boolean), Infinity) }, 50 * 60e3, { note: pend.length ? `${pend.length} bosses have new guild kills to read` : "best parse per player and spec" }),
