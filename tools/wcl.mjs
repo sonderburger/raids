@@ -783,8 +783,8 @@ async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
   for (const [k, sp] of Object.entries(specs)) {
     const usedIds = new Set([...sp.top, ...sp.guild].flatMap((p) => p.casts.map((x) => x[1])));
     sp.abilities = Object.fromEntries(Object.entries(sp.abilities).filter(([id]) => usedIds.has(+id)));
-    fs.writeFileSync(anFile(enc, k), JSON.stringify({ top: sp.top, guild: sp.guild, abilities: sp.abilities, trinkets: sp.trinkets, count: sp.count ?? null }));
-    index.specs[k] = { cls: sp.cls, spec: sp.spec, role: sp.role, top: sp.top.length, guild: sp.guild.map((g) => ({ name: g.name, pct: g.pct ?? null, amount: g.amount ?? null })) };
+    fs.writeFileSync(anFile(enc, k), JSON.stringify({ top: sp.top, guild: sp.guild, abilities: sp.abilities, trinkets: sp.trinkets, count: sp.count ?? null, ranked: sp.ranked ?? null }));
+    index.specs[k] = { cls: sp.cls, spec: sp.spec, role: sp.role, top: sp.top.length, ranked: sp.ranked ?? null, guild: sp.guild.map((g) => ({ name: g.name, pct: g.pct ?? null, amount: g.amount ?? null })) };
   }
   fs.writeFileSync(`${DIR}/an/${enc}.json`, JSON.stringify(index));
   // which trinket or weapon a spell comes from: an item every caster has equipped and most wearers use
@@ -804,7 +804,7 @@ async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
     if (gears.length >= 2 && common.length === 1) { itemMap[id] = common[0]; itemMulti[id] = gears.cls.size > 1 ? 1 : 0; }
     else { const hit = gears.length <= 2 && gears[0].find((g) => g[2] <= 13 && g[1] && g[1] === icon[id]); if (hit) { itemMap[id] = hit[0]; itemMulti[id] = 1; } }
   }
-  const full = Object.values(specs).every((sp) => sp.top.length >= Math.min(want, sp.ranked ?? 0));
+  const full = Object.values(specs).every((sp) => sp.top.length >= Math.min(want, sp.ranked ?? want));
   return { cut: cut || !full };
 }
 
@@ -993,6 +993,14 @@ async function main() {
   if (guild) {
     for (const [e, v] of Object.entries(state.an)) if (v.v !== 2) delete state.an[e];
     const anEncs = encs.filter((c) => state.top[c.enc]?.fights);
+    // how far each boss really got, from what's on disk
+    const level = (enc) => {
+      const idx = load(`${DIR}/an/${enc}.json`, null);
+      if (idx?.v !== 2 || !Object.keys(idx.specs).length) return 0;
+      for (const L of [...AN_STEPS].reverse()) if (Object.values(idx.specs).every((m) => m.top >= Math.min(L, m.ranked ?? L))) return L;
+      return 0;
+    };
+    for (const c of anEncs) if (state.an[c.enc]) state.an[c.enc].n = level(c.enc);
     const reached = (c, n) => (state.an[c.enc]?.n ?? 0) >= n && (!state.an[c.enc].part || state.an[c.enc].n >= AN_STEPS[1]);
     const filled = anEncs.length && anEncs.every((c) => reached(c, AN_STEPS[0]));
     const want = filled ? AN_STEPS[1] : AN_STEPS[0];
@@ -1027,7 +1035,7 @@ async function main() {
         classes ??= (await gql("{gameData{classes{name specs{name slug}}}}")).gameData.classes;
         const a = (state.an[c.enc] ??= { v: 2 });
         const r = await analyze(c, guild.id, a, want, classes, kcache);
-        a.at = Date.now(); a.part = r.cut; a.n = r.cut ? (a.n ?? 0) : want;
+        a.at = Date.now(); a.part = r.cut; a.n = level(c.enc);
         a.cost = Math.round((a.cost ?? 0) + before - budget.left);
         spent += before - budget.left;
       } catch (e) { note(`analyze ${c.enc}`, e); }
