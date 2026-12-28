@@ -760,7 +760,7 @@ async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
     } catch (e) { note(`analyze rank ${enc}`, e); continue; }
     const seen = new Set(), target = [];
     for (const x of list) { if (seen.has(x.report.code)) continue; seen.add(x.report.code); target.push(x); if (target.length >= want) break; }
-    sp.ranked = seen.size;
+    sp.ranked = new Set(list.map((x) => x.report.code)).size;
     const next = [];
     for (const x of target) {
       const have = sp.top.find((t) => t.code === x.report.code && t.fight === x.report.fightID && t.name === x.name);
