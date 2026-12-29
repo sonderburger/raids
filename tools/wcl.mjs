@@ -704,7 +704,8 @@ async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
     specs[specKey(cl.name, sp.slug)] ??= { cls: cl.name, spec: sp.slug, role };
   }
   for (const sp of Object.values(specs)) { sp.top ??= []; sp.guild ??= []; sp.abilities ??= {}; sp.trinkets ??= {}; }
-  if (st.gv !== 2) { st.best = {}; st.seen = []; st.gAt = 0; st.gv = 2; }
+  if (st.gv !== 2 && st.gv !== 3) { st.best = {}; st.seen = []; st.gAt = 0; }
+  if (st.gv !== 3) { st.seen = []; st.gAt = 0; st.gv = 3; }
 
   // guild: each player's best parse per spec, from guild kills not looked at yet
   if (guildOnly || now() - (st.gAt ?? 0) > DAY) {
@@ -725,7 +726,13 @@ async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
           if (!cur || pct > cur.pct || (pct === cur.pct && amount > cur.amount)) st.best[id] = { name: ch.name, key, role, pct, amount, rank: ch.rank ?? null, of: ch.outOf ?? null, metric: role === "healers" ? "hps" : "dps", code, fight: fr.fightID, when: t };
         }
         for (const fid of f) st.seen.push(`${code}:${fid}`);
-      } catch (e) { if (!quiet(e)) note(`analyze guild ${enc}`, e); for (const fid of f) st.seen.push(`${code}:${fid}`); }
+      } catch (e) {
+        if (!quiet(e)) note(`analyze guild ${enc}`, e);
+        // try again next run; a report that keeps failing (deleted, private) is skipped after 3 tries
+        st.fail ??= {};
+        if ((st.fail[code] = (st.fail[code] ?? 0) + 1) >= 3) for (const fid of f) st.seen.push(`${code}:${fid}`);
+        cut = true; break;
+      }
     }
     if (!cut) st.gAt = now();
   }
@@ -1022,7 +1029,7 @@ async function main() {
     const want = AN_STEPS[1];
     const filling = anEncs.some((c) => (state.an[c.enc]?.n ?? 0) < AN_STEPS[1]);
     // while bosses are still filling, the daily refresh of finished ones waits
-    const due = (c) => { const a = state.an[c.enc]; return !a || a.part || a.gv !== 2 || (a.n ?? 0) < wantOf(c) || (!filling && Date.now() - a.at > DAY); };
+    const due = (c) => { const a = state.an[c.enc]; return !a || a.part || a.gv !== 3 || (a.n ?? 0) < wantOf(c) || (!filling && Date.now() - a.at > DAY); };
     const kcache = {};
     let classes = null, spent = 0;
     const rk = (c) => [state.an[c.enc]?.part ? 0 : 1, state.an[c.enc]?.n ?? 0, state.an[c.enc]?.at ?? 0, ["hyjal", "ony", "bd"].indexOf(c.key), c.z.encounters.findIndex((e) => e.id === c.enc)];
@@ -1034,7 +1041,7 @@ async function main() {
       try {
         for (const c of anEncs) {
           const a = state.an[c.enc];
-          if (!a || a.gv !== 2) continue;
+          if (!a || (a.gv !== 2 && a.gv !== 3)) continue;
           const kills = await guildKills(guild.id, c.z.id, kcache);
           if (!kills.some((k) => k[0] === c.enc && !(a.seen ?? []).includes(`${k[1]}:${k[2]}`))) continue;
           pend.push(c.enc);
