@@ -1,5 +1,5 @@
 {
- "updated": 1798512609,
+ "updated": 1798513143,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -10,10 +10,10 @@
    "zone": "Barrow Deeps",
    "sample": {
     "reports": 400,
-    "since": 1797907810708
+    "since": 1797908344533
    },
    "trash": {
-    "at": 1798512610708,
+    "at": 1798513144533,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -1176,8 +1176,8 @@
       "capped": true
      },
      "week": {
-      "pulls": 294,
-      "kills": 255,
+      "pulls": 296,
+      "kills": 257,
       "wipes": 39,
       "avgKill": 172
      },
@@ -1551,9 +1551,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 361,
-      "kills": 265,
-      "wipes": 96,
+      "pulls": 352,
+      "kills": 259,
+      "wipes": 93,
       "avgKill": 171
      },
      "guild": {
@@ -1948,9 +1948,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 236,
-      "kills": 143,
-      "wipes": 93,
+      "pulls": 230,
+      "kills": 141,
+      "wipes": 89,
       "avgKill": 189
      },
      "guild": {
@@ -2440,10 +2440,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 274,
+      "pulls": 272,
       "kills": 230,
-      "wipes": 44,
-      "avgKill": 183
+      "wipes": 42,
+      "avgKill": 184
      },
      "guild": {
       "pulls": 9,
@@ -2896,9 +2896,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 253,
-      "kills": 139,
-      "wipes": 114,
+      "pulls": 246,
+      "kills": 134,
+      "wipes": 112,
       "avgKill": 209
      },
      "guild": {
@@ -3365,9 +3365,9 @@
       "count": 258
      },
      "week": {
-      "pulls": 274,
+      "pulls": 178,
       "kills": 1,
-      "wipes": 273,
+      "wipes": 177,
       "avgKill": 502
      },
      "guild": {
@@ -4158,9 +4158,9 @@
      },
      "week": {
       "pulls": 339,
-      "kills": 276,
-      "wipes": 63,
-      "avgKill": 197
+      "kills": 275,
+      "wipes": 64,
+      "avgKill": 196
      },
      "guild": {
       "pulls": 15,
@@ -4560,10 +4560,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 707,
-      "kills": 46,
-      "wipes": 661,
-      "avgKill": 305
+      "pulls": 693,
+      "kills": 45,
+      "wipes": 648,
+      "avgKill": 307
      },
      "guild": {
       "pulls": 23,
@@ -5275,10 +5275,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 330,
-      "kills": 306,
-      "wipes": 24,
-      "avgKill": 132
+      "pulls": 325,
+      "kills": 303,
+      "wipes": 22,
+      "avgKill": 133
      },
      "guild": {
       "pulls": 20,
@@ -5797,10 +5797,10 @@
    "zone": "Hyjal Summit",
    "sample": {
     "reports": 400,
-    "since": 1797907810708
+    "since": 1797908344533
    },
    "trash": {
-    "at": 1798512610708,
+    "at": 1798513144533,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -13433,7 +13433,7 @@
    "zone": "Onyxia",
    "sample": {
     "reports": 400,
-    "since": 1797907810708
+    "since": 1797908344533
    },
    "trash": {
     "at": 1797263559575,
@@ -14230,8 +14230,8 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 58.60000000000002,
-  "resetIn": 3451
+  "left": 27.600000000000023,
+  "resetIn": 3064
  },
  "an": {
   "3337": 1798512719469,
@@ -14313,7 +14313,7 @@
   "done": 1,
   "total": 23,
   "want": 20,
-  "eta": 1798741082032
+  "eta": 1798745764319
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
@@ -14474,7 +14474,7 @@
  },
  "range": {
   "from": 1796774400000,
-  "to": 1798512610708
+  "to": 1798513144533
  },
  "sync": [
   {
@@ -14504,7 +14504,7 @@
    "name": "Wipe rates",
    "done": 3,
    "total": 3,
-   "at": 1798512610708,
+   "at": 1798513144533,
    "state": "ok",
    "next": 1798514410708,
    "every": 1800000,
@@ -14528,10 +14528,10 @@
    "total": 23,
    "at": 1798512760458,
    "state": "run",
-   "next": 1798516061708,
+   "next": 1798516208533,
    "every": 86400000,
    "note": "top 20 per spec",
-   "eta": 1798741082032
+   "eta": 1798745764319
   },
   {
    "id": "anguild",
