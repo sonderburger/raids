@@ -43,6 +43,7 @@ async function gql(query, variables = {}) {
     headers: { Authorization: "Bearer " + TOKEN, "Content-Type": "application/json" },
     body: JSON.stringify({ query: query.replace("{", "{rateLimitData{limitPerHour pointsSpentThisHour pointsResetIn} "), variables }),
   });
+  if (r.status === 429) budget.left = 0;
   if (!r.ok) throw new Error(`${r.status} ${(await r.text()).slice(0, 200)}`);
   const j = await r.json();
   const rl = j.data?.rateLimitData;
@@ -882,7 +883,7 @@ async function main() {
   delete state.zones;
   const out = { updated: Math.floor(Date.now() / 1000), guild: null, raids: {}, errors, budget: null };
   if (!id || !secret) { note("keys", "WCL_CLIENT_ID or WCL_CLIENT_SECRET is empty in the workflow"); return { out, state }; }
-  TOKEN = await token();
+  try { TOKEN = await token(); } catch (e) { if (String(e.message).startsWith("429")) { console.log("rate limited, skipping run"); process.exit(0); } throw e; }
 
   const zl = (await gql("{worldData{zones{id name encounters{id name}}}}")).worldData.zones ?? [];
   const zones = {};
@@ -942,7 +943,7 @@ async function main() {
 
   for (const c of encs.filter((c) => stale(state.kills, c.enc, 6 * 3600e3)).sort(oldest(state.kills))) {
     if (!canSpend(budget.limit * 0.6)) break;
-    try { const k = await rankedKills(c.enc); if (k) state.kills[c.enc] = k; } catch (e) { note(`kills ${c.enc}`, e); if (String(e.message).includes("database points")) break; }
+    try { const k = await rankedKills(c.enc); if (k) state.kills[c.enc] = k; } catch (e) { note(`kills ${c.enc}`, e); if (/database points|^429/.test(String(e.message))) break; }
   }
 
   const wipeRefs = (zid, enc) => Object.entries(state.sample[zid] ?? {}).flatMap(([code, v]) => v.f.filter((f) => f[0] === enc && !f[1]).map((f) => [code, f[2], f[3]])).sort((a, b) => b[2] - a[2]);
@@ -956,7 +957,7 @@ async function main() {
         state.top[c.enc] = (await topKills(c.enc)) ?? { at: now, fights: 0 };
         if (!isPre(state.top[c.enc])) { delete state.typ?.[c.enc]; delete state.logtl?.[c.enc]; delete state.trash?.[c.enc]; }
       }
-    } catch (e) { note(`top ${c.enc}`, e); if (String(e.message).includes("database points")) break; }
+    } catch (e) { note(`top ${c.enc}`, e); if (/database points|^429/.test(String(e.message))) break; }
   }
   state.typ ??= {};
   for (const c of encs.filter((c) => state.top[c.enc]?.from?.length && (stale(state.typ, c.enc, 3 * DAY) || (FORMS[c.enc] && !state.typ[c.enc]?.phases?.some((p) => p.forms) && now - (state.typ[c.enc]?.at ?? 0) > 3600e3))).sort(oldest(state.typ))) {
