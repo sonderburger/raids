@@ -632,7 +632,7 @@ async function logTimeline(enc, refs, dmgRows, extra = []) {
 }
 
 const AN_STEPS = [3, 20];
-const AN_KEEP = 200;
+const AN_KEEP = 60;
 
 function presses(events, src, t0, ab, used) {
   const open = {}, out = [];
@@ -905,7 +905,7 @@ async function main() {
   for (const c of Object.values(ctx)) {
     const sm = (state.sample[c.z.id] ??= {});
     const wk = now - 7 * DAY;
-    for (let page = 1; page <= 2 && canSpend(120); page++) {
+    for (let page = 1; page <= 2 && canSpend(40); page++) {
       try {
         const r = (await gql(REPORTS({ args: "", use: "", vars: {} }), { z: c.z.id, p: page, s: wk, e: now })).reportData.reports;
         for (const rep of r.data) sm[rep.code] = { t: rep.startTime, f: (rep.fights ?? []).filter((f) => c.encIds.has(f.encounterID)).map((f) => [f.encounterID, f.kill ? 1 : 0, f.id, rep.startTime + f.startTime, Math.round((f.endTime - f.startTime) / 1000)]) };
@@ -1050,7 +1050,7 @@ async function main() {
       if (ok) state.anGuildSeen = state.guild.at;
     }
     for (const c of anEncs.filter(due).sort(cmp)) {
-      if (!canSpend(AN_KEEP + 40)) break;
+      if (!canSpend(AN_KEEP + 20)) break;
       const before = budget.left;
       try {
         classes ??= (await gql("{gameData{classes{name specs{name slug}}}}")).gameData.classes;
