@@ -1,5 +1,5 @@
 {
- "updated": 1798559504,
+ "updated": 1798563091,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -10,10 +10,10 @@
    "zone": "Barrow Deeps",
    "sample": {
     "reports": 400,
-    "since": 1797954705852
+    "since": 1797958292849
    },
    "trash": {
-    "at": 1798559505852,
+    "at": 1798563092849,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -5779,10 +5779,10 @@
    "zone": "Hyjal Summit",
    "sample": {
     "reports": 400,
-    "since": 1797954705852
+    "since": 1797958292849
    },
    "trash": {
-    "at": 1798559505852,
+    "at": 1798563092849,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -13434,7 +13434,7 @@
    "zone": "Onyxia",
    "sample": {
     "reports": 400,
-    "since": 1797954705852
+    "since": 1797958292849
    },
    "trash": {
     "at": 1797263559575,
@@ -14229,12 +14229,12 @@
   }
  },
  "errors": [
-  "analyze rank 3345: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":124}],\"path\":[\"worldData\",\"encounter\",\"characterRankings\"]}]"
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]"
  ],
  "budget": {
   "limit": 1000,
   "left": 0,
-  "resetIn": 3475
+  "resetIn": 13
  },
  "an": {
   "3337": 1798512719469,
@@ -14316,7 +14316,7 @@
   "done": 4,
   "total": 23,
   "want": 20,
-  "eta": 1798863901187
+  "eta": 1798864926880
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
@@ -14487,7 +14487,7 @@
    "total": 1,
    "at": 1798559505852,
    "state": "ok",
-   "next": 1798562505852,
+   "next": 1798564020000,
    "every": 3000000,
    "note": "17 reports, kills and wipes per boss"
   },
@@ -14498,7 +14498,7 @@
    "total": 23,
    "at": 1798559578260,
    "state": "ok",
-   "next": 1798563233468,
+   "next": 1798564020000,
    "every": 21600000,
    "note": "total kills logged per boss"
   },
@@ -14509,7 +14509,7 @@
    "total": 3,
    "at": 1798559505852,
    "state": "ok",
-   "next": 1798561305852,
+   "next": 1798564020000,
    "every": 1800000,
    "note": "pulls logged in the last 7 days"
   },
@@ -14520,7 +14520,7 @@
    "total": 115,
    "at": 1798549146361,
    "state": "ok",
-   "next": 1798560420000,
+   "next": 1798564020000,
    "every": 86400000,
    "note": "top kill, ability timeline, trash, deadliest abilities"
   },
@@ -14530,11 +14530,11 @@
    "done": 4,
    "total": 23,
    "at": 1798559630082,
-   "state": "run",
-   "next": 1798562980852,
+   "state": "queue",
+   "next": 1798564020000,
    "every": 86400000,
    "note": "top 20 per spec",
-   "eta": 1798863901187
+   "eta": 1798864926880
   },
   {
    "id": "anguild",
@@ -14543,7 +14543,7 @@
    "total": 23,
    "at": 1798530867402,
    "state": "ok",
-   "next": 1798560420000,
+   "next": 1798564020000,
    "every": 3000000,
    "note": "best parse per player and spec"
   },
