@@ -1,5 +1,5 @@
 {
- "updated": 1798513143,
+ "updated": 1798513247,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -10,10 +10,10 @@
    "zone": "Barrow Deeps",
    "sample": {
     "reports": 400,
-    "since": 1797908344533
+    "since": 1797908447936
    },
    "trash": {
-    "at": 1798513144533,
+    "at": 1798513247936,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -5797,10 +5797,10 @@
    "zone": "Hyjal Summit",
    "sample": {
     "reports": 400,
-    "since": 1797908344533
+    "since": 1797908447936
    },
    "trash": {
-    "at": 1798513144533,
+    "at": 1798513247936,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -13433,7 +13433,7 @@
    "zone": "Onyxia",
    "sample": {
     "reports": 400,
-    "since": 1797908344533
+    "since": 1797908447936
    },
    "trash": {
     "at": 1797263559575,
@@ -14227,11 +14227,13 @@
    }
   }
  },
- "errors": [],
+ "errors": [
+  "analyze guild pass: 429 {\"status\":429,\"error\":\"Too many requests. The owner of this API key can subscribe on Patreon to increase their request limit.\"}"
+ ],
  "budget": {
   "limit": 1000,
-  "left": 27.600000000000023,
-  "resetIn": 3064
+  "left": 0.6000000000000227,
+  "resetIn": 2963
  },
  "an": {
   "3337": 1798512719469,
@@ -14313,7 +14315,7 @@
   "done": 1,
   "total": 23,
   "want": 20,
-  "eta": 1798745764319
+  "eta": 1798746991985
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
@@ -14528,10 +14530,10 @@
    "total": 23,
    "at": 1798512760458,
    "state": "run",
-   "next": 1798516208533,
+   "next": 1798516210936,
    "every": 86400000,
    "note": "top 20 per spec",
-   "eta": 1798745764319
+   "eta": 1798746991985
   },
   {
    "id": "anguild",
