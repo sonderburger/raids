@@ -1041,7 +1041,8 @@ async function main() {
       let ok = true;
       const pend = [];
       try {
-        for (const c of anEncs) {
+        const nb = (c) => Object.keys(state.an[c.enc]?.best ?? {}).length;
+        for (const c of [...anEncs].sort((x, y) => nb(x) - nb(y))) {
           const a = state.an[c.enc];
           if (!a || (a.gv !== 2 && a.gv !== 3)) continue;
           const kills = await guildKills(guild.id, c.z.id, kcache);
