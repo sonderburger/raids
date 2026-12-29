@@ -1057,7 +1057,9 @@ async function main() {
       state.anGuildPending = pend;
       if (ok) state.anGuildSeen = state.guild.at;
     }
-    for (const c of anEncs.filter(due).sort(cmp)) {
+    // the top-20 fill waits until every boss has re-read Sonder's kills
+    const rereadLeft = anEncs.some((c) => state.an[c.enc] && state.an[c.enc].gv !== 3);
+    for (const c of rereadLeft ? [] : anEncs.filter(due).sort(cmp)) {
       if (!canSpend(AN_KEEP + 20)) break;
       const before = budget.left;
       try {
