@@ -1035,7 +1035,8 @@ async function main() {
     const rk = (c) => [state.an[c.enc]?.part ? 0 : 1, state.an[c.enc]?.n ?? 0, state.an[c.enc]?.at ?? 0, ["hyjal", "ony", "bd"].indexOf(c.key), c.z.encounters.findIndex((e) => e.id === c.enc)];
     const cmp = (x, y) => { const a = rk(x), b = rk(y); for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return a[i] - b[i]; return 0; };
     // new guild kills first: cheap, and they shouldn't wait on the daily top refresh
-    if (state.guild.at && state.anGuildSeen !== state.guild.at) {
+    const reread = anEncs.some((c) => state.an[c.enc] && state.an[c.enc].gv !== 3);
+    if (state.guild.at && (state.anGuildSeen !== state.guild.at || reread)) {
       let ok = true;
       const pend = [];
       try {
@@ -1043,7 +1044,7 @@ async function main() {
           const a = state.an[c.enc];
           if (!a || (a.gv !== 2 && a.gv !== 3)) continue;
           const kills = await guildKills(guild.id, c.z.id, kcache);
-          if (!kills.some((k) => k[0] === c.enc && !(a.seen ?? []).includes(`${k[1]}:${k[2]}`))) continue;
+          if (a.gv === 3 && !kills.some((k) => k[0] === c.enc && !(a.seen ?? []).includes(`${k[1]}:${k[2]}`))) continue;
           pend.push(c.enc);
           if (!ok || !canSpend(AN_KEEP + 20)) { ok = false; continue; }
           classes ??= (await gql("{gameData{classes{name specs{name slug}}}}")).gameData.classes;
