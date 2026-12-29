@@ -1,5 +1,5 @@
 {
- "updated": 1798518746,
+ "updated": 1798519010,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -10,10 +10,10 @@
    "zone": "Barrow Deeps",
    "sample": {
     "reports": 400,
-    "since": 1797913947681
+    "since": 1797914211285
    },
    "trash": {
-    "at": 1798518747681,
+    "at": 1798519011285,
     "reports": 8,
     "mobs": {
      "Forlorn Sentinel": {
@@ -5797,10 +5797,10 @@
    "zone": "Hyjal Summit",
    "sample": {
     "reports": 400,
-    "since": 1797913947681
+    "since": 1797914211285
    },
    "trash": {
-    "at": 1798518747681,
+    "at": 1798519011285,
     "reports": 8,
     "mobs": {
      "Mistborn Ravager": {
@@ -13433,7 +13433,7 @@
    "zone": "Onyxia",
    "sample": {
     "reports": 400,
-    "since": 1797913947681
+    "since": 1797914211285
    },
    "trash": {
     "at": 1797263559575,
@@ -14228,13 +14228,13 @@
   }
  },
  "errors": [
-  "analyze guild 3491: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
   "analyze guild pass: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]"
  ],
  "budget": {
   "limit": 1000,
   "left": 0,
-  "resetIn": 3533
+  "resetIn": 3336
  },
  "an": {
   "3337": 1798512719469,
@@ -14316,7 +14316,7 @@
   "done": 1,
   "total": 23,
   "want": 20,
-  "eta": 1798775426230
+  "eta": 1798778330843
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
@@ -14498,7 +14498,7 @@
    "total": 23,
    "at": 1798518811612,
    "state": "run",
-   "next": 1798522280681,
+   "next": 1798522347285,
    "every": 21600000,
    "note": "total kills logged per boss"
   },
@@ -14531,21 +14531,21 @@
    "total": 23,
    "at": 1798512760458,
    "state": "queue",
-   "next": 1798522280681,
+   "next": 1798522347285,
    "every": 86400000,
    "note": "top 20 per spec",
-   "eta": 1798775426230
+   "eta": 1798778330843
   },
   {
    "id": "anguild",
    "name": "Analyze: Sonder parses",
-   "done": 14,
+   "done": 23,
    "total": 23,
    "at": 1798512719473,
-   "state": "queue",
-   "next": 1798522280681,
+   "state": "ok",
+   "next": 1798519020000,
    "every": 3000000,
-   "note": "9 bosses have new guild kills to read"
+   "note": "best parse per player and spec"
   },
   {
    "id": "talents",
