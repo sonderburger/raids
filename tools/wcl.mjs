@@ -1100,6 +1100,25 @@ async function main() {
     out.seed = { done: doneN, total: anEncs.length, want, eta: doneN < anEncs.length ? Date.now() + Math.round(left / rate * 3600e3) : null };
   }
 
+  // who is actually in the guild: pugs in Sonder's raids show up in the guild parses, so look each name up once a week
+  state.members ??= {};
+  const gid = out.guild?.id;
+  if (gid) {
+    const names = new Set();
+    for (const a of Object.values(state.an ?? {})) for (const b of Object.values(a.best ?? {})) names.add(b.name);
+    const stale = [...names].filter((n) => !state.members[n] || now - state.members[n].at > 7 * DAY);
+    for (let i = 0; i < stale.length && canSpend(40); i += 25) {
+      const chunk = stale.slice(i, i + 25);
+      try {
+        const d = await gql("{characterData{" + chunk.map((n, j) => `c${j}:character(name:${JSON.stringify(n)},serverSlug:"${GUILD.server}",serverRegion:"${GUILD.region}"){guilds{id}}`).join(" ") + "}}");
+        chunk.forEach((n, j) => { const c = d.characterData[`c${j}`]; state.members[n] = { g: !!c?.guilds?.some((x) => x.id === gid), at: now }; });
+      } catch (e) { note("members", e); break; }
+    }
+    const inG = [], outG = [];
+    for (const n of names) if (state.members[n]) (state.members[n].g ? inG : outG).push(n);
+    fs.writeFileSync(`${DIR}/roster.json`, JSON.stringify({ at: now, in: inG.sort(), out: outG.sort() }));
+  }
+
   const want = load("data/spell-ids.json", []).filter((x) => !(x in state.icons));
   for (let i = 0; i < want.length && canSpend(); i += 40) {
     const chunk = want.slice(i, i + 40);
