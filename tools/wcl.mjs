@@ -688,6 +688,7 @@ function procSpans(events, t0, end, pressed) {
   return out.sort((x, y) => x[1] - y[1]).slice(0, 800);
 }
 
+const PROC_COST = [];
 async function fillProcs(entries, sp) {
   const byFight = {};
   for (const p of entries) if (!p.procs && p.src != null) (byFight[`${p.code}:${p.fight}`] ??= []).push(p);
@@ -696,6 +697,7 @@ async function fillProcs(entries, sp) {
     if (!canSpend(AN_KEEP)) return false;
     const [code, fid] = [ref.split(":")[0], +ref.split(":")[1]];
     const srcs = [...new Set(list.map((p) => p.src))];
+    const b0 = budget.left;
     try {
       const r = (await gql(`query($c:String,$f:[Int]){reportData{report(code:$c){fights(fightIDs:$f){startTime endTime} masterData{abilities{gameID name icon}} ${srcs.map((x) => `p${x}:events(fightIDs:$f,dataType:Buffs,sourceID:${x},targetID:${x},limit:5000){data}`).join(" ")}}}}`, { c: code, f: [fid] })).reportData.report;
       const f = r.fights[0], ab = Object.fromEntries((r.masterData.abilities ?? []).map((a) => [a.gameID, [a.name, a.icon]]));
@@ -704,6 +706,7 @@ async function fillProcs(entries, sp) {
         for (const [id] of p.procs) if (ab[id]) sp.abilities[id] = ab[id];
       }
       n++;
+      PROC_COST.push(b0 - budget.left);
     } catch (e) {
       if (/database points|^429/.test(String(e.message))) return false;
       if (!quiet(e)) note("procs", e);
@@ -1127,6 +1130,7 @@ async function main() {
       }
     };
     await procPass("procs-guild", "pg");
+    await procPass("procs", "pv");
     // the top-20 fill waits until every boss has re-read Sonder's kills
     const rereadLeft = anEncs.some((c) => state.an[c.enc] && state.an[c.enc].gv !== 3);
     for (const c of rereadLeft ? [] : anEncs.filter(due).sort(cmp)) {
@@ -1141,7 +1145,18 @@ async function main() {
         spent += before - budget.left;
       } catch (e) { note(`analyze ${c.enc}`, e); }
     }
-    await procPass("procs", "pv");
+    // how far along the procs are, for the sync bar
+    {
+      const fights = new Set(), left = new Set();
+      for (const c of anEncs) for (const f of fs.existsSync(`${DIR}/an/${c.enc}`) ? fs.readdirSync(`${DIR}/an/${c.enc}`) : []) {
+        const d = load(`${DIR}/an/${c.enc}/${f}`, {});
+        for (const p of [...(d.top ?? []), ...(d.guild ?? [])]) { if (p.src == null) continue; const k = `${p.code}:${p.fight}`; fights.add(k); if (!p.procs) left.add(k); }
+      }
+      if (PROC_COST.length) state.procCost = Math.round((PROC_COST.reduce((a, b) => a + b, 0) / PROC_COST.length) * 10) / 10;
+      if (PROC_COST.length) state.procAt = Date.now();
+      const rate = Math.max(150, (state.anSpend ?? []).reduce((x, [, p]) => x + p, 0) / Math.max(1, (Date.now() - (state.anSpend?.[0]?.[0] ?? Date.now())) / 3600e3) || 350);
+      state.procs = { done: fights.size - left.size, total: fights.size, eta: left.size ? Date.now() + Math.round(left.size * (state.procCost ?? 3) / rate * 3600e3) : null };
+    }
     for (const f of fs.existsSync(`${DIR}/an`) ? fs.readdirSync(`${DIR}/an`) : []) { const e = f.replace(/\.json$/, ""); if (f.endsWith(".json")) out.an[e] = state.an[e]?.at ?? fs.statSync(`${DIR}/an/${f}`).mtimeMs; }
     out.anN = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.n ?? 0]));
     out.anCost = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.cost ?? null]));
@@ -1262,6 +1277,7 @@ function syncStatus(state, encs, ctx, wipeRefs, seed, now) {
     row("boss", "Boss details", sum, DAY, { note: "top kill, ability timeline, trash, deadliest abilities" }),
     row("antop", "Analyze: top parses", { done: seed?.done ?? 0, total: seed?.total ?? anEncs.length, at: Math.max(0, ...anEncs.map((c) => state.an?.[c.enc]?.at ?? 0)) || null, oldest: Math.min(...anEncs.map((c) => state.an?.[c.enc]?.at ?? Infinity)) }, DAY, { note: seed ? `top ${seed.want} per spec` : "", eta: seed?.eta ?? null }),
     row("anguild", "Analyze: Sonder parses", { done: anEncs.length - pend.length, total: anEncs.length, at: Math.max(0, ...gAts) || null, oldest: Math.min(...gAts.filter(Boolean), Infinity) }, 50 * 60e3, { note: pend.length ? `${pend.length} bosses have new guild kills to read` : "best parse per player and spec" }),
+    row("procs", "Analyze: procs", { done: state.procs?.done ?? 0, total: state.procs?.total || 1, at: state.procAt ?? null, oldest: state.procAt ?? Infinity }, DAY, { note: "procs on every parse, Sonder first", eta: state.procs?.eta ?? null }),
     row("talents", "Talents and items", { done: state.talents?.at && now - state.talents.at < DAY + 3600e3 ? 1 : 0, total: 1, at: state.talents?.at ?? null, oldest: state.talents?.at ?? Infinity }, DAY, { note: "talent trees, trinket and item names" }),
   ];
   return out;
