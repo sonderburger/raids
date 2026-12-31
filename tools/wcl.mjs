@@ -669,6 +669,50 @@ async function fightData(code, fight, details) {
   return { start: f.startTime, dur: Math.round((f.endTime - f.startTime) / 1000), actors: d.masterData.actors, events, ab, tal, trink, gear, pd: details ? parse(d.playerDetails)?.data?.playerDetails : null };
 }
 
+// buffs a player put on themselves that come and go on their own: procs like Clearcasting, Flurry, Holy Strength.
+// a buff they also pressed a button for is a cooldown, and anything that lasts over a minute is a flask, food, armor or raid buff
+function procSpans(events, t0, end, pressed) {
+  const open = {}, spans = {};
+  for (const e of events) {
+    if (e.sourceID !== e.targetID) continue;
+    const id = e.abilityGameID, t = (e.timestamp - t0) / 1000;
+    if (e.type === "applybuff") open[id] = t;
+    else if (e.type === "removebuff") { (spans[id] ??= []).push([open[id] ?? 0, t]); delete open[id]; }
+  }
+  for (const [id, a] of Object.entries(open)) (spans[id] ??= []).push([a, end]);
+  const out = [];
+  for (const [id, list] of Object.entries(spans)) {
+    if (pressed.has(+id) || list.some(([a, b]) => b - a > 60)) continue;
+    for (const [a, b] of list) out.push([+id, Math.round(Math.max(0, a) * 10) / 10, Math.round((b - Math.max(0, a)) * 10) / 10]);
+  }
+  return out.sort((x, y) => x[1] - y[1]).slice(0, 800);
+}
+
+async function fillProcs(entries, sp) {
+  const byFight = {};
+  for (const p of entries) if (!p.procs && p.src != null) (byFight[`${p.code}:${p.fight}`] ??= []).push(p);
+  let n = 0;
+  for (const [ref, list] of Object.entries(byFight)) {
+    if (!canSpend(AN_KEEP)) return false;
+    const [code, fid] = [ref.split(":")[0], +ref.split(":")[1]];
+    const srcs = [...new Set(list.map((p) => p.src))];
+    try {
+      const r = (await gql(`query($c:String,$f:[Int]){reportData{report(code:$c){fights(fightIDs:$f){startTime endTime} masterData{abilities{gameID name icon}} ${srcs.map((x) => `p${x}:events(fightIDs:$f,dataType:Buffs,sourceID:${x},targetID:${x},limit:5000){data}`).join(" ")}}}}`, { c: code, f: [fid] })).reportData.report;
+      const f = r.fights[0], ab = Object.fromEntries((r.masterData.abilities ?? []).map((a) => [a.gameID, [a.name, a.icon]]));
+      for (const p of list) {
+        p.procs = procSpans(r[`p${p.src}`]?.data ?? [], f.startTime, (f.endTime - f.startTime) / 1000, new Set(p.casts.map((x) => x[1])));
+        for (const [id] of p.procs) if (ab[id]) sp.abilities[id] = ab[id];
+      }
+      n++;
+    } catch (e) {
+      if (/database points|^429/.test(String(e.message))) return false;
+      if (!quiet(e)) note("procs", e);
+      for (const p of list) p.procs = [];
+    }
+  }
+  return true;
+}
+
 const specKey = (cls, spec) => `${cls}-${String(spec).replace(/\s/g, "")}`;
 const anFile = (enc, key) => `${DIR}/an/${enc}/${key}.json`;
 
@@ -693,7 +737,8 @@ function grab(F, src, sp) {
 }
 
 const itemMap = {}, itemMulti = {};
-async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
+async function analyze(c, gid, st, want, classes, kcache, mode = null) {
+  const guildOnly = mode === true || mode === "guild", procsOnly = typeof mode === "string" && mode.startsWith("procs");
   const now = () => Date.now();
   const enc = c.enc;
   let cut = false;
@@ -709,7 +754,7 @@ async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
   if (st.gv !== 3) { st.seen = []; st.gAt = 0; st.gv = 3; }
 
   // guild: each player's best parse per spec, from guild kills not looked at yet
-  if (guildOnly || now() - (st.gAt ?? 0) > DAY) {
+  if (!procsOnly && (guildOnly || now() - (st.gAt ?? 0) > DAY)) {
     const kills = (await guildKills(gid, c.z.id, kcache)).filter((k) => k[0] === enc && !st.seen.includes(`${k[1]}:${k[2]}`));
     const byRep = {};
     for (const [, code, fid, t] of kills) (byRep[code] ??= { t, f: [] }).f.push(fid);
@@ -761,7 +806,7 @@ async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
 
   // top parses per spec, keeping the ones already fetched
   const filling = (st.n ?? 0) < want;
-  for (const sp of guildOnly ? [] : Object.values(specs)) {
+  for (const sp of guildOnly || procsOnly ? [] : Object.values(specs)) {
     // resuming a fill: skip specs that already have what they need
     if (filling && sp.ranked != null && sp.top.length >= Math.min(want, sp.ranked)) continue;
     if (!canSpend(AN_KEEP)) { cut = true; break; }
@@ -793,10 +838,19 @@ async function analyze(c, gid, st, want, classes, kcache, guildOnly = false) {
     if (cut) break;
   }
 
+  // procs: Sonder's players first, then the top parses
+  if (!guildOnly) {
+    let ok = true;
+    for (const sp of Object.values(specs)) if (ok) ok = await fillProcs(sp.guild, sp);
+    if (mode !== "procs-guild") for (const sp of Object.values(specs)) if (ok) ok = await fillProcs(sp.top, sp);
+    st.pv = Object.values(specs).every((sp) => [...sp.guild, ...sp.top].every((p) => p.procs || p.src == null)) ? 1 : 0;
+    st.pg = Object.values(specs).every((sp) => sp.guild.every((p) => p.procs || p.src == null)) ? 1 : 0;
+  }
+
   fs.mkdirSync(`${DIR}/an/${enc}`, { recursive: true });
   const index = { v: 2, at: Date.now(), enc, specs: {} };
   for (const [k, sp] of Object.entries(specs)) {
-    const usedIds = new Set([...sp.top, ...sp.guild].flatMap((p) => p.casts.map((x) => x[1])));
+    const usedIds = new Set([...sp.top, ...sp.guild].flatMap((p) => [...p.casts.map((x) => x[1]), ...(p.procs ?? []).map((x) => x[0])]));
     sp.abilities = Object.fromEntries(Object.entries(sp.abilities).filter(([id]) => usedIds.has(+id)));
     fs.writeFileSync(anFile(enc, k), JSON.stringify({ top: sp.top, guild: sp.guild, abilities: sp.abilities, trinkets: sp.trinkets, count: sp.count ?? null, ranked: sp.ranked ?? null }));
     index.specs[k] = { cls: sp.cls, spec: sp.spec, role: sp.role, top: sp.top.length, ranked: sp.ranked ?? null, guild: sp.guild.map((g) => ({ name: g.name, pct: g.pct ?? null, amount: g.amount ?? null })) };
@@ -1059,6 +1113,20 @@ async function main() {
       state.anGuildPending = pend;
       if (ok) state.anGuildSeen = state.guild.at;
     }
+    // procs for Sonder's players go ahead of the fill, everyone else's after it
+    const procPass = async (m, flag) => {
+      for (const c of anEncs) {
+        const a = state.an[c.enc];
+        if (!a || a.gv !== 3 || a[flag] === 1 || !canSpend(AN_KEEP + 20)) continue;
+        const before = budget.left;
+        try {
+          classes ??= (await gql("{gameData{classes{name specs{name slug}}}}")).gameData.classes;
+          await analyze(c, guild.id, a, wantOf(c), classes, kcache, m);
+        } catch (e) { note(`procs ${c.enc}`, e); }
+        spent += before - budget.left;
+      }
+    };
+    await procPass("procs-guild", "pg");
     // the top-20 fill waits until every boss has re-read Sonder's kills
     const rereadLeft = anEncs.some((c) => state.an[c.enc] && state.an[c.enc].gv !== 3);
     for (const c of rereadLeft ? [] : anEncs.filter(due).sort(cmp)) {
@@ -1073,6 +1141,7 @@ async function main() {
         spent += before - budget.left;
       } catch (e) { note(`analyze ${c.enc}`, e); }
     }
+    await procPass("procs", "pv");
     for (const f of fs.existsSync(`${DIR}/an`) ? fs.readdirSync(`${DIR}/an`) : []) { const e = f.replace(/\.json$/, ""); if (f.endsWith(".json")) out.an[e] = state.an[e]?.at ?? fs.statSync(`${DIR}/an/${f}`).mtimeMs; }
     out.anN = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.n ?? 0]));
     out.anCost = Object.fromEntries(Object.entries(state.an).map(([e, v]) => [e, v.cost ?? null]));
