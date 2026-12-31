@@ -1,5 +1,5 @@
 {
- "updated": 1798679337,
+ "updated": 1798680021,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -10,10 +10,10 @@
    "zone": "Barrow Deeps",
    "sample": {
     "reports": 400,
-    "since": 1798074538909
+    "since": 1798075221972
    },
    "trash": {
-    "at": 1798679338909,
+    "at": 1798680021972,
     "reports": 8,
     "mobs": {
      "Hoarfrost Revenant": {
@@ -5799,10 +5799,10 @@
    "zone": "Hyjal Summit",
    "sample": {
     "reports": 400,
-    "since": 1798074538909
+    "since": 1798075221972
    },
    "trash": {
-    "at": 1798679338909,
+    "at": 1798680021972,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -13419,7 +13419,7 @@
    "zone": "Onyxia",
    "sample": {
     "reports": 400,
-    "since": 1798074538909
+    "since": 1798075221972
    },
    "trash": {
     "at": 1797263559575,
@@ -14214,12 +14214,13 @@
   }
  },
  "errors": [
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
   "analyze guild pass: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]"
  ],
  "budget": {
   "limit": 1000,
   "left": 0,
-  "resetIn": 3524
+  "resetIn": 2916
  },
  "an": {
   "3337": 1798512719469,
@@ -14301,7 +14302,7 @@
   "done": 9,
   "total": 23,
   "want": 20,
-  "eta": 1798858379650
+  "eta": 1798864334950
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
@@ -14516,10 +14517,10 @@
    "total": 23,
    "at": 1798675873241,
    "state": "queue",
-   "next": 1798682862909,
+   "next": 1798682937972,
    "every": 86400000,
    "note": "top 20 per spec",
-   "eta": 1798858379650
+   "eta": 1798864334950
   },
   {
    "id": "anguild",
@@ -14531,6 +14532,18 @@
    "next": 1798681020000,
    "every": 3000000,
    "note": "best parse per player and spec"
+  },
+  {
+   "id": "procs",
+   "name": "Analyze: procs",
+   "done": 0,
+   "total": 4937,
+   "at": null,
+   "state": "queue",
+   "next": 1798682937972,
+   "every": 86400000,
+   "note": "procs on every parse, Sonder first",
+   "eta": 1798811772090
   },
   {
    "id": "talents",
