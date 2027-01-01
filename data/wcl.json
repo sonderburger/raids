@@ -1,5 +1,5 @@
 {
- "updated": 1798825095,
+ "updated": 1798829342,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -10,10 +10,10 @@
    "zone": "Barrow Deeps",
    "sample": {
     "reports": 400,
-    "since": 1798220296196
+    "since": 1798224543163
    },
    "trash": {
-    "at": 1798825096196,
+    "at": 1798829343163,
     "reports": 8,
     "mobs": {
      "Hoarfrost Revenant": {
@@ -1148,10 +1148,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 324,
-      "kills": 293,
-      "wipes": 31,
-      "avgKill": 171
+      "pulls": 314,
+      "kills": 284,
+      "wipes": 30,
+      "avgKill": 170
      },
      "guild": {
       "pulls": 11,
@@ -1523,10 +1523,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 322,
-      "kills": 274,
-      "wipes": 48,
-      "avgKill": 169
+      "pulls": 317,
+      "kills": 272,
+      "wipes": 45,
+      "avgKill": 167
      },
      "guild": {
       "pulls": 18,
@@ -1920,10 +1920,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 218,
-      "kills": 162,
-      "wipes": 56,
-      "avgKill": 188
+      "pulls": 202,
+      "kills": 149,
+      "wipes": 53,
+      "avgKill": 186
      },
      "guild": {
       "pulls": 5,
@@ -2406,10 +2406,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 287,
-      "kills": 256,
+      "pulls": 288,
+      "kills": 257,
       "wipes": 31,
-      "avgKill": 187
+      "avgKill": 186
      },
      "guild": {
       "pulls": 10,
@@ -2856,10 +2856,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 229,
-      "kills": 165,
-      "wipes": 64,
-      "avgKill": 202
+      "pulls": 199,
+      "kills": 148,
+      "wipes": 51,
+      "avgKill": 201
      },
      "guild": {
       "pulls": 7,
@@ -3319,9 +3319,9 @@
       "count": 370
      },
      "week": {
-      "pulls": 120,
+      "pulls": 108,
       "kills": 5,
-      "wipes": 115,
+      "wipes": 103,
       "avgKill": 485
      },
      "guild": {
@@ -4153,10 +4153,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 369,
-      "kills": 305,
-      "wipes": 64,
-      "avgKill": 193
+      "pulls": 361,
+      "kills": 303,
+      "wipes": 58,
+      "avgKill": 192
      },
      "guild": {
       "pulls": 16,
@@ -4550,10 +4550,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 511,
+      "pulls": 446,
       "kills": 46,
-      "wipes": 465,
-      "avgKill": 319
+      "wipes": 400,
+      "avgKill": 320
      },
      "guild": {
       "pulls": 30,
@@ -5265,8 +5265,8 @@
       "capped": true
      },
      "week": {
-      "pulls": 334,
-      "kills": 322,
+      "pulls": 341,
+      "kills": 329,
       "wipes": 12,
       "avgKill": 130
      },
@@ -5787,10 +5787,10 @@
    "zone": "Hyjal Summit",
    "sample": {
     "reports": 400,
-    "since": 1798220296196
+    "since": 1798224543163
    },
    "trash": {
-    "at": 1798825096196,
+    "at": 1798829343163,
     "reports": 8,
     "mobs": {
      "Steelbark Ancient": {
@@ -6739,10 +6739,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 369,
-      "kills": 356,
-      "wipes": 13,
-      "avgKill": 168
+      "pulls": 375,
+      "kills": 365,
+      "wipes": 10,
+      "avgKill": 166
      },
      "guild": {
       "pulls": 5,
@@ -7047,10 +7047,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 379,
+      "pulls": 376,
       "kills": 314,
-      "wipes": 65,
-      "avgKill": 189
+      "wipes": 62,
+      "avgKill": 188
      },
      "guild": {
       "pulls": 8,
@@ -7413,10 +7413,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 300,
-      "kills": 294,
+      "pulls": 292,
+      "kills": 286,
       "wipes": 6,
-      "avgKill": 217
+      "avgKill": 215
      },
      "guild": {
       "pulls": 9,
@@ -8097,10 +8097,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 274,
-      "kills": 271,
-      "wipes": 3,
-      "avgKill": 210
+      "pulls": 268,
+      "kills": 266,
+      "wipes": 2,
+      "avgKill": 209
      },
      "guild": {
       "pulls": 4,
@@ -8674,10 +8674,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 292,
-      "kills": 214,
-      "wipes": 78,
-      "avgKill": 147
+      "pulls": 280,
+      "kills": 206,
+      "wipes": 74,
+      "avgKill": 145
      },
      "guild": {
       "pulls": 9,
@@ -9332,9 +9332,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 254,
-      "kills": 169,
-      "wipes": 85,
+      "pulls": 240,
+      "kills": 164,
+      "wipes": 76,
       "avgKill": 309
      },
      "guild": {
@@ -10007,10 +10007,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 166,
-      "kills": 140,
-      "wipes": 26,
-      "avgKill": 189
+      "pulls": 161,
+      "kills": 131,
+      "wipes": 30,
+      "avgKill": 186
      },
      "guild": {
       "pulls": 3,
@@ -10595,8 +10595,8 @@
       "capped": true
      },
      "week": {
-      "pulls": 329,
-      "kills": 324,
+      "pulls": 324,
+      "kills": 319,
       "wipes": 5,
       "avgKill": 112
      },
@@ -10913,10 +10913,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 325,
-      "kills": 300,
+      "pulls": 320,
+      "kills": 295,
       "wipes": 25,
-      "avgKill": 184
+      "avgKill": 183
      },
      "guild": {
       "pulls": 6,
@@ -11217,10 +11217,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 400,
-      "kills": 277,
-      "wipes": 123,
-      "avgKill": 196
+      "pulls": 388,
+      "kills": 269,
+      "wipes": 119,
+      "avgKill": 194
      },
      "guild": {
       "pulls": 10,
@@ -11718,10 +11718,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 313,
-      "kills": 91,
-      "wipes": 222,
-      "avgKill": 247
+      "pulls": 280,
+      "kills": 87,
+      "wipes": 193,
+      "avgKill": 245
      },
      "guild": {
       "pulls": 15,
@@ -12413,10 +12413,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 124,
-      "kills": 69,
-      "wipes": 55,
-      "avgKill": 243
+      "pulls": 129,
+      "kills": 70,
+      "wipes": 59,
+      "avgKill": 245
      },
      "guild": {
       "pulls": 3,
@@ -12790,10 +12790,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 149,
-      "kills": 42,
-      "wipes": 107,
-      "avgKill": 294
+      "pulls": 151,
+      "kills": 43,
+      "wipes": 108,
+      "avgKill": 292
      },
      "guild": {
       "pulls": 9,
@@ -13400,7 +13400,7 @@
    "zone": "Onyxia",
    "sample": {
     "reports": 400,
-    "since": 1798220296196
+    "since": 1798224543163
    },
    "trash": {
     "at": 1797263559575,
@@ -13472,10 +13472,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 638,
-      "kills": 313,
-      "wipes": 325,
-      "avgKill": 574
+      "pulls": 635,
+      "kills": 306,
+      "wipes": 329,
+      "avgKill": 577
      },
      "guild": {
       "pulls": 5,
@@ -14197,8 +14197,8 @@
  "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 59.76999999999998,
-  "resetIn": 3448
+  "left": 58,
+  "resetIn": 3488
  },
  "an": {
   "3337": 1798512719469,
@@ -14280,7 +14280,7 @@
   "done": 9,
   "total": 23,
   "want": 20,
-  "eta": 1799322527367
+  "eta": 1799103779907
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
@@ -14441,7 +14441,7 @@
  },
  "range": {
   "from": 1796774400000,
-  "to": 1798825096196
+  "to": 1798829343163
  },
  "sync": [
   {
@@ -14449,9 +14449,9 @@
    "name": "Sonder logs",
    "done": 1,
    "total": 1,
-   "at": 1798825096196,
+   "at": 1798829343163,
    "state": "ok",
-   "next": 1798828096196,
+   "next": 1798832343163,
    "every": 3000000,
    "note": "19 reports, kills and wipes per boss"
   },
@@ -14462,7 +14462,7 @@
    "total": 23,
    "at": 1798825162779,
    "state": "ok",
-   "next": 1798829662088,
+   "next": 1798830420000,
    "every": 21600000,
    "note": "total kills logged per boss"
   },
@@ -14471,9 +14471,9 @@
    "name": "Wipe rates",
    "done": 3,
    "total": 3,
-   "at": 1798825096196,
+   "at": 1798829343163,
    "state": "ok",
-   "next": 1798826896196,
+   "next": 1798831143163,
    "every": 1800000,
    "note": "pulls logged in the last 7 days"
   },
@@ -14484,7 +14484,7 @@
    "total": 115,
    "at": 1798818719831,
    "state": "ok",
-   "next": 1798826820000,
+   "next": 1798830420000,
    "every": 86400000,
    "note": "top kill, ability timeline, trash, deadliest abilities"
   },
@@ -14495,10 +14495,10 @@
    "total": 23,
    "at": 1798675873241,
    "state": "queue",
-   "next": 1798828544196,
+   "next": 1798832831163,
    "every": 86400000,
    "note": "top 20 per spec",
-   "eta": 1799322527367
+   "eta": 1799103779907
   },
   {
    "id": "anguild",
@@ -14507,21 +14507,21 @@
    "total": 23,
    "at": 1798701038536,
    "state": "ok",
-   "next": 1798826820000,
+   "next": 1798830420000,
    "every": 3000000,
    "note": "best parse per player and spec"
   },
   {
    "id": "procs",
    "name": "Analyze: procs",
-   "done": 1751,
+   "done": 1962,
    "total": 4938,
-   "at": 1798825247366,
+   "at": 1798829455068,
    "state": "run",
-   "next": 1798828544196,
+   "next": 1798832831163,
    "every": 86400000,
    "note": "procs on every parse, Sonder first",
-   "eta": 1799054711366
+   "eta": 1799043727068
   },
   {
    "id": "talents",
