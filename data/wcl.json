@@ -1,5 +1,5 @@
 {
- "updated": 1798848699,
+ "updated": 1798853866,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -10,11 +10,11 @@
    "zone": "Barrow Deeps",
    "sample": {
     "reports": 400,
-    "since": 1798243900561
+    "since": 1798249067024
    },
    "trash": {
-    "at": 1798848700561,
-    "reports": 4,
+    "at": 1798853867024,
+    "reports": 7,
     "mobs": {
      "Ice Elemental": {
       "count": 3,
@@ -23,7 +23,7 @@
        3491,
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": []
      },
      "Frost Elemental": {
@@ -31,10 +31,10 @@
       "enc": 3484,
       "encs": [
        3484,
-       3486,
-       3491
+       3491,
+       3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Melee (Frost Elemental)",
@@ -50,12 +50,12 @@
      },
      "Rime Elemental": {
       "count": 2,
-      "enc": 3491,
+      "enc": 3486,
       "encs": [
-       3491,
-       3486
+       3486,
+       3491
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": []
      },
      "Hoarfrost Revenant": {
@@ -64,7 +64,7 @@
       "encs": [
        3491
       ],
-      "seen": 4,
+      "seen": 6,
       "abilities": [
        {
         "name": "Blizzard",
@@ -84,7 +84,7 @@
       "encs": [
        3491
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Fury of the Deep Scar",
@@ -108,12 +108,12 @@
      },
      "Deepscar Brute": {
       "count": 4,
-      "enc": 3484,
+      "enc": 3491,
       "encs": [
-       3484,
-       3491
+       3491,
+       3484
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Cleave",
@@ -144,6 +144,16 @@
         "max": 851,
         "lo": 851,
         "hi": 851
+       },
+       {
+        "name": "Melee (Deepscar Brute)",
+        "id": 1,
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "avg": 432,
+        "max": null,
+        "lo": null,
+        "hi": null
        }
       ]
      },
@@ -154,7 +164,7 @@
        3484,
        3491
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Frost Breath",
@@ -174,7 +184,7 @@
       "encs": [
        3491
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Smash",
@@ -199,15 +209,15 @@
       ]
      },
      "Fungal Abomination": {
-      "count": 18,
+      "count": 19,
       "enc": 3483,
       "encs": [
        3483,
-       3489,
        3491,
+       3489,
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Curative Spores",
@@ -217,6 +227,16 @@
         "avg": null,
         "max": null,
         "cast": true
+       },
+       {
+        "name": "Melee (Fungal Abomination)",
+        "id": 1,
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "avg": 432,
+        "max": null,
+        "lo": null,
+        "hi": null
        }
       ]
      },
@@ -226,7 +246,7 @@
       "encs": [
        3484
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Crystal Shock",
@@ -255,7 +275,7 @@
       "encs": [
        3484
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Smash",
@@ -286,7 +306,7 @@
        3484,
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Frost Nova",
@@ -316,7 +336,7 @@
       "encs": [
        3489
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Poison Charge",
@@ -337,7 +357,7 @@
        3489,
        3483
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": []
      },
      "Blistering Carbuncle": {
@@ -346,7 +366,7 @@
       "encs": [
        3483
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": []
      },
      "Fungal Brute": {
@@ -356,7 +376,7 @@
        3483,
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Trample",
@@ -395,7 +415,7 @@
       "encs": [
        3483
       ],
-      "seen": 3,
+      "seen": 6,
       "abilities": []
      },
      "Fel Pollutant": {
@@ -404,7 +424,7 @@
       "encs": [
        3483
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": []
      },
      "Forlorn Sentinel": {
@@ -413,7 +433,7 @@
       "encs": [
        3486
       ],
-      "seen": 3,
+      "seen": 6,
       "abilities": []
      },
      "Doomed Naturalist": {
@@ -422,7 +442,7 @@
       "encs": [
        3486
       ],
-      "seen": 3,
+      "seen": 6,
       "abilities": [
        {
         "name": "Lunar Cascade",
@@ -442,7 +462,7 @@
       "encs": [
        3486
       ],
-      "seen": 3,
+      "seen": 6,
       "abilities": [
        {
         "name": "Shadow Bolt",
@@ -471,7 +491,7 @@
       "encs": [
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Mortal Wound",
@@ -499,16 +519,17 @@
       "encs": [
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Curse of Doom",
         "id": 1308856,
-        "icon": null,
+        "icon": "spell_shadow_auraofdarkness.jpg",
         "school": "shadow",
-        "avg": null,
-        "max": null,
-        "cast": true
+        "avg": 2660,
+        "max": 2921,
+        "lo": 2416,
+        "hi": 2921
        },
        {
         "name": "Banish",
@@ -527,7 +548,7 @@
       "encs": [
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Shadow Bolt Volley",
@@ -556,7 +577,7 @@
       "encs": [
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": []
      },
      "Enslaved Felhunter": {
@@ -565,7 +586,7 @@
       "encs": [
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Mana Burn",
@@ -585,13 +606,22 @@
       "encs": [
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Fire Nova Totem",
         "id": 1299900,
         "icon": null,
         "school": "fire",
+        "avg": null,
+        "max": null,
+        "cast": true
+       },
+       {
+        "name": "Healing Ward",
+        "id": 1299898,
+        "icon": null,
+        "school": "physical",
         "avg": null,
         "max": null,
         "cast": true
@@ -604,7 +634,7 @@
       "encs": [
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Bloodlust",
@@ -632,7 +662,7 @@
       "encs": [
        3486
       ],
-      "seen": 3,
+      "seen": 6,
       "abilities": [
        {
         "name": "Fire Nova",
@@ -652,7 +682,7 @@
       "encs": [
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Melee (Blackmaw Ursa)",
@@ -691,7 +721,7 @@
       "encs": [
        3486
       ],
-      "seen": 3,
+      "seen": 4,
       "abilities": [
        {
         "name": "Fireball",
@@ -711,7 +741,7 @@
       "encs": [
        3486
       ],
-      "seen": 3,
+      "seen": 6,
       "abilities": [
        {
         "name": "Charge",
@@ -740,7 +770,7 @@
       "encs": [
        3486
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Rend Flesh",
@@ -780,11 +810,20 @@
        3487,
        3490
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Renew",
         "id": 1300352,
+        "icon": null,
+        "school": "holy",
+        "avg": null,
+        "max": null,
+        "cast": true
+       },
+       {
+        "name": "Prayer of Healing",
+        "id": 1334652,
         "icon": null,
         "school": "holy",
         "avg": null,
@@ -800,7 +839,7 @@
        3487,
        3490
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Melee (Vor'danaar Huntress)",
@@ -826,12 +865,12 @@
      },
      "Vor'danaar Sentry": {
       "count": 3,
-      "enc": 3487,
+      "enc": 3490,
       "encs": [
-       3487,
-       3490
+       3490,
+       3487
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Shoot",
@@ -853,7 +892,7 @@
        3487,
        3490
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Melee (Vor'danaar Jailer)",
@@ -878,15 +917,14 @@
       ]
      },
      "Vor'danaar Sentinel": {
-      "count": 20,
+      "count": 17,
       "enc": 3485,
       "encs": [
        3485,
        3487,
-       3490,
-       3488
+       3490
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Melee (Vor'danaar Sentinel)",
@@ -915,10 +953,10 @@
       "enc": 3485,
       "encs": [
        3485,
-       3487,
-       3490
+       3490,
+       3487
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Rend",
@@ -943,12 +981,13 @@
      },
      "Guardian Effigy": {
       "count": 4,
-      "enc": 3487,
+      "enc": 3490,
       "encs": [
+       3490,
        3487,
-       3490
+       3485
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Mark of the Raven",
@@ -968,6 +1007,15 @@
         "avg": null,
         "max": null,
         "cast": true
+       },
+       {
+        "name": "Mark of the Raven",
+        "id": 1308915,
+        "icon": null,
+        "school": "physical",
+        "avg": null,
+        "max": null,
+        "cast": true
        }
       ]
      },
@@ -977,7 +1025,7 @@
       "encs": [
        3487
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Arcane Bolt",
@@ -1016,7 +1064,7 @@
       "encs": [
        3487
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": []
      },
      "Hungering Felhound": {
@@ -1025,7 +1073,7 @@
       "encs": [
        3487
       ],
-      "seen": 4,
+      "seen": 7,
       "abilities": [
        {
         "name": "Plague Mind",
@@ -1072,7 +1120,7 @@
       "encs": [
        3485
       ],
-      "seen": 3,
+      "seen": 6,
       "abilities": [
        {
         "name": "Hurricane",
@@ -1094,6 +1142,44 @@
         "cast": true
        }
       ]
+     },
+     "Deathvenom Crawler": {
+      "count": 6,
+      "enc": 3483,
+      "encs": [
+       3483
+      ],
+      "seen": 4,
+      "abilities": [
+       {
+        "name": "Poison Charge",
+        "id": 1336299,
+        "icon": "spell_nature_corrosivebreath.jpg",
+        "school": "nature",
+        "avg": 2556,
+        "max": 2750,
+        "lo": 2500,
+        "hi": 2750
+       }
+      ]
+     },
+     "Deathvenom Spider": {
+      "count": 4,
+      "enc": 3483,
+      "encs": [
+       3483
+      ],
+      "seen": 4,
+      "abilities": []
+     },
+     "Healing Ward": {
+      "count": 2,
+      "enc": 3486,
+      "encs": [
+       3486
+      ],
+      "seen": 2,
+      "abilities": []
      }
     }
    },
@@ -1101,15 +1187,15 @@
     "3483": {
      "name": "Well of Sorrow",
      "kills": {
-      "at": 1798825133927,
-      "count": 4474,
+      "at": 1798853897307,
+      "count": 4475,
       "capped": true
      },
      "week": {
-      "pulls": 335,
-      "kills": 296,
-      "wipes": 39,
-      "avgKill": 169
+      "pulls": 321,
+      "kills": 285,
+      "wipes": 36,
+      "avgKill": 167
      },
      "guild": {
       "pulls": 11,
@@ -1476,15 +1562,15 @@
     "3484": {
      "name": "Amethrax",
      "kills": {
-      "at": 1798825144419,
-      "count": 4477,
+      "at": 1798853906572,
+      "count": 4479,
       "capped": true
      },
      "week": {
-      "pulls": 324,
-      "kills": 284,
-      "wipes": 40,
-      "avgKill": 168
+      "pulls": 319,
+      "kills": 278,
+      "wipes": 41,
+      "avgKill": 166
      },
      "guild": {
       "pulls": 18,
@@ -1878,10 +1964,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 198,
-      "kills": 143,
-      "wipes": 55,
-      "avgKill": 185
+      "pulls": 185,
+      "kills": 133,
+      "wipes": 52,
+      "avgKill": 182
      },
      "guild": {
       "pulls": 5,
@@ -2364,10 +2450,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 298,
-      "kills": 268,
+      "pulls": 287,
+      "kills": 257,
       "wipes": 30,
-      "avgKill": 183
+      "avgKill": 181
      },
      "guild": {
       "pulls": 10,
@@ -2814,10 +2900,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 206,
-      "kills": 149,
-      "wipes": 57,
-      "avgKill": 204
+      "pulls": 194,
+      "kills": 139,
+      "wipes": 55,
+      "avgKill": 200
      },
      "guild": {
       "pulls": 7,
@@ -2901,27 +2987,27 @@
       "tables": 10
      },
      "deadly": {
-      "at": 1798765506899,
+      "at": 1798853931967,
       "wipes": 10,
       "cut": 2,
       "spells": [
        {
-        "name": "Arcane Orb",
-        "icon": "spell_mage_arcaneorb.jpg",
-        "school": "arcane",
-        "deaths": 12
-       },
-       {
         "name": "Arcane Cascade",
         "icon": "spell_shadow_teleport.jpg",
         "school": "arcane",
-        "deaths": 7
+        "deaths": 14
        },
        {
-        "name": "Overflowing Mana",
-        "icon": "ability_mage_netherwindpresence.jpg",
+        "name": "Inexorable Advance",
+        "icon": "ability_mage_massinvisibility.jpg",
         "school": "arcane",
-        "deaths": 1
+        "deaths": 3
+       },
+       {
+        "name": "Arcane Orb",
+        "icon": "spell_mage_arcaneorb.jpg",
+        "school": "arcane",
+        "deaths": 2
        }
       ]
      },
@@ -3198,9 +3284,9 @@
       "count": 383
      },
      "week": {
-      "pulls": 123,
+      "pulls": 116,
       "kills": 4,
-      "wipes": 119,
+      "wipes": 112,
       "avgKill": 471
      },
      "guild": {
@@ -3990,10 +4076,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 353,
-      "kills": 309,
-      "wipes": 44,
-      "avgKill": 190
+      "pulls": 351,
+      "kills": 306,
+      "wipes": 45,
+      "avgKill": 187
      },
      "guild": {
       "pulls": 16,
@@ -4387,10 +4473,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 464,
-      "kills": 56,
-      "wipes": 408,
-      "avgKill": 318
+      "pulls": 475,
+      "kills": 54,
+      "wipes": 421,
+      "avgKill": 315
      },
      "guild": {
       "pulls": 30,
@@ -5097,15 +5183,15 @@
     "3491": {
      "name": "Chillhowl",
      "kills": {
-      "at": 1798825123303,
-      "count": 4477,
+      "at": 1798853887987,
+      "count": 4480,
       "capped": true
      },
      "week": {
-      "pulls": 355,
-      "kills": 343,
-      "wipes": 12,
-      "avgKill": 129
+      "pulls": 358,
+      "kills": 340,
+      "wipes": 18,
+      "avgKill": 128
      },
      "guild": {
       "pulls": 20,
@@ -5624,11 +5710,11 @@
    "zone": "Hyjal Summit",
    "sample": {
     "reports": 400,
-    "since": 1798243900561
+    "since": 1798249067024
    },
    "trash": {
-    "at": 1798848700561,
-    "reports": 4,
+    "at": 1798853867024,
+    "reports": 8,
     "mobs": {
      "Spectral Mauler": {
       "count": 2,
@@ -5636,7 +5722,7 @@
       "encs": [
        3338
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Terrifying Howl",
@@ -5655,7 +5741,7 @@
       "encs": [
        3338
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Shadow Bolt Volley",
@@ -5675,7 +5761,7 @@
       "encs": [
        3338
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Melee (Mistborn Ravager)",
@@ -5705,7 +5791,7 @@
       "encs": [
        3338
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Ferocious Rush",
@@ -5720,12 +5806,12 @@
       ]
      },
      "Underdusk Frenzy": {
-      "count": 11,
+      "count": 8,
       "enc": 3345,
       "encs": [
        3345
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Pierce Armor",
@@ -5744,16 +5830,17 @@
       "encs": [
        3346
       ],
-      "seen": 4,
+      "seen": 5,
       "abilities": [
        {
         "name": "Ravage",
         "id": 24333,
-        "icon": null,
+        "icon": "ability_ghoulfrenzy.jpg",
         "school": "physical",
-        "avg": null,
-        "max": null,
-        "cast": true
+        "avg": 638,
+        "max": 638,
+        "lo": 638,
+        "hi": 638
        },
        {
         "name": "Rake",
@@ -5784,7 +5871,7 @@
        3341,
        3346
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Cleave",
@@ -5818,7 +5905,7 @@
       ]
      },
      "Priestess of the Moon": {
-      "count": 10,
+      "count": 8,
       "enc": 3341,
       "encs": [
        3341,
@@ -5826,7 +5913,7 @@
        3346,
        3342
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Starfall",
@@ -5857,7 +5944,7 @@
        3346,
        3342
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Heavy Stomp",
@@ -5882,15 +5969,15 @@
       ]
      },
      "Blackthorne Sentinel": {
-      "count": 12,
+      "count": 10,
       "enc": 3340,
       "encs": [
        3340,
        3346,
-       3343,
-       3341
+       3341,
+       3343
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Melee (Blackthorne Sentinel)",
@@ -5908,9 +5995,10 @@
       "count": 2,
       "enc": 3346,
       "encs": [
-       3346
+       3346,
+       3340
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Wrath",
@@ -5939,11 +6027,11 @@
       "encs": [
        3340,
        3346,
-       3343,
        3341,
-       3342
+       3342,
+       3343
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Rain of Arrows",
@@ -5992,11 +6080,11 @@
       "enc": 3346,
       "encs": [
        3346,
-       3343,
        3341,
-       3342
+       3342,
+       3343
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Glaive",
@@ -6007,18 +6095,28 @@
         "max": 844,
         "lo": 269,
         "hi": 844
+       },
+       {
+        "name": "Melee (Blackthorne Huntress)",
+        "id": 1,
+        "icon": "inv_axe_02.jpg",
+        "school": "physical",
+        "avg": 536,
+        "max": null,
+        "lo": null,
+        "hi": null
        }
       ]
      },
      "Druid of the Claw": {
       "count": 13,
-      "enc": 3344,
+      "enc": 3346,
       "encs": [
-       3344,
        3346,
+       3344,
        3340
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Melee (Druid of the Claw)",
@@ -6056,7 +6154,7 @@
       "encs": [
        3346
       ],
-      "seen": 3,
+      "seen": 5,
       "abilities": [
        {
         "name": "Wrath",
@@ -6085,7 +6183,7 @@
       "encs": [
        3344
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Smash",
@@ -6100,12 +6198,12 @@
       ]
      },
      "Rotting Keeper": {
-      "count": 12,
+      "count": 13,
       "enc": 3344,
       "encs": [
        3344
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Melee (Rotting Keeper)",
@@ -6144,7 +6242,7 @@
       "encs": [
        3340
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Corrosive Breath",
@@ -6160,11 +6258,12 @@
      },
      "Lady Starsong": {
       "count": 1,
-      "enc": 3341,
+      "enc": 3338,
       "encs": [
+       3338,
        3341
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Savage Guidance",
@@ -6179,11 +6278,12 @@
      },
      "Elder Sendariel": {
       "count": 1,
-      "enc": 3341,
+      "enc": 3338,
       "encs": [
+       3338,
        3341
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Savage Guidance",
@@ -6203,7 +6303,7 @@
        3341,
        3342
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Cleave",
@@ -6253,7 +6353,7 @@
        3341,
        3342
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Rend",
@@ -6273,7 +6373,7 @@
       "encs": [
        3342
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Demoralizing Roar",
@@ -6293,7 +6393,7 @@
        3343,
        3342
       ],
-      "seen": 4,
+      "seen": 8,
       "abilities": [
        {
         "name": "Frost Aura",
@@ -6327,14 +6427,79 @@
        }
       ]
      },
+     "Crypt Fiend": {
+      "count": 2,
+      "enc": 3339,
+      "encs": [
+       3339
+      ],
+      "seen": 5,
+      "abilities": []
+     },
+     "Crypt Scarab": {
+      "count": 42,
+      "enc": 3339,
+      "encs": [
+       3339
+      ],
+      "seen": 5,
+      "abilities": []
+     },
+     "Ghoul": {
+      "count": 3,
+      "enc": 3339,
+      "encs": [
+       3339
+      ],
+      "seen": 5,
+      "abilities": [
+       {
+        "name": "Frenzy",
+        "id": 1321907,
+        "icon": null,
+        "school": "physical",
+        "avg": null,
+        "max": null,
+        "cast": true
+       }
+      ]
+     },
+     "Abomination": {
+      "count": 1,
+      "enc": 3339,
+      "encs": [
+       3339
+      ],
+      "seen": 4,
+      "abilities": [
+       {
+        "name": "Disease Cloud",
+        "id": 1321937,
+        "icon": "spell_shadow_corpseexplode.jpg",
+        "school": "nature",
+        "avg": 1214,
+        "max": 1396,
+        "lo": 1117,
+        "hi": 1396
+       },
+       {
+        "name": "Knockdown",
+        "id": 1321938,
+        "icon": null,
+        "school": "physical",
+        "avg": null,
+        "max": null,
+        "cast": true
+       }
+      ]
+     },
      "Mave Whisperwind": {
       "count": 1,
-      "enc": 3337,
+      "enc": 3338,
       "encs": [
-       3337,
-       3341
+       3338
       ],
-      "seen": 2,
+      "seen": 6,
       "abilities": [
        {
         "name": "Savage Guidance",
@@ -6349,18 +6514,76 @@
      },
      "Baelin Ashleaf": {
       "count": 1,
-      "enc": 3337,
+      "enc": 3338,
       "encs": [
-       3337,
+       3338,
        3341
       ],
-      "seen": 2,
+      "seen": 5,
       "abilities": [
        {
         "name": "Lunar Guidance",
         "id": 1289135,
         "icon": null,
         "school": "nature",
+        "avg": null,
+        "max": null,
+        "cast": true
+       }
+      ]
+     },
+     "Giant Infernal": {
+      "count": 2,
+      "enc": 3339,
+      "encs": [
+       3339
+      ],
+      "seen": 3,
+      "abilities": [
+       {
+        "name": "Immolation",
+        "id": 1321999,
+        "icon": "spell_shadow_summoninfernal.jpg",
+        "school": "fire",
+        "avg": 1009,
+        "max": 1165,
+        "lo": 876,
+        "hi": 1165
+       }
+      ]
+     },
+     "Banshee": {
+      "count": 2,
+      "enc": 3339,
+      "encs": [
+       3339
+      ],
+      "seen": 2,
+      "abilities": [
+       {
+        "name": "Banshee Wail",
+        "id": 1321922,
+        "icon": "spell_shadow_shadowbolt.jpg",
+        "school": "shadow",
+        "avg": 717,
+        "max": 839,
+        "lo": 667,
+        "hi": 815
+       },
+       {
+        "name": "Banshee Curse",
+        "id": 1321914,
+        "icon": null,
+        "school": "shadow",
+        "avg": null,
+        "max": null,
+        "cast": true
+       },
+       {
+        "name": "Anti-Magic Shell",
+        "id": 1321919,
+        "icon": null,
+        "school": "shadow",
         "avg": null,
         "max": null,
         "cast": true
@@ -6373,14 +6596,14 @@
     "3337": {
      "name": "Bandalar, Summit Guardian",
      "kills": {
-      "at": 1798825153608,
-      "count": 4387,
+      "at": 1798853914675,
+      "count": 4388,
       "capped": true
      },
      "week": {
-      "pulls": 375,
-      "kills": 362,
-      "wipes": 13,
+      "pulls": 367,
+      "kills": 357,
+      "wipes": 10,
       "avgKill": 161
      },
      "guild": {
@@ -6681,15 +6904,15 @@
     "3338": {
      "name": "Old Gloomlurker",
      "kills": {
-      "at": 1798825162779,
-      "count": 4384,
+      "at": 1798853922856,
+      "count": 4385,
       "capped": true
      },
      "week": {
-      "pulls": 352,
-      "kills": 304,
-      "wipes": 48,
-      "avgKill": 180
+      "pulls": 330,
+      "kills": 285,
+      "wipes": 45,
+      "avgKill": 179
      },
      "guild": {
       "pulls": 8,
@@ -7052,10 +7275,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 297,
-      "kills": 288,
-      "wipes": 9,
-      "avgKill": 211
+      "pulls": 280,
+      "kills": 270,
+      "wipes": 10,
+      "avgKill": 209
      },
      "guild": {
       "pulls": 9,
@@ -7736,10 +7959,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 280,
-      "kills": 266,
+      "pulls": 260,
+      "kills": 246,
       "wipes": 14,
-      "avgKill": 202
+      "avgKill": 201
      },
      "guild": {
       "pulls": 4,
@@ -8313,9 +8536,9 @@
       "capped": true
      },
      "week": {
-      "pulls": 268,
-      "kills": 191,
-      "wipes": 77,
+      "pulls": 236,
+      "kills": 170,
+      "wipes": 66,
       "avgKill": 137
      },
      "guild": {
@@ -8971,10 +9194,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 231,
-      "kills": 160,
-      "wipes": 71,
-      "avgKill": 289
+      "pulls": 203,
+      "kills": 142,
+      "wipes": 61,
+      "avgKill": 290
      },
      "guild": {
       "pulls": 8,
@@ -9646,10 +9869,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 173,
-      "kills": 137,
+      "pulls": 155,
+      "kills": 119,
       "wipes": 36,
-      "avgKill": 177
+      "avgKill": 173
      },
      "guild": {
       "pulls": 3,
@@ -10234,10 +10457,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 328,
-      "kills": 319,
-      "wipes": 9,
-      "avgKill": 106
+      "pulls": 310,
+      "kills": 303,
+      "wipes": 7,
+      "avgKill": 105
      },
      "guild": {
       "pulls": 7,
@@ -10552,10 +10775,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 317,
-      "kills": 287,
-      "wipes": 30,
-      "avgKill": 178
+      "pulls": 292,
+      "kills": 265,
+      "wipes": 27,
+      "avgKill": 177
      },
      "guild": {
       "pulls": 6,
@@ -10856,10 +11079,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 387,
-      "kills": 255,
-      "wipes": 132,
-      "avgKill": 187
+      "pulls": 351,
+      "kills": 234,
+      "wipes": 117,
+      "avgKill": 184
      },
      "guild": {
       "pulls": 10,
@@ -11357,10 +11580,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 293,
-      "kills": 91,
-      "wipes": 202,
-      "avgKill": 242
+      "pulls": 248,
+      "kills": 82,
+      "wipes": 166,
+      "avgKill": 238
      },
      "guild": {
       "pulls": 15,
@@ -12053,8 +12276,8 @@
      },
      "week": {
       "pulls": 130,
-      "kills": 77,
-      "wipes": 53,
+      "kills": 73,
+      "wipes": 57,
       "avgKill": 229
      },
      "guild": {
@@ -12429,10 +12652,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 162,
-      "kills": 55,
-      "wipes": 107,
-      "avgKill": 283
+      "pulls": 205,
+      "kills": 51,
+      "wipes": 154,
+      "avgKill": 282
      },
      "guild": {
       "pulls": 9,
@@ -13039,7 +13262,7 @@
    "zone": "Onyxia",
    "sample": {
     "reports": 400,
-    "since": 1798243900561
+    "since": 1798249067024
    },
    "trash": {
     "at": 1797263559575,
@@ -13111,10 +13334,10 @@
       "capped": true
      },
      "week": {
-      "pulls": 663,
-      "kills": 311,
-      "wipes": 352,
-      "avgKill": 570
+      "pulls": 658,
+      "kills": 309,
+      "wipes": 349,
+      "avgKill": 569
      },
      "guild": {
       "pulls": 5,
@@ -13833,14 +14056,11 @@
    }
   }
  },
- "errors": [
-  "kills 3491: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"worldData\",\"encounter\",\"fightRankings\"]}]",
-  "analyze guild pass: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]"
- ],
+ "errors": [],
  "budget": {
   "limit": 1000,
-  "left": 0,
-  "resetIn": 3529
+  "left": 59.76999999999998,
+  "resetIn": 3459
  },
  "an": {
   "3337": 1798512719469,
@@ -13922,7 +14142,7 @@
   "done": 9,
   "total": 23,
   "want": 20,
-  "eta": 1799346051869
+  "eta": 1799351288209
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
@@ -14083,7 +14303,7 @@
  },
  "range": {
   "from": 1796774400000,
-  "to": 1798848700561
+  "to": 1798853867024
  },
  "sync": [
   {
@@ -14091,20 +14311,20 @@
    "name": "Sonder logs",
    "done": 1,
    "total": 1,
-   "at": 1798848700561,
+   "at": 1798853867024,
    "state": "ok",
-   "next": 1798851700561,
+   "next": 1798856867024,
    "every": 3000000,
    "note": "19 reports, kills and wipes per boss"
   },
   {
    "id": "kills",
    "name": "Kill counts",
-   "done": 18,
+   "done": 23,
    "total": 23,
-   "at": 1798848764212,
-   "state": "run",
-   "next": 1798852229561,
+   "at": 1798853922856,
+   "state": "ok",
+   "next": 1798857682249,
    "every": 21600000,
    "note": "total kills logged per boss"
   },
@@ -14113,9 +14333,9 @@
    "name": "Wipe rates",
    "done": 3,
    "total": 3,
-   "at": 1798848700561,
+   "at": 1798853867024,
    "state": "ok",
-   "next": 1798850500561,
+   "next": 1798855667024,
    "every": 1800000,
    "note": "pulls logged in the last 7 days"
   },
@@ -14124,9 +14344,9 @@
    "name": "Boss details",
    "done": 115,
    "total": 115,
-   "at": 1798843203576,
+   "at": 1798853931967,
    "state": "ok",
-   "next": 1798850220000,
+   "next": 1798855620000,
    "every": 86400000,
    "note": "top kill, ability timeline, trash, deadliest abilities"
   },
@@ -14137,10 +14357,10 @@
    "total": 23,
    "at": 1798675873241,
    "state": "queue",
-   "next": 1798852229561,
+   "next": 1798857326024,
    "every": 86400000,
    "note": "top 20 per spec",
-   "eta": 1799346051869
+   "eta": 1799351288209
   },
   {
    "id": "anguild",
@@ -14149,30 +14369,30 @@
    "total": 23,
    "at": 1798701038536,
    "state": "ok",
-   "next": 1798850220000,
+   "next": 1798855620000,
    "every": 3000000,
    "note": "best parse per player and spec"
   },
   {
    "id": "procs",
    "name": "Analyze: procs",
-   "done": 1962,
+   "done": 2112,
    "total": 4938,
-   "at": 1798829455068,
-   "state": "queue",
-   "next": 1798852229561,
+   "at": 1798854008207,
+   "state": "run",
+   "next": 1798857326024,
    "every": 86400000,
    "note": "procs on every parse, Sonder first",
-   "eta": 1799014669771
+   "eta": 1799057480207
   },
   {
    "id": "talents",
    "name": "Talents and items",
    "done": 1,
    "total": 1,
-   "at": 1798765437248,
+   "at": 1798853867024,
    "state": "ok",
-   "next": 1798851837248,
+   "next": 1798940267024,
    "every": 86400000,
    "note": "talent trees, trinket and item names"
   }
