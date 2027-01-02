@@ -1,5 +1,5 @@
 {
- "updated": 1798879509,
+ "updated": 1798882839,
  "guild": {
   "id": 834738,
   "name": "sonder"
@@ -10,10 +10,10 @@
    "zone": "Barrow Deeps",
    "sample": {
     "reports": 400,
-    "since": 1798274710027
+    "since": 1798278040251
    },
    "trash": {
-    "at": 1798879510027,
+    "at": 1798882840251,
     "reports": 7,
     "mobs": {
      "Ice Elemental": {
@@ -5710,10 +5710,10 @@
    "zone": "Hyjal Summit",
    "sample": {
     "reports": 400,
-    "since": 1798274710027
+    "since": 1798278040251
    },
    "trash": {
-    "at": 1798879510027,
+    "at": 1798882840251,
     "reports": 8,
     "mobs": {
      "Spectral Mauler": {
@@ -13262,7 +13262,7 @@
    "zone": "Onyxia",
    "sample": {
     "reports": 400,
-    "since": 1798274710027
+    "since": 1798278040251
    },
    "trash": {
     "at": 1797263559575,
@@ -14057,13 +14057,13 @@
   }
  },
  "errors": [
-  "analyze guild 3337: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":116}],\"path\":[\"reportData\",\"report\",\"d\"]},{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":140}],\"path\":[\"reportData\",\"report\",\"h\"]}]",
+  "sample bd: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":113}],\"path\":[\"reportData\",\"reports\"]}]",
   "analyze guild pass: [{\"message\":\"no database points remaining\",\"locations\":[{\"line\":1,\"column\":111}],\"path\":[\"reportData\",\"reports\"]}]"
  ],
  "budget": {
   "limit": 1000,
   "left": 0,
-  "resetIn": 3529
+  "resetIn": 269
  },
  "an": {
   "3337": 1798512719469,
@@ -14145,7 +14145,7 @@
   "done": 9,
   "total": 23,
   "want": 20,
-  "eta": 1799136638229
+  "eta": 1799137611359
  },
  "icons": {
   "18392": "spell_fire_flamebolt.jpg",
@@ -14316,18 +14316,18 @@
    "total": 1,
    "at": 1798879510027,
    "state": "ok",
-   "next": 1798882510027,
+   "next": 1798884420000,
    "every": 3000000,
    "note": "20 reports, kills and wipes per boss"
   },
   {
    "id": "kills",
    "name": "Kill counts",
-   "done": 23,
+   "done": 17,
    "total": 23,
    "at": 1798879575413,
-   "state": "ok",
-   "next": 1798880820000,
+   "state": "queue",
+   "next": 1798884420000,
    "every": 21600000,
    "note": "total kills logged per boss"
   },
@@ -14338,7 +14338,7 @@
    "total": 3,
    "at": 1798879510027,
    "state": "ok",
-   "next": 1798881310027,
+   "next": 1798884420000,
    "every": 1800000,
    "note": "pulls logged in the last 7 days"
   },
@@ -14349,7 +14349,7 @@
    "total": 115,
    "at": 1798853931967,
    "state": "ok",
-   "next": 1798880820000,
+   "next": 1798884420000,
    "every": 86400000,
    "note": "top kill, ability timeline, trash, deadliest abilities"
   },
@@ -14360,21 +14360,21 @@
    "total": 23,
    "at": 1798675873241,
    "state": "queue",
-   "next": 1798883039027,
+   "next": 1798884420000,
    "every": 86400000,
    "note": "top 20 per spec",
-   "eta": 1799136638229
+   "eta": 1799137611359
   },
   {
    "id": "anguild",
    "name": "Analyze: Sonder parses",
-   "done": 21,
+   "done": 23,
    "total": 23,
    "at": 1798879580001,
-   "state": "run",
-   "next": 1798883039027,
+   "state": "ok",
+   "next": 1798884420000,
    "every": 3000000,
-   "note": "2 bosses have new guild kills to read"
+   "note": "best parse per player and spec"
   },
   {
    "id": "procs",
@@ -14383,10 +14383,10 @@
    "total": 4947,
    "at": 1798854008207,
    "state": "queue",
-   "next": 1798883039027,
+   "next": 1798884420000,
    "every": 86400000,
    "note": "procs on every parse, Sonder first",
-   "eta": 1799038407893
+   "eta": 1799004484417
   },
   {
    "id": "talents",
